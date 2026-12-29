@@ -14,7 +14,8 @@ export const initial:HomeData=upgradeHomeAssets({items:raw.map((r,i)=>({id:`i${i
 initial.placements.push({id:'builtin-lounge-placement',itemId:'builtin-modern-arm-chair-01',x:-3.7,z:4.05,rotation:Math.PI,scale:1});
 export function bounds(p:Placement,i:Item):Rect { const c=Math.abs(Math.cos(p.rotation)),s=Math.abs(Math.sin(p.rotation));return {id:p.id,x:p.x,z:p.z,w:(i.size[0]*c+i.size[2]*s)*p.scale,d:(i.size[0]*s+i.size[2]*c)*p.scale}; }
 export const overlaps=(a:Rect,b:Rect,pad=0)=>Math.abs(a.x-b.x)<(a.w+b.w)/2+pad&&Math.abs(a.z-b.z)<(a.d+b.d)/2+pad;
-export function obstacles(data:HomeData):Rect[]{return [...walls,...doors.filter(d=>!data.doors[d.id]).map(d=>({x:d.x,z:d.z,w:d.axis==='x'?2:.14,d:d.axis==='x'?.14:1.4})),...data.placements.flatMap(p=>{const i=data.items.find(i=>i.id===p.itemId);return i?[bounds(p,i)]:[]}),{x:1,z:.5,w:2.4,d:.75},{x:5.3,z:4.5,w:1,d:.6},{x:5.2,z:2,w:.7,d:.7}];}
+export const fixedFixtures:Rect[]=[{x:1,z:.5,w:2.4,d:.75},{x:5.3,z:4.5,w:1,d:.6},{x:5.2,z:2,w:.7,d:.7}];
+export function obstacles(data:HomeData):Rect[]{return [...walls,...doors.filter(d=>!data.doors[d.id]).map(d=>({x:d.x,z:d.z,w:d.axis==='x'?2:.14,d:d.axis==='x'?.14:1.4})),...data.placements.flatMap(p=>{const i=data.items.find(i=>i.id===p.itemId);return i?[bounds(p,i)]:[]}),...fixedFixtures];}
 export function validPlacement(p:Placement,i:Item,data:HomeData){const b=bounds(p,i);return b.w<=5&&b.d<=5&&Math.abs(b.x)+b.w/2<5.9&&Math.abs(b.z)+b.d/2<4.9&&!obstacles(data).filter(o=>o.id!==p.id).some(o=>overlaps(b,o,.03));}
 export function canWalk(x:number,z:number,data:HomeData){return Math.abs(x)<5.72&&Math.abs(z)<4.72&&!obstacles(data).some(o=>overlaps({x,z,w:PLAYER_RADIUS*2,d:PLAYER_RADIUS*2},o));}
 export interface PhotoReconstructionProvider { reconstruct(photos:Blob[],dimensions:Item['size']):Promise<Blob> }

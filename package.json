@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,9 @@
     "test": "vitest run",
     "test:engine-lab": "node scripts/check-engine-lab.mjs",
     "version:check": "node scripts/check-version.mjs",
-    "version:prepare": "node scripts/bump-version.mjs"
+    "version:prepare": "node scripts/bump-version.mjs",
+    "test:plan": "node scripts/check-plan.mjs",
+    "test:placement-3d": "node scripts/check-3d-placement.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",
