@@ -1,3 +1,4 @@
+import {getInteractionPrompt} from './interactionPrompt';
 import {PlacementDragController} from './PlacementDragController';
 import {PlacementFootprint} from './PlacementFootprint';
 import {isMouseFpsClick} from './mobileInput';
@@ -18,14 +19,8 @@ function Furniture({item:i}:{item:Item}){const [w,h,d]=i.size;const wood='#aa805
 class ModelBoundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return {failed:true}}render(){return this.state.failed?<Html center><span className="model-error">모델 로드 실패 · 컬렉션에서 수정</span></Html>:this.props.children}}
 function Glb({url,size}:{url:string;size:Item['size']}){const {scene}=useGLTF(url);const {clone,v}=useMemo(()=>{const clone=scene.clone(true);clone.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(clone),v=b.getSize(new THREE.Vector3()),center=b.getCenter(new THREE.Vector3());if([v.x,v.y,v.z].some(n=>!Number.isFinite(n)||n<.0001))throw Error('모델 크기를 계산할 수 없습니다');clone.position.sub(new THREE.Vector3(center.x,b.min.y,center.z));clone.traverse(o=>{if(o instanceof THREE.Mesh){o.castShadow=true;o.receiveShadow=true;}});return {clone,v}},[scene]);return <group scale={[size[0]/v.x,size[1]/v.y,size[2]/v.z]}><primitive object={clone} dispose={null}/></group>}
 function Model({i}:{i:Item}){const path=i.mode==='glb'?i.model:i.mode==='basic'?(i.kind==='소파'?'/assets/models/minoom-sofa.glb':i.kind==='침대'?'/assets/models/minoom-bed.glb':undefined):undefined;const [url,setUrl]=useState('');useEffect(()=>{let active=true;setUrl('');if(path)assetUrl(path).then(url=>{if(active)setUrl(url)}).catch(()=>{if(active)setUrl('failed')});return()=>{active=false}},[path]);return path?<ModelBoundary key={path}><Suspense fallback={<Html center>모델 로딩…</Html>}>{url==='failed'?<Html>모델 접근 실패</Html>:url?<Glb url={url} size={i.size}/>:null}</Suspense></ModelBoundary>:<Furniture item={i}/>}
-export function interactionLabel(){
- const {data}=useHome.getState();
- if(player.action==='sit'||player.action==='lie')return '일어나기';
- const target=nearbyInteraction(player,data,connection.peer?.seat);
- if(target?.kind==='door')return data.doors[target.door.id]?'문 닫기':'문 열기';
- const item=target?.kind==='furniture'?target.item:undefined;
- return item?item.kind==='침대'?'침대에 눕기':item.kind==='조명'?(data.lights?'조명 끄기':'조명 켜기'):item.kind==='소파'?'소파에 앉기':'의자에 앉기':'가까운 가구 이용';
-}
+export function interactionPrompt(){return getInteractionPrompt(player,useHome.getState().data,connection.peer?.seat);}
+export function interactionLabel(){return interactionPrompt().label;}
 export function interact(){
  const {data,update,set}=useHome.getState();
  if(player.action==='sit'||player.action==='lie'){

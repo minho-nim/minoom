@@ -33,3 +33,7 @@ main{touch-action:auto}.panel,.modal,.editor-tools{touch-action:pan-x pan-y}
 @media(max-width:650px){.editing-placement .editor-tools{top:auto;bottom:103px;left:17px;right:17px;width:auto;max-height:calc(var(--app-height,100dvh) - 190px);overflow-y:auto;padding:15px 18px}.editing-placement .editor-tools h3{font-size:14px;display:inline-block;margin-right:12px}.editing-placement .editor-tools>p{display:inline-block;margin:0;font-size:11px}.editing-placement .editor-tools>p:last-child{display:block;margin-top:9px}.precision-controls{margin:8px 0;padding-top:5px}.rotation-buttons{margin:10px 0}.rotation-buttons button{min-height:44px}.editor-tools .button-row button{min-height:44px}}
 
 .lab-entry{display:flex;align-items:center;justify-content:center;min-height:44px;padding:12px;margin:16px 0;border:1px solid var(--line);border-radius:18px;color:inherit;text-decoration:none;background:var(--paper)}
+
+.joystick[aria-disabled=true]{opacity:.35;pointer-events:none}.joystick[data-active=true]{border-color:var(--accent)}
+.crosshair.is-ready{background:var(--accent);box-shadow:0 0 0 5px #dce2c640}.interaction-target{display:block;margin-top:8px;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--paper);border-radius:12px;padding:5px 9px;font-size:11px;color:#6a6358;pointer-events:none}
+@media(pointer:coarse){.interaction-target{max-width:132px;font-size:10px}}

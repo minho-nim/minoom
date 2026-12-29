@@ -1,5 +1,4 @@
 import {LookDrag} from '../controls';
-import {VirtualJoystick} from '../mobileInput';
 import {PLAYER_RADIUS, overlaps} from '../domain';
 import {roomObstacles} from './room';
 
@@ -29,11 +28,10 @@ export class LabController {
   pose = initialPose();
   private keys = new Set<string>();
   private drag = new LookDrag();
-  private stick = new VirtualJoystick();
   private axis: [number, number] = [0, 0];
   private cleanups: (() => void)[] = [];
   enabled = true;
-  bind(canvas: HTMLCanvasElement, joystick: HTMLElement) {
+  bind(canvas: HTMLCanvasElement) {
     const on = (target: EventTarget, name: string, listener: EventListener) => {
       target.addEventListener(name, listener); this.cleanups.push(() => target.removeEventListener(name, listener));
     };
@@ -46,14 +44,11 @@ export class LabController {
     on(canvas, 'pointermove', ((e: PointerEvent) => {const [x,y] = this.drag.move(e.pointerId,e.clientX,e.clientY);if(!this.enabled)return;this.pose.yaw -= x * .004; this.pose.pitch = Math.max(-1.2,Math.min(1.2,this.pose.pitch-y*.004));}) as EventListener);
     const end = ((e: PointerEvent) => this.drag.end(e.pointerId)) as EventListener;
     for(const name of ['pointerup','pointercancel','lostpointercapture'])on(canvas,name,end);
-    on(joystick,'pointerdown',((e: PointerEvent) => {if(!this.enabled)return;e.preventDefault();if(this.stick.start(e.pointerId,e.clientX,e.clientY))joystick.setPointerCapture(e.pointerId);}) as EventListener);
-    on(joystick,'pointermove',((e: PointerEvent) => {const value=this.stick.move(e.pointerId,e.clientX,e.clientY);if(value)this.axis=value;}) as EventListener);
-    const stopStick = ((e: PointerEvent) => {if(this.stick.end(e.pointerId))this.axis=[0,0];}) as EventListener;
-    for(const name of ['pointerup','pointercancel','lostpointercapture'])on(joystick,name,stopStick);
     on(window,'blur',this.resetInput);on(window,'minoom:input-reset',this.resetInput);
     on(document,'visibilitychange',this.resetInput);
   }
-  resetInput = () => {this.keys.clear();this.drag.end();this.stick.end();this.axis=[0,0];};
+  setMoveAxis(axis:[number,number]){if(this.enabled)this.axis=axis;}
+  resetInput = () => {this.keys.clear();this.drag.end();this.axis=[0,0];};
   update(dt: number) {
     if(!this.enabled)return this.pose;
     const k=this.keys;
