@@ -1,6 +1,7 @@
 import {PlacementDragController} from './PlacementDragController';
 import {PlacementFootprint} from './PlacementFootprint';
 import {isMouseFpsClick} from './mobileInput';
+import {nearbyInteraction,standingSpot} from './interactions';
 import {Suspense,useEffect,useRef,useState,useMemo,Component,type ReactNode} from 'react';
 import {Canvas,useFrame,useThree} from '@react-three/fiber';
 import {OrbitControls,useGLTF,Html,Loader} from '@react-three/drei';
@@ -20,13 +21,32 @@ function Model({i}:{i:Item}){const path=i.mode==='glb'?i.model:i.mode==='basic'?
 export function interactionLabel(){
  const {data}=useHome.getState();
  if(player.action==='sit'||player.action==='lie')return '일어나기';
- const door=doors.find(d=>Math.hypot(d.x-player.x,d.z-player.z)<1.8);
- if(door)return data.doors[door.id]?'문 닫기':'문 열기';
- const placement=data.placements.find(p=>Math.hypot(p.x-player.x,p.z-player.z)<1.9&&['소파','침대','의자','조명'].includes(data.items.find(i=>i.id===p.itemId)?.kind||''));
- const item=data.items.find(i=>i.id===placement?.itemId);
+ const target=nearbyInteraction(player,data,connection.peer?.seat);
+ if(target?.kind==='door')return data.doors[target.door.id]?'문 닫기':'문 열기';
+ const item=target?.kind==='furniture'?target.item:undefined;
  return item?item.kind==='침대'?'침대에 눕기':item.kind==='조명'?(data.lights?'조명 끄기':'조명 켜기'):item.kind==='소파'?'소파에 앉기':'의자에 앉기':'가까운 가구 이용';
 }
-export function interact(){const {data,update,set}=useHome.getState();if(player.action==='sit'||player.action==='lie'){const spots=[[1.4,0],[-1.4,0],[0,1.4],[0,-1.4],[2,0],[0,2]];const spot=spots.find(([x,z])=>canWalk(player.x+x,player.z+z,data));if(!spot){set({error:'일어설 공간이 없습니다. 주변 가구를 옮겨주세요.'});return}player.x+=spot[0];player.z+=spot[1];player.action='idle';player.seat='';return}const door=doors.find(d=>Math.hypot(d.x-player.x,d.z-player.z)<1.8);if(door){update({...data,doors:{...data.doors,[door.id]:!data.doors[door.id]}});return}const p=data.placements.find(p=>Math.hypot(p.x-player.x,p.z-player.z)<1.9&&['소파','침대','의자','조명'].includes(data.items.find(i=>i.id===p.itemId)?.kind||''));if(p){const i=data.items.find(i=>i.id===p.itemId)!;if(i.kind==='조명'){update({...data,lights:!data.lights});return}const partner=connection.peer;const occupied=partner?.seat===p.id||partner?.seat?.startsWith(p.id+':');if(occupied&&i.kind!=='소파'){set({error:'상대방이 사용 중이에요.'});return}const side=i.kind==='소파'?(occupied?(partner?.seat?.endsWith(':-0.55')?.55:-.55):.55):0;player.action=i.kind==='침대'?'lie':'sit';player.seat=i.kind==='소파'?p.id+':'+side:p.id;player.x=p.x+side*Math.cos(p.rotation);player.z=p.z-side*Math.sin(p.rotation);player.yaw=p.rotation+Math.PI;return}set({error:'문, 소파, 의자, 침대 또는 조명에 더 가까이 다가가세요.'})}
+export function interact(){
+ const {data,update,set}=useHome.getState();
+ if(player.action==='sit'||player.action==='lie'){
+  const spot=standingSpot(player,player.seat,data);
+  if(!spot){set({error:'일어설 공간이 없습니다. 주변 가구를 옮겨주세요.'});return}
+  Object.assign(player,spot,{action:'idle',seat:''});return;
+ }
+ const target=nearbyInteraction(player,data,connection.peer?.seat);
+ if(target?.kind==='door'){
+  const {door}=target;update({...data,doors:{...data.doors,[door.id]:!data.doors[door.id]}});return;
+ }
+ if(target?.kind==='furniture'){
+  const {placement:p,item:i,point,side}=target;
+  if(i.kind==='조명'){update({...data,lights:!data.lights});return}
+  const partner=connection.peer;
+  const occupied=partner?.seat===p.id||partner?.seat?.startsWith(p.id+':');
+  if(occupied&&i.kind!=='소파'){set({error:'상대방이 사용 중이에요.'});return}
+  Object.assign(player,point,{action:i.kind==='침대'?'lie':'sit',seat:i.kind==='소파'?p.id+':'+side:p.id,yaw:p.rotation+Math.PI});return;
+ }
+ set({error:'문, 소파, 의자, 침대 또는 조명에 더 가까이 다가가세요.'});
+}
 export function FirstPersonCamera({speed,sensitivity}:{speed:number;sensitivity:number}){const {camera,gl}=useThree();const keys=useRef(new Set<string>());const pitch=useRef(0);useEffect(()=>{
  const canvas=gl.domElement,drag=new LookDrag();let mouseDragFallback=false;const oldTouchAction=canvas.style.touchAction;canvas.style.touchAction='none';canvas.classList.add('look-canvas');
  const down=(e:KeyboardEvent)=>{if((e.target as HTMLElement).matches('input,textarea,select')||useHome.getState().panel)return;if(matchMedia('(pointer:fine)').matches&&document.pointerLockElement!==canvas&&!mouseDragFallback)return;keys.current.add(e.code);if(e.code==='KeyE'&&!e.repeat)interact();if(e.code==='Escape')cancel()};

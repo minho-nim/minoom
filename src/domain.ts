@@ -4,6 +4,7 @@ export type Item={id:string;name:string;kind:Kind;size:[number,number,number];ph
 export type Placement={id:string;itemId:string;x:number;z:number;rotation:number;scale:number};
 export type HomeData={assetVersion?:number;items:Item[];placements:Placement[];lights:boolean;doors:Record<string,boolean>};
 export type Rect={x:number;z:number;w:number;d:number;id?:string};
+export const PLAYER_RADIUS=.18;
 export const categories:Kind[]=['소파','침대','테이블','의자','책상','조명','수납장','장식품','기타'];
 // 12m × 10m. Two enclosed rooms north, bathroom south east, common living south west.
 export const walls:Rect[]=[{x:0,z:-5,w:12,d:.16},{x:0,z:5,w:12,d:.16},{x:-6,z:0,w:.16,d:10},{x:6,z:0,w:.16,d:10},{x:0,z:-2.5,w:.14,d:5},{x:-4,z:0,w:4,d:.14},{x:-.5,z:0,w:1,d:.14},{x:1,z:0,w:2,d:.14},{x:5,z:0,w:2,d:.14},{x:3.5,z:3.8,w:.14,d:2.4},{x:3.5,z:.6,w:.14,d:1.2},{x:4.75,z:1.2,w:2.5,d:.14}];
@@ -15,5 +16,5 @@ export function bounds(p:Placement,i:Item):Rect { const c=Math.abs(Math.cos(p.ro
 export const overlaps=(a:Rect,b:Rect,pad=0)=>Math.abs(a.x-b.x)<(a.w+b.w)/2+pad&&Math.abs(a.z-b.z)<(a.d+b.d)/2+pad;
 export function obstacles(data:HomeData):Rect[]{return [...walls,...doors.filter(d=>!data.doors[d.id]).map(d=>({x:d.x,z:d.z,w:d.axis==='x'?2:.14,d:d.axis==='x'?.14:1.4})),...data.placements.flatMap(p=>{const i=data.items.find(i=>i.id===p.itemId);return i?[bounds(p,i)]:[]}),{x:1,z:.5,w:2.4,d:.75},{x:5.3,z:4.5,w:1,d:.6},{x:5.2,z:2,w:.7,d:.7}];}
 export function validPlacement(p:Placement,i:Item,data:HomeData){const b=bounds(p,i);return b.w<=5&&b.d<=5&&Math.abs(b.x)+b.w/2<5.9&&Math.abs(b.z)+b.d/2<4.9&&!obstacles(data).filter(o=>o.id!==p.id).some(o=>overlaps(b,o,.03));}
-export function canWalk(x:number,z:number,data:HomeData){return Math.abs(x)<5.72&&Math.abs(z)<4.72&&!obstacles(data).some(o=>overlaps({x,z,w:.36,d:.36},o));}
+export function canWalk(x:number,z:number,data:HomeData){return Math.abs(x)<5.72&&Math.abs(z)<4.72&&!obstacles(data).some(o=>overlaps({x,z,w:PLAYER_RADIUS*2,d:PLAYER_RADIUS*2},o));}
 export interface PhotoReconstructionProvider { reconstruct(photos:Blob[],dimensions:Item['size']):Promise<Blob> }
