@@ -3,7 +3,7 @@
 // 사용: node bump-version.mjs <patch|minor|major> --title "짧은 제목" --why "소유자 \"요청\": 무엇을 왜" --news "새 소식 한 줄"
 //        [--pkg package.json] [--changelog CHANGELOG.md] [--readme README.md] [--dry]
 // 하는 일: package.json(과 옆 package-lock.json) 버전 → CHANGELOG 맨 위 항목 → README '## 새 소식' 맨 위 한 줄. 새 버전을 찍는다.
-// minoom미눔: auto는 사용하지 않는다. 기능 묶음 단위로 수동 선택하며 커밋·태그·푸시·배포는 실행하지 않는다.
+// minoom미눔: auto는 사용하지 않는다. 검증한 작업 단위로 수동 선택하며 커밋·태그·푸시·배포는 실행하지 않는다.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -61,7 +61,7 @@ function arg(name) { const i = process.argv.indexOf(`--${name}`); return i > 0 ?
 if (process.argv[1] && path.resolve(process.argv[1]) === new URL(import.meta.url).pathname) {
   let level = process.argv[2];
   if (!level || level.startsWith('--')) { console.error('단계(patch·minor·major)를 먼저 적어 주세요.'); process.exit(2); }
-  if (level === 'auto') throw new Error('minoom미눔은 커밋 대신 완료한 기능 묶음으로 단계를 직접 선택합니다.');
+  if (level === 'auto') throw new Error('minoom미눔은 검증한 작업을 확인해 patch·minor·major를 직접 선택합니다.');
   const r = bump({ level, title: arg('title'), why: arg('why'), news: arg('news'), pkg: arg('pkg'), changelog: arg('changelog'), readme: arg('readme'), dry: process.argv.includes('--dry') });
   console.log(`${r.from} → ${r.to} (${level})${process.argv.includes('--dry') ? ' [미리 보기, 파일 안 바꿈]' : ''}`);
   for (const f of r.files) console.log(`- ${f}`);

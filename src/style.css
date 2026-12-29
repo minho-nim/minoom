@@ -37,3 +37,5 @@ main{touch-action:auto}.panel,.modal,.editor-tools{touch-action:pan-x pan-y}
 .joystick[aria-disabled=true]{opacity:.35;pointer-events:none}.joystick[data-active=true]{border-color:var(--accent)}
 .crosshair.is-ready{background:var(--accent);box-shadow:0 0 0 5px #dce2c640}.interaction-target{display:block;margin-top:8px;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--paper);border-radius:12px;padding:5px 9px;font-size:11px;color:#6a6358;pointer-events:none}
 @media(pointer:coarse){.interaction-target{max-width:132px;font-size:10px}}
+
+.framing-buttons{display:flex;gap:8px;margin:12px 0}.framing-buttons button{flex:1;min-height:44px;padding:8px;font-size:11px}.framing-buttons button:first-child{background:var(--accent)}

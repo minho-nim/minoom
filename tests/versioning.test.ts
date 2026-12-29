@@ -20,7 +20,7 @@ function write(root:string,file:string,text:string){writeFileSync(path.join(root
 function read(root:string,file:string){return readFileSync(path.join(root,file),'utf8');}
 const metadata=['package.json','package-lock.json','CHANGELOG.md','README.md'];
 const options={level:'minor',title:'생활하기',why:'모바일 이동과 가구 이용 개선',news:'휴대폰에서 생활하기',today:'2026-12-30'};
-describe('큰 기능 묶음 단위 버전 관리',()=>{
+describe('작업 단위 버전 관리',()=>{
  it('현재 저장소의 기록과 번호가 일치한다',()=>{expect(checkVersion()).toBe(JSON.parse(read('.', 'package.json')).version);});
  it('잠금 파일 루트 번호가 다르면 거부한다',()=>{
   const root=fixture();write(root,'package-lock.json',JSON.stringify({version:'0.1.0',packages:{'':{version:'0.2.0'}}}));
