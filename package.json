@@ -7,7 +7,9 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
     "test": "vitest run",
-    "test:engine-lab": "node scripts/check-engine-lab.mjs"
+    "test:engine-lab": "node scripts/check-engine-lab.mjs",
+    "version:check": "node scripts/check-version.mjs",
+    "version:prepare": "node scripts/bump-version.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

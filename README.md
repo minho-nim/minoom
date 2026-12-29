@@ -1,8 +1,14 @@
 # minoom미눔
 
-3D 온라인 투룸 하우스 v0.1
+3D 투룸 하우스 · 로컬 개발 중
 
-독립 신규 프로젝트. 기존 프로젝트/저장소를 수정하거나 배포하지 않았습니다. 유료 API와 유료 3D 에셋을 사용하지 않습니다. 승인된 무료 CC0 에셋을 포함합니다. React 19, TypeScript, Vite, Three.js, React Three Fiber, drei, Zustand, Supabase로 구성했습니다.
+독립 신규 프로젝트. 기존 프로젝트/저장소를 수정하거나 배포하지 않았습니다. 유료 API와 유료 3D 에셋을 사용하지 않습니다. 승인된 무료 CC0 에셋을 포함합니다. 기본 집은 React 19, TypeScript, Vite, Three.js, React Three Fiber, drei, Zustand로 구성했습니다. 기존 Supabase 연결 코드는 남아 있으며 실제 2인 연결은 미검증입니다. 목표 서버인 Cloudflare로의 전환은 후순위입니다.
+
+## 새 소식
+
+- **v0.1.0** — 로컬 개발 기준선을 정하고 큰 버전별 완료 조건·변경 기록·버전 표시를 연결했습니다. 새 배포는 하지 않았습니다.
+
+버전 목표는 [ROADMAP.md](ROADMAP.md), 번호·태그·검사 규칙은 [VERSIONING.md](VERSIONING.md), 실제 변경은 [CHANGELOG.md](CHANGELOG.md)를 봅니다. 현재 번호는 package.json에서 읽으며 설정과 빌드의 version.json에서 확인할 수 있습니다.
 
 ## 실행
 
@@ -30,7 +36,9 @@ Vite가 출력하는 주소를 엽니다. `npm run build`는 `dist/`를 생성�
 - 로컬 저장은 localStorage입니다. 브라우저별로 분리되며 다른 기기와 공유되지 않습니다. 저장 용량 초과는 오류로 표시하며 기존 상태를 유지합니다. 특히 GLB는 작은 파일로 체험하세요.
 - 업로드 사진은 폼에서 미리 볼 수 있습니다. 모바일 파일 선택기는 기기에서 제공하는 사진 촬영/앨범 메뉴를 사용합니다.
 
-## 무료 Supabase 설정
+## 기존 Supabase 설정 · 참고용
+
+현재 개발 대상은 아닙니다. 아래는 남아 있는 기존 연결 코드의 설정 방법이며 Cloudflare 전환 완료를 뜻하지 않습니다.
 
 1. 별도의 새 Supabase 프로젝트를 만듭니다. SQL Editor에서 `supabase/001_home.sql`을 한 번 실행합니다. 기존 프로젝트에 적용하지 마세요.
 2. `.env.example`을 `.env`로 복사합니다. 프로젝트 URL과 공개 anon/publishable 키를 지정합니다. **service_role 키는 넣지 않습니다.**
