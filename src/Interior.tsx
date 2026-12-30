@@ -1,3 +1,4 @@
+import {hardwareFinish} from './surfaceDetail';
 import {homeLighting,homePalette} from './surfaceFinish';
 import {useMemo} from 'react';
 import * as THREE from 'three';
@@ -34,15 +35,15 @@ export function Kitchen({lit}:{lit:boolean}){
  <Box p={[1.3,.44,.5]} s={[1.8,.86,.68]} c={homePalette.wood} surface="veneer" r={.009}/><Box p={[1.3,.055,.47]} s={[1.7,.11,.55]} c="#766953" r={.004}/>
  <Box p={[1.2,1.26,.095]} s={[1.6,.59,.05]} c="#e3ded1" r={.002}/>
  {[.7,1.3,1.9].map(x=><group key={x}>
-  <Box p={[x,.47,.852]} s={[.574,.78,.022]} c="#d8d3c5" r={.006}/><Box p={[x,.78,.877]} s={[.17,.014,.025]} c="#8b8271" r={.004}/>
-  <Box p={[x,1.86,.24]} s={[.59,.62,.34]} c={homePalette.wood} surface="veneer" r={.009}/><Box p={[x,1.86,.419]} s={[.565,.59,.018]} c="#dcd7ca" r={.005}/><Box p={[x,1.6,.437]} s={[.15,.012,.018]} c="#8f8678" r={.003}/>
+  <Box p={[x,.47,.852]} s={[.574,.78,.022]} c="#d8d3c5" r={.006}/><Box p={[x,.78,.877]} s={[.17,.014,.025]} c="#8b8271" {...hardwareFinish} r={.004}/>
+  <Box p={[x,1.86,.24]} s={[.59,.62,.34]} c={homePalette.wood} surface="veneer" r={.009}/><Box p={[x,1.86,.419]} s={[.565,.59,.018]} c="#dcd7ca" r={.005}/><Box p={[x,1.6,.437]} s={[.15,.012,.018]} c="#8f8678" {...hardwareFinish} r={.003}/>
  </group>)}
  <mesh position={[1.3,.922,.5]} rotation={[-Math.PI/2,0,0]} geometry={worktop} castShadow receiveShadow><meshStandardMaterial color="#e6e1d5" roughness={.62}/></mesh>
  <Box p={[1.6,.887,.5]} s={[.5,.012,.38]} c="#929d9b" r={.005}/>{[-1,1].map(n=><group key={n}><Box p={[1.6+n*.247,.909,.5]} s={[.012,.043,.38]} c="#aeb7b4" r={.003}/><Box p={[1.6,.909,.5+n*.185]} s={[.5,.043,.012]} c="#aeb7b4" r={.003}/></group>)}
  <mesh position={[1.6,.889,.5]} rotation={[-Math.PI/2,0,0]}><circleGeometry args={[.024,16]}/><meshStandardMaterial color="#535f5c"/></mesh>
  <mesh position={[1.6,.963,.26]}><tubeGeometry args={[tap,20,.014,8,false]}/><meshStandardMaterial color="#a8b2ad" metalness={.75} roughness={.24}/></mesh>
  <Box p={[.79,.977,.5]} s={[.57,.018,.43]} c="#292e2e" r={.014}/>{[[-.14,-.09],[.14,.09]].map(([x,z],i)=><mesh key={i} rotation={[-Math.PI/2,0,0]} position={[.79+x,.988,.5+z]}><ringGeometry args={[.065,.069,32]}/><meshStandardMaterial color="#79817a" roughness={.5}/></mesh>)}
- <Box p={[.1,.95,.5]} s={[.6,1.9,.7]} c="#d7dbd5" r={.035}/><Box p={[.1,1.22,.864]} s={[.56,1.27,.025]} c="#e0e2dc" r={.014}/><Box p={[.1,.29,.864]} s={[.56,.51,.025]} c="#d8ddd7" r={.014}/><Box p={[.34,1.14,.892]} s={[.018,.35,.026]} c="#8c9690" r={.005}/><Box p={[.34,.36,.892]} s={[.018,.16,.026]} c="#8c9690" r={.005}/>
+ <Box p={[.1,.95,.5]} s={[.6,1.9,.7]} c="#d7dbd5" r={.035}/><Box p={[.1,1.22,.864]} s={[.56,1.27,.025]} c="#e0e2dc" r={.014}/><Box p={[.1,.29,.864]} s={[.56,.51,.025]} c="#d8ddd7" r={.014}/><Box p={[.34,1.14,.892]} s={[.018,.35,.026]} c="#8c9690" {...hardwareFinish} r={.005}/><Box p={[.34,.36,.892]} s={[.018,.16,.026]} c="#8c9690" {...hardwareFinish} r={.005}/>
  <Box p={[2.02,1.04,.22]} s={[.22,.2,.03]} c="#b58c60" r={.035}/><Box p={[1.3,1.54,.36]} s={[1.7,.015,.03]} c={lit?'#f0dfb9':'#a39b86'} r={.002}/>
  {lit&&<pointLight position={[1.3,1.47,.6]} intensity={homeLighting.kitchen} color="#ffecd3" distance={2.5}/>}
  </group>;

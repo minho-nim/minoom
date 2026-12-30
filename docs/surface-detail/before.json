@@ -1,0 +1,803 @@
+[
+  {
+    "mobile": false,
+    "view": "living",
+    "frame": 6,
+    "calls": 103,
+    "triangles": 66650,
+    "textures": 12,
+    "geometries": 257,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "kitchen",
+    "frame": 10,
+    "calls": 135,
+    "triangles": 90590,
+    "textures": 12,
+    "geometries": 260,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "bedroom",
+    "frame": 14,
+    "calls": 45,
+    "triangles": 29294,
+    "textures": 12,
+    "geometries": 260,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "studio",
+    "frame": 19,
+    "calls": 26,
+    "triangles": 17902,
+    "textures": 12,
+    "geometries": 260,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "close-sofa",
+    "frame": 23,
+    "calls": 68,
+    "triangles": 46210,
+    "textures": 12,
+    "geometries": 263,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "close-wood",
+    "frame": 27,
+    "calls": 20,
+    "triangles": 13606,
+    "textures": 12,
+    "geometries": 263,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "view": "close-metal",
+    "frame": 31,
+    "calls": 23,
+    "triangles": 11162,
+    "textures": 15,
+    "geometries": 269,
+    "dpr": 1,
+    "shadows": true,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "view": "living",
+    "frame": 8,
+    "calls": 64,
+    "triangles": 44402,
+    "textures": 11,
+    "geometries": 80,
+    "dpr": 1,
+    "shadows": false,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "view": "close-sofa",
+    "frame": 14,
+    "calls": 47,
+    "triangles": 25466,
+    "textures": 11,
+    "geometries": 88,
+    "dpr": 1,
+    "shadows": false,
+    "lights": [
+      {
+        "type": "AmbientLight",
+        "intensity": 0.28
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.05
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.15
+      },
+      {
+        "type": "PointLight",
+        "intensity": 3.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 0.8
+      },
+      {
+        "type": "PointLight",
+        "intensity": 1.6
+      },
+      {
+        "type": "PointLight",
+        "intensity": 2.2
+      }
+    ],
+    "materials": [
+      {
+        "finish": "oak",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": true,
+        "roughnessMap": true,
+        "normalScale": [
+          0.12,
+          0.12
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.66,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.94,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      },
+      {
+        "finish": "authored-soft",
+        "roughness": 0.92,
+        "metalness": 0,
+        "normalMap": false,
+        "roughnessMap": false,
+        "normalScale": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "physical": "{\"items\":[{\"id\":\"i0\",\"name\":\"패브릭 소파\",\"kind\":\"소파\",\"size\":[2.5,0.85,0.95],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i1\",\"name\":\"오크 커피 테이블\",\"kind\":\"테이블\",\"size\":[1.15,0.42,0.65],\"mode\":\"glb\",\"creator\":\"우리\",\"model\":\"/assets/models/modern_coffee_table_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_coffee_table_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/table.jpg\"}},{\"id\":\"i2\",\"name\":\"낮은 TV 수납장\",\"kind\":\"수납장\",\"size\":[0.45,0.5,2],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i3\",\"name\":\"따뜻한 플로어 램프\",\"kind\":\"조명\",\"size\":[0.45,1.7,0.45],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i4\",\"name\":\"우리의 침대\",\"kind\":\"침대\",\"size\":[1.8,0.7,2.1],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i5\",\"name\":\"침실 옷장\",\"kind\":\"수납장\",\"size\":[1.6,2.15,0.6],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i6\",\"name\":\"침대 옆 협탁\",\"kind\":\"수납장\",\"size\":[0.5,0.5,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i7\",\"name\":\"작업 책상\",\"kind\":\"책상\",\"size\":[1.6,0.75,0.7],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i8\",\"name\":\"작업 의자\",\"kind\":\"의자\",\"size\":[0.55,0.9,0.55],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i9\",\"name\":\"취미방 책장\",\"kind\":\"수납장\",\"size\":[0.65,1.8,1.4],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i10\",\"name\":\"함께 먹는 식탁\",\"kind\":\"테이블\",\"size\":[1.2,0.75,0.8],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i11\",\"name\":\"식탁 의자 A\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i12\",\"name\":\"식탁 의자 B\",\"kind\":\"의자\",\"size\":[0.5,0.85,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"i13\",\"name\":\"창가 화분\",\"kind\":\"장식품\",\"size\":[0.5,0.8,0.5],\"mode\":\"basic\",\"creator\":\"우리\"},{\"id\":\"builtin-modern-arm-chair-01\",\"name\":\"원목 라운지 체어\",\"kind\":\"의자\",\"size\":[0.83,0.9,0.86],\"mode\":\"glb\",\"model\":\"/assets/models/modern_arm_chair_01.glb\",\"modelAsset\":{\"origin\":\"builtin\",\"sourceUrl\":\"https://polyhaven.com/a/modern_arm_chair_01\",\"license\":\"CC0-1.0\",\"preview\":\"/assets/previews/chair.jpg\"},\"creator\":\"기본 제공 · Poly Haven\"}],\"placements\":[{\"id\":\"p0\",\"itemId\":\"i0\",\"x\":-4.5,\"z\":1.4,\"rotation\":1.5707963267948966,\"scale\":1},{\"id\":\"p1\",\"itemId\":\"i1\",\"x\":-2.9,\"z\":1.5,\"rotation\":0,\"scale\":1},{\"id\":\"p2\",\"itemId\":\"i2\",\"x\":-0.35,\"z\":2.2,\"rotation\":0,\"scale\":1},{\"id\":\"p3\",\"itemId\":\"i3\",\"x\":-5.2,\"z\":3.9,\"rotation\":0,\"scale\":1},{\"id\":\"p4\",\"itemId\":\"i4\",\"x\":-4,\"z\":-3.4,\"rotation\":0,\"scale\":1},{\"id\":\"p5\",\"itemId\":\"i5\",\"x\":-1.2,\"z\":-4.5,\"rotation\":0,\"scale\":1},{\"id\":\"p6\",\"itemId\":\"i6\",\"x\":-5.3,\"z\":-3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p7\",\"itemId\":\"i7\",\"x\":3.7,\"z\":-4.3,\"rotation\":0,\"scale\":1},{\"id\":\"p8\",\"itemId\":\"i8\",\"x\":3.7,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p9\",\"itemId\":\"i9\",\"x\":0.5,\"z\":-3.3,\"rotation\":0,\"scale\":1},{\"id\":\"p10\",\"itemId\":\"i10\",\"x\":1.8,\"z\":3.6,\"rotation\":0,\"scale\":1},{\"id\":\"p11\",\"itemId\":\"i11\",\"x\":1.8,\"z\":2.75,\"rotation\":0,\"scale\":1},{\"id\":\"p12\",\"itemId\":\"i12\",\"x\":1.8,\"z\":4.4,\"rotation\":3.141592653589793,\"scale\":1},{\"id\":\"p13\",\"itemId\":\"i13\",\"x\":-5.2,\"z\":-0.7,\"rotation\":0,\"scale\":1},{\"id\":\"builtin-lounge-placement\",\"itemId\":\"builtin-modern-arm-chair-01\",\"x\":-3.7,\"z\":4.05,\"rotation\":3.141592653589793,\"scale\":1}],\"doors\":{\"bedroom\":true,\"studio\":true,\"bath\":true}}",
+    "errors": []
+  }
+]

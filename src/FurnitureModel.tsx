@@ -1,5 +1,7 @@
 import {fitModel} from './modelFit';
 import {furnitureInstance,homePalette} from './surfaceFinish';
+import {useClothDetail} from './Materials';
+import type {ClothMaps} from './surfaceDetail';
 import {Component,Suspense,useEffect,useLayoutEffect,useMemo,useRef,useState,type ReactNode} from 'react';
 import {useThree} from '@react-three/fiber';
 import {Html} from '@react-three/drei';
@@ -22,7 +24,11 @@ function Fitted({item,children,onStatus,sourceKey}:{item:Item;children:ReactNode
  useLayoutEffect(()=>{if(!raw.current||!outer.current||!center.current)return;const fit=fitModel(raw.current,item.size);center.current.position.fromArray(fit.offset);outer.current.scale.fromArray(fit.scale);outer.current.updateMatrixWorld(true);gl.shadowMap.needsUpdate=true;invalidate();onStatus?.('ready');},[item.size[0],item.size[1],item.size[2],item.modelYaw,sourceKey,invalidate,onStatus,gl]);
  return <group ref={outer} userData={{furnitureModel:item.id,modelYaw:item.modelYaw||0}}><group ref={center}><group ref={raw} rotation={[0,item.modelYaw||0,0]}>{children}</group></group></group>;
 }
-function Glb({scene,item,onStatus}:{scene:THREE.Object3D;item:Item;onStatus?:(s:ModelStatus)=>void}){const instance=useMemo(()=>furnitureInstance(scene,item),[scene,item.kind,item.mode]);useEffect(()=>()=>instance.dispose(),[instance]);return <Fitted item={item} onStatus={onStatus} sourceKey={instance.scene}><primitive object={instance.scene} dispose={null}/></Fitted>;}
+type GlbProps={scene:THREE.Object3D;item:Item;onStatus?:(s:ModelStatus)=>void};
+function GlbView({scene,item,onStatus,cloth}:{cloth?:ClothMaps}&GlbProps){const instance=useMemo(()=>furnitureInstance(scene,item,cloth),[scene,item.kind,item.mode,cloth]);useEffect(()=>()=>instance.dispose(),[instance]);return <Fitted item={item} onStatus={onStatus} sourceKey={instance.scene}><primitive object={instance.scene} dispose={null}/></Fitted>;}
+function WovenGlb(props:GlbProps){const cloth=useClothDetail();return <GlbView {...props} cloth={cloth}/>;}
+class ClothBoundary extends Component<GlbProps,{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return {failed:true};}render(){return this.state.failed?<GlbView {...this.props}/>:<Suspense fallback={<GlbView {...this.props}/>}><WovenGlb {...this.props}/></Suspense>;}}
+function Glb(props:GlbProps){return props.item.mode==='basic'&&(props.item.kind==='소파'||props.item.kind==='침대')?<ClothBoundary {...props}/>:<GlbView {...props}/>;}
 export function FurnitureModel({i,retry=0,onStatus,labels=true}:{i:Item;retry?:number;onStatus?:(s:ModelStatus)=>void;labels?:boolean}){
  const path=i.mode==='glb'?i.model:i.mode==='basic'?(i.kind==='소파'?'/assets/models/minoom-sofa.glb':i.kind==='침대'?'/assets/models/minoom-bed.glb':undefined):undefined;
  const [resource,setResource]=useState({path:'',attempt:-1,scene:null as THREE.Object3D|null,failed:false});
