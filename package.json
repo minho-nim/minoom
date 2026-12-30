@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "private": true,
   "type": "module",
   "scripts": {
@@ -25,7 +25,9 @@
     "test:home-finish": "node scripts/check-home-finish.mjs",
     "test:material-light": "node scripts/check-material-light.mjs",
     "test:cloth-fallback": "node scripts/check-cloth-fallback.mjs",
-    "test:home-backup": "node scripts/check-home-backup.mjs"
+    "test:home-backup": "node scripts/check-home-backup.mjs",
+    "test:collection-shortcuts": "node scripts/check-collection-shortcuts.mjs",
+    "profile:compare": "node scripts/compare-home-profile.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

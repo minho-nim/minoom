@@ -24,8 +24,9 @@ export function validateBackupHome(value:unknown):HomeData{
  if(new Set(items.map(i=>i.id)).size!==items.length)return fail();const ids=new Set(items.map(i=>i.id));
  const placements:Placement[]=h.placements.map(value=>{const p=obj(value),itemId=text(p.itemId);if(!ids.has(itemId))return fail();return {id:text(p.id),itemId,x:number(p.x,-6,6),z:number(p.z,-5,5),rotation:number(p.rotation,-1e6,1e6),scale:number(p.scale,.05,20)};});
  if(new Set(placements.map(p=>p.id)).size!==placements.length)return fail();
+ let collection:HomeData['collection'];if(h.collection!==undefined){const c=obj(h.collection),list=(value:unknown,max:number)=>{if(!Array.isArray(value)||value.length>500)return fail();return [...new Set(value.map(id=>text(id,200)).filter(id=>ids.has(id)))].slice(0,max);};collection={favorites:list(c.favorites,500),recent:list(c.recent,12)};}
  const doors=obj(h.doors),safeDoors:Record<string,boolean>={};for(const key of ['bedroom','studio','bath']){if(typeof doors[key]!=='boolean')return fail();safeDoors[key]=doors[key];}
- return {items,placements,doors:safeDoors,lights:h.lights,...(h.assetVersion===undefined?{}:{assetVersion:number(h.assetVersion,0,1)})};
+ return {...(collection?{collection}:{}),items,placements,doors:safeDoors,lights:h.lights,...(h.assetVersion===undefined?{}:{assetVersion:number(h.assetVersion,0,1)})};
 }
 /** Detect a single path used as both a photo and a model before deduplicating. */
 export function backupRefs(home:HomeData){const refs=new Map<string,LocalAssetKind>();rewriteHomeAssets(home,(path,kind)=>{if(refs.has(path)&&refs.get(path)!==kind)throw Error('사진과 모델에 같은 파일이 연결되어 있어요. 가구 정보를 확인해주세요.');refs.set(path,kind);return path;});return refs;}

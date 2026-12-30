@@ -1,0 +1,21 @@
+{
+  "entries": [
+    {
+      "release": "0.1.10",
+      "protocol": "legacy",
+      "before": "home-profile-baseline.json",
+      "after": "home-profile-optimized.json",
+      "note": "이전 검토 자료이며 현재 설정과 직접 비교하지 않는다."
+    },
+    {
+      "release": "0.1.16",
+      "protocol": "home-route-v1",
+      "before": "v0.1.16/before.json",
+      "after": "v0.1.16/after.json",
+      "compare": "v0.1.16/compare.json",
+      "renderCostStable": true,
+      "timingNeedsReview": true,
+      "note": "v0.1.15 고정 소스와 v0.1.16 후보 작업본을 패치 번호 변경 전에 같은 조건으로 측정했다. 실제 아이폰 결과가 아니다."
+    }
+  ]
+}

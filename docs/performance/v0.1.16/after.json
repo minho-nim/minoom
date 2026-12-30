@@ -1,0 +1,282 @@
+[
+  {
+    "protocol": "home-route-v1",
+    "capturedAt": "2026-12-30T08:05:55.546Z",
+    "version": "0.1.15",
+    "label": "v016-candidate",
+    "sourceCommit": "3cb51a49c0eae94ebba2a56388441cdfec815a67",
+    "sourceDirty": true,
+    "sourceFingerprint": "d76351886328b8672123dc9bff6b3a67bc0291c5678808c07eac75c1a0850826",
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "profile": {
+      "name": "desktop",
+      "width": 1400,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false
+    },
+    "quality": "auto",
+    "life": {
+      "mode": "life",
+      "shadowUpdates": 0,
+      "fps": 0.2645438492453132,
+      "meanMs": 3780.09166666617,
+      "p95Ms": 8080.799999997019,
+      "frames": 24,
+      "durationMs": 90722.19999998808,
+      "elapsedMs": 103729.09999999404,
+      "drawCalls": {
+        "mean": 127.58333333333333,
+        "max": 156
+      },
+      "triangles": {
+        "mean": 88089,
+        "max": 110444
+      },
+      "framesOver33ms": 24,
+      "framesOver50ms": 24,
+      "geometryCount": 265,
+      "textureCount": 17,
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "samples": [
+        3184.2999999970198,
+        3511.7999999970198,
+        3898.2000000029802,
+        2923.3999999910593,
+        3107.2000000029802,
+        2980.1000000089407,
+        3593.2999999970198,
+        3312.7999999970198,
+        3909.7999999970198,
+        3605.6000000089407,
+        3382.8999999910593,
+        3897.5,
+        8080.799999997019,
+        121.20000000298023,
+        3619.7999999970198,
+        3562.800000011921,
+        3639.699999988079,
+        6696.4000000059605,
+        466.5,
+        4320.4000000059605,
+        13686.699999988079,
+        3529.800000011921,
+        1591.5999999940395,
+        99.59999999403954
+      ]
+    },
+    "overview": {
+      "mode": "overview",
+      "shadowUpdates": 0,
+      "fps": 0.7468166938423579,
+      "meanMs": 1339.016666666915,
+      "p95Ms": 2029.1999999880793,
+      "frames": 24,
+      "durationMs": 32136.40000000596,
+      "elapsedMs": 41419.29999999702,
+      "drawCalls": {
+        "mean": 157,
+        "max": 157
+      },
+      "triangles": {
+        "mean": 116794,
+        "max": 116794
+      },
+      "framesOver33ms": 23,
+      "framesOver50ms": 23,
+      "geometryCount": 160,
+      "textureCount": 23,
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "samples": [
+        12.400000005960464,
+        1319.2000000029802,
+        2265,
+        340.69999998807907,
+        1353.6000000089407,
+        1359.0999999940395,
+        1465.2999999970198,
+        1405.5,
+        1404.9000000059605,
+        1594.2999999970198,
+        1501.1000000089407,
+        2029.1999999880793,
+        1328.9000000059605,
+        1360.0999999940395,
+        1390,
+        1167.5,
+        1290.4000000059605,
+        1343.7999999970198,
+        1306,
+        1458.6000000089407,
+        1237.199999988079,
+        1413.1000000089407,
+        1403.2000000029802,
+        1387.2999999970198
+      ]
+    },
+    "paused": {
+      "frameloop": "never",
+      "frames": 0
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-route-v1",
+    "capturedAt": "2026-12-30T08:07:09.054Z",
+    "version": "0.1.15",
+    "label": "v016-candidate",
+    "sourceCommit": "3cb51a49c0eae94ebba2a56388441cdfec815a67",
+    "sourceDirty": true,
+    "sourceFingerprint": "d76351886328b8672123dc9bff6b3a67bc0291c5678808c07eac75c1a0850826",
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "profile": {
+      "name": "phone-size",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mobile": true
+    },
+    "quality": "auto",
+    "life": {
+      "mode": "life",
+      "shadowUpdates": 0,
+      "fps": 1.285333276207205,
+      "meanMs": 778.0083333334575,
+      "p95Ms": 1770.2000000029802,
+      "frames": 24,
+      "durationMs": 18672.20000000298,
+      "elapsedMs": 21630,
+      "drawCalls": {
+        "mean": 54.208333333333336,
+        "max": 72
+      },
+      "triangles": {
+        "mean": 40417,
+        "max": 48958
+      },
+      "framesOver33ms": 22,
+      "framesOver50ms": 22,
+      "geometryCount": 125,
+      "textureCount": 13,
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "samples": [
+        20.900000005960464,
+        506.70000000298023,
+        2323,
+        291.69999998807907,
+        7.900000005960464,
+        1078.4000000059605,
+        821.6999999880791,
+        1770.2000000029802,
+        100.5,
+        915,
+        847.9000000059605,
+        775.0999999940395,
+        766.2000000029802,
+        1016.5,
+        692.7999999970198,
+        734.9000000059605,
+        615.2000000029802,
+        877.7999999970198,
+        659.2000000029802,
+        698.3999999910593,
+        663.7000000029802,
+        673.7999999970198,
+        676,
+        1138.7000000029802
+      ]
+    },
+    "overview": {
+      "mode": "overview",
+      "shadowUpdates": 0,
+      "fps": 1.1221612826305025,
+      "meanMs": 891.1374999998758,
+      "p95Ms": 1268.2999999970198,
+      "frames": 24,
+      "durationMs": 21387.29999999702,
+      "elapsedMs": 25369.29999999702,
+      "drawCalls": {
+        "mean": 155.16666666666666,
+        "max": 156
+      },
+      "triangles": {
+        "mean": 116586,
+        "max": 116666
+      },
+      "framesOver33ms": 23,
+      "framesOver50ms": 23,
+      "geometryCount": 158,
+      "textureCount": 22,
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "samples": [
+        17.700000002980232,
+        2179.0999999940395,
+        840.9000000059605,
+        445.09999999403954,
+        148,
+        496.59999999403954,
+        1001.8000000119209,
+        1083.7999999970198,
+        1007.2000000029801,
+        908.0999999940395,
+        953.0999999940395,
+        932.6000000089407,
+        1268.2999999970198,
+        824,
+        629.2999999970198,
+        1061.7000000029802,
+        1083.4000000059605,
+        945,
+        977.3999999910593,
+        914.2999999970198,
+        913.6000000089407,
+        1081.3999999910593,
+        871.5,
+        803.4000000059605
+      ]
+    },
+    "paused": {
+      "frameloop": "never",
+      "frames": 0
+    },
+    "errors": []
+  }
+]
