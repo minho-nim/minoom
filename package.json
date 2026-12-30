@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,7 +16,8 @@
     "test:quick-tools": "node scripts/check-quick-tools.mjs",
     "test:wall-distances": "node scripts/check-wall-distances.mjs",
     "test:collection": "node scripts/check-collection.mjs",
-    "test:furniture-form": "node scripts/check-furniture-form.mjs"
+    "test:furniture-form": "node scripts/check-furniture-form.mjs",
+    "test:model-preview": "node scripts/check-model-preview.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",
