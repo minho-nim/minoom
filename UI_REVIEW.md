@@ -1,5 +1,7 @@
 # 미눔 가구 UI 개선 검토
 
+현재 프레임 분석과 Sweet Home 3D·RoomSketcher·Floorplanner 공식 기능 비교는 [FRAME_REVIEW.md](FRAME_REVIEW.md)에 별도로 정리했다. 화질 선택은 설정 안에만 두고 집 화면을 가리지 않는다. 기존 아래 검토는 당시 확인 기록이며 일부 외부 도움말 주소는 이후 없어질 수 있다.
+
 ## 범위와 기준
 
 가구를 찾고, 사진·크기·모델 준비 상태를 확인한 뒤 집에 놓는 흐름을 다듬었다. 기존 PRODUCT.md의 크림·우드·올리브색과 둥근 형태를 유지한다. 미노피아 `impeccable`의 Operate·Distill·Adapt, `screen-context`, `frontend-ui-engineering`, `ui-check`를 참고했다. 제품 화면은 집과 가구가 중심이며, 장식보다 탐색·선택·복구가 먼저다.
