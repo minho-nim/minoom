@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "private": true,
   "type": "module",
   "scripts": {
@@ -22,7 +22,8 @@
     "test:asset-handles": "node scripts/check-asset-handles.mjs",
     "profile:home": "node scripts/profile-home.mjs",
     "test:render-quality": "node scripts/check-render-quality.mjs",
-    "test:home-finish": "node scripts/check-home-finish.mjs"
+    "test:home-finish": "node scripts/check-home-finish.mjs",
+    "test:material-light": "node scripts/check-material-light.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",
