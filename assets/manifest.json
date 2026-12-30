@@ -61,13 +61,13 @@
   },
   {
     "path": "assets/models/minoom-bed.glb",
-    "bytes": 288032,
-    "sha256": "9c394d1dafe5ba7f7b7a3726fb452c68e211d7498d1abc76871e621bd52bcf1c"
+    "bytes": 288704,
+    "sha256": "c5b5a19c93f2b20285b5cace66178ce3a2a0f25e2a74cb1d2f952d07f0d8a197"
   },
   {
     "path": "assets/models/minoom-sofa.glb",
-    "bytes": 248612,
-    "sha256": "27ca21aacdebe48e6f60b102f992dfe53b21e2fca149ba36a468259194434c95"
+    "bytes": 244088,
+    "sha256": "bafefe15a4e8741a421d538c10c601a4b2e8d2250186e501e77ddc8e64345644"
   },
   {
     "path": "assets/models/modern_arm_chair_01.glb",
@@ -81,13 +81,13 @@
   },
   {
     "path": "assets/previews/basic-0.jpg",
-    "bytes": 6728,
-    "sha256": "b9bead18cd1e8ffddc13e976612d1a1b99d78a2c0fe0e7eecb84e20ab122e99a"
+    "bytes": 7196,
+    "sha256": "b1d57c1842875e2854907d68dc45c064b301ef7ac3db712af23a4ca3b8f4864f"
   },
   {
     "path": "assets/previews/basic-1.jpg",
-    "bytes": 10892,
-    "sha256": "355b0fc8ccce78f25730b7fca0d61e040764265f9c6dc96881ea552f28955a34"
+    "bytes": 10394,
+    "sha256": "a9d6791c2e951fdcbb85cdcb71cef7ae4573e5792a64e985ad7b5ed70bfc613e"
   },
   {
     "path": "assets/previews/basic-2.jpg",
