@@ -58,3 +58,11 @@
  .plan-bar{top:80px;max-width:calc(100% - 324px)}.plan-surface{top:140px}
  .plan-mode.editing-placement .editor-tools{left:auto;right:20px;top:80px;bottom:96px;width:272px;max-height:calc(var(--app-height,100dvh) - 176px)}
 }
+
+.placement-quick-tools{position:fixed;z-index:4;display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 3px 12px #40341d10;touch-action:manipulation}
+.placement-quick-tools button{width:44px;height:44px;min-height:44px;padding:8px;background:transparent;border:0;border-radius:8px}
+.placement-quick-tools button:hover{background:#eee8db}.placement-quick-tools button:last-child{color:#974b38}
+.editor-tools.dragging-tools{visibility:hidden;pointer-events:none}
+.detail-rotation{display:flex;align-items:center;gap:12px;margin-bottom:12px}.detail-rotation>span{font-size:12px;color:var(--secondary)}
+/* Keep in-world Html labels below the app's furniture tools and menus. */
+.viewport{isolation:isolate}

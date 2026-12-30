@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "version:prepare": "node scripts/bump-version.mjs",
     "test:plan": "node scripts/check-plan.mjs",
     "test:placement-3d": "node scripts/check-3d-placement.mjs",
-    "test:plan-usability": "node scripts/check-plan-usability.mjs"
+    "test:plan-usability": "node scripts/check-plan-usability.mjs",
+    "test:quick-tools": "node scripts/check-quick-tools.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

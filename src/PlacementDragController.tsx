@@ -3,6 +3,7 @@ import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import type {Placement} from './domain';
 import {useHome} from './store';
+import {selectionDragging} from './selectionOverlay';
 import {hasPlacementChanges,PlacementGesture} from './placementEditing';
 export function PlacementDragController({draft,onChange}:{draft:Placement|null|undefined;onChange:(p:Placement)=>void}){
  const {camera,scene,gl,controls}=useThree();const finishRef=useRef<()=>void>(()=>{});const latest=useRef({draft,onChange});latest.current={draft,onChange};
@@ -11,7 +12,7 @@ export function PlacementDragController({draft,onChange}:{draft:Placement|null|u
   const gesture=new PlacementGesture();let orbitEnabled=true;
   const floorPoint=(e:PointerEvent)=>{const rect=canvas.getBoundingClientRect();pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);raycaster.setFromCamera(pointer,camera);return raycaster.ray.intersectPlane(floor,new THREE.Vector3())};
   const stop=(e:PointerEvent)=>{e.preventDefault();e.stopImmediatePropagation()};
-  const finish=(cancel=false,id?:number)=>{const owner=gesture.pointerId,p=gesture.finish(id,cancel);if(!p)return;if(orbit)orbit.enabled=orbitEnabled;if(owner!==null&&canvas.hasPointerCapture(owner))canvas.releasePointerCapture(owner);canvas.classList.remove('moving-furniture');if(cancel)latest.current.onChange(p);};
+  const finish=(cancel=false,id?:number)=>{const owner=gesture.pointerId,p=gesture.finish(id,cancel);if(!p)return;selectionDragging(false);if(orbit)orbit.enabled=orbitEnabled;if(owner!==null&&canvas.hasPointerCapture(owner))canvas.releasePointerCapture(owner);canvas.classList.remove('moving-furniture');if(cancel)latest.current.onChange(p);};
   const cancel=()=>finish(true);
   finishRef.current=()=>finish();
   const outside=(e:PointerEvent)=>{if(e.target!==canvas)finish()};
@@ -28,7 +29,7 @@ export function PlacementDragController({draft,onChange}:{draft:Placement|null|u
    stop(e);useHome.getState().set({selected:p.id});latest.current.onChange({...p});
    if(selected!==p.id)return; // First touch only selects; the next drag moves the selected item.
    if(!gesture.start(e.pointerId,p,point.x,point.z))return;
-   orbitEnabled=orbit?.enabled??true;if(orbit)orbit.enabled=false;canvas.setPointerCapture(e.pointerId);canvas.classList.add('moving-furniture');
+   selectionDragging(true);orbitEnabled=orbit?.enabled??true;if(orbit)orbit.enabled=false;canvas.setPointerCapture(e.pointerId);canvas.classList.add('moving-furniture');
   };
   const move=(e:PointerEvent)=>{if(gesture.pointerId===null)return;stop(e);const point=floorPoint(e);if(point){const p=gesture.move(e.pointerId,point.x,point.z);if(p)latest.current.onChange(p);}};
   const up=(e:PointerEvent)=>{if(gesture.pointerId===null)return;stop(e);finish(false,e.pointerId);};

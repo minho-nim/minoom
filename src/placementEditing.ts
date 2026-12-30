@@ -1,4 +1,4 @@
-import type {Placement,HomeData} from './domain';
+import {validPlacement,type Placement,type HomeData} from './domain';
 export function movePlacement(p:Placement,x:number,z:number):Placement{
  if(!Number.isFinite(x)||!Number.isFinite(z))return {...p};
  const snap=(n:number)=>Math.round(Math.max(-5.8,Math.min(5.8,n))*20)/20;
@@ -26,4 +26,17 @@ export class PlacementGesture{
   const g=this.gesture;if(!g||(id!==undefined&&g.id!==id))return null;
   this.gesture=null;return {...(cancel?g.initial:g.last)};
  }
+}
+
+/** Copy a saved placement into the nearest free 5cm-grid spot, within 3m. No writes. */
+export function duplicatePlacement(data:HomeData,p:Placement,id:string):Placement|null{
+ const item=data.items.find(i=>i.id===p.itemId);
+ if(!item||!id.trim()||data.placements.some(v=>v.id===id)||hasPlacementChanges(p,data))return null;
+ const candidates:Placement[]=[];
+ for(let ring=1;ring<=12;ring++)for(let n=0;n<24;n++){
+  const angle=n*Math.PI/12,r=ring*.25;
+  candidates.push({...movePlacement(p,p.x+Math.cos(angle)*r,p.z+Math.sin(angle)*r),id});
+ }
+ candidates.sort((a,b)=>Math.hypot(a.x-p.x,a.z-p.z)-Math.hypot(b.x-p.x,b.z-p.z));
+ return candidates.find(copy=>validPlacement(copy,item,data))||null;
 }

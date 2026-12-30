@@ -1,6 +1,7 @@
 import {useEffect,useLayoutEffect,useRef,useState,type PointerEvent as ReactPointerEvent} from 'react';
 import {bounds,doors,fixedFixtures,validPlacement,walls,type HomeData,type Item,type Placement} from './domain';
 import {windowOpenings} from './architecture';
+import {publishSelectionAnchor,selectionDragging} from './selectionOverlay';
 import {PlacementGesture} from './placementEditing';
 import {zoomPlan,snapPlacement,type SnapGuide} from './planEditing';
 import {Magnet,Minus,Plus,Maximize2} from 'lucide-react';
@@ -28,7 +29,7 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
  const finish=(cancel=false,id?:number)=>{
   const owner=gesture.current.pointerId,p=gesture.current.finish(id,cancel);
   if(p&&cancel)latest.current.onChange(p);
-  if(p)setGuides([]);
+  if(p){setGuides([]);selectionDragging(false);}
   if(p&&owner!==null&&svg.current?.hasPointerCapture(owner))svg.current.releasePointerCapture(owner);
   if(pan.current&&(id===undefined||pan.current.id===id)){
    const owner=pan.current.id;pan.current=null;
@@ -47,6 +48,16 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
   const tools=document.querySelector('.editor-tools');if(tools)observer.observe(tools);
   return()=>observer.disconnect();
  },[current?.id]);
+ useLayoutEffect(()=>{
+  const el=svg.current;if(!current||!selectedItem||!el){publishSelectionAnchor(null,'plan');return;}
+  const matrix=el.getScreenCTM();if(!matrix)return;
+  const pixels=Math.max(.001,Math.abs(matrix.a)),w=Math.max(selectedItem.size[0]*current.scale,44/pixels),d=Math.max(selectedItem.size[2]*current.scale,44/pixels),c=Math.abs(Math.cos(current.rotation)),s=Math.abs(Math.sin(current.rotation));
+  const b={x:current.x,z:current.z,w:w*c+d*s,d:d*c+w*s};
+  const points=[[b.x-b.w/2,b.z-b.d/2],[b.x+b.w/2,b.z+b.d/2]].map(([x,z])=>{const q=el.createSVGPoint();q.x=x;q.y=z;return q.matrixTransform(matrix);});
+  const cx=(points[0].x+points[1].x)/2,cy=(points[0].y+points[1].y)/2;
+  publishSelectionAnchor({id:current.id,source:'plan',rect:{left:Math.min(points[0].x,cx-22),top:Math.min(points[0].y,cy-22),right:Math.max(points[1].x,cx+22),bottom:Math.max(points[1].y,cy+22)}},'plan');
+ },[current,selectedItem,view,layout]);
+ useEffect(()=>()=>{selectionDragging(false);publishSelectionAnchor(null,'plan');},[]);
  useEffect(()=>{
   const cancel=()=>{pinch.current=null;finish(true);pointers.current.clear();multi.current=false;};
   const hidden=()=>{if(document.hidden)cancel();};
@@ -68,7 +79,7 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
   if(blocked||multi.current||e.button!==0||(e.pointerType==='touch'&&!e.isPrimary))return;e.preventDefault();e.stopPropagation();
   if(current?.id!==p.id){onSelect(p);svg.current?.setPointerCapture(e.pointerId);return;}
   const at=point(e.clientX,e.clientY);if(!at||!gesture.current.start(e.pointerId,p,at.x,at.y))return;
-  svg.current?.setPointerCapture(e.pointerId);
+  selectionDragging(true);svg.current?.setPointerCapture(e.pointerId);
  };
  const touchStart=(e:ReactPointerEvent<SVGSVGElement>)=>{
   if(blocked||e.pointerType!=='touch')return;
@@ -95,7 +106,7 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
   const g=pan.current;if(g&&g.id===e.pointerId){e.preventDefault();setView(v=>({...v,x:clamp(g.x-(e.clientX-g.clientX)/g.scale,-6,6),z:clamp(g.z-(e.clientY-g.clientY)/g.scale,-5,5)}));}
  };
  return <section className="floor-plan" aria-label="집 평면도">
-  <div className="plan-bar"><label><span className="sr-only">가구</span><select aria-label="평면도 가구 선택" value={current?.id||''} disabled={blocked||!entries.length} onChange={e=>{const p=entries.find(v=>v.p.id===e.target.value)?.p;if(p)onSelect(p);}}><option value="">{entries.length?'가구 고르기':'배치된 가구 없음'}</option>{entries.map(({p,item},n)=><option key={p.id} value={p.id}>{item.name}{entries.some((v,i)=>i<n&&v.item.id===item.id)?` · ${n+1}`:''}</option>)}</select></label>
+  <div className="plan-bar"><label><span className="sr-only">가구</span><select aria-label="평면도 가구 선택" value={current?.id||''} disabled={blocked||!entries.length} onChange={e=>{const p=entries.find(v=>v.p.id===e.target.value)?.p;if(p)onSelect(p);}}><option value="">{entries.length?'가구 고르기':'배치된 가구 없음'}</option>{entries.map(({p,item},n)=><option key={p.id} value={p.id}>{item.name}{entries.some((v,i)=>i<n&&v.item.id===item.id)?` · ${entries.slice(0,n+1).filter(v=>v.item.id===item.id).length}`:''}</option>)}</select></label>
    <button className="plan-snap" aria-label="자동 맞춤" aria-pressed={snap} title="벽과 가구에 가까우면 맞추기" disabled={blocked} onClick={()=>{setSnap(v=>!v);setGuides([]);}}><Magnet size={17}/><span>맞춤</span></button><div className="plan-zoom" role="group" aria-label="평면도 확대 축소"><button aria-label="평면도 축소" disabled={view.zoom<=1||blocked} onClick={()=>zoom(1/1.35)}><Minus size={17}/></button><button aria-label="평면도 확대" disabled={view.zoom>=6||blocked} onClick={()=>zoom(1.35)}><Plus size={17}/></button><button aria-label="평면도 전체 보기" disabled={blocked} onClick={()=>{finish();setView(initialView);}}><Maximize2 size={17}/></button></div>
   </div>
   <div ref={surface} className="plan-surface" style={{right:layout.right,bottom:layout.bottom}}>
