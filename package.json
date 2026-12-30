@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "private": true,
   "type": "module",
   "scripts": {
@@ -24,7 +24,8 @@
     "test:render-quality": "node scripts/check-render-quality.mjs",
     "test:home-finish": "node scripts/check-home-finish.mjs",
     "test:material-light": "node scripts/check-material-light.mjs",
-    "test:cloth-fallback": "node scripts/check-cloth-fallback.mjs"
+    "test:cloth-fallback": "node scripts/check-cloth-fallback.mjs",
+    "test:home-backup": "node scripts/check-home-backup.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

@@ -34,3 +34,8 @@ export async function openLocalAsset(path:string):Promise<AssetHandle>{
 }
 export async function localStorageInfo(){const db=await database(),raw=savedRaw(),ids=raw?[...homeAssetRefs(readSavedHome(raw)).keys()].filter(p=>p.startsWith(LOCAL_ASSET_PREFIX)).map(p=>p.slice(LOCAL_ASSET_PREFIX.length)):[];const counts=await new Promise<{files:number;missing:number}>((resolve,reject)=>{let files=0,missing=0;const tx=assetTransaction(db,'readonly'),store=tx.objectStore('assets'),count=store.count();count.onsuccess=()=>{files=count.result;};for(const id of ids){const req=store.getKey(id);req.onsuccess=()=>{if(req.result===undefined)missing++;};}tx.oncomplete=()=>resolve({files,missing});tx.onabort=()=>reject(storageError(tx.error));tx.onerror=()=>{};});let estimate:StorageEstimate|null=null;try{if(navigator.storage?.estimate)estimate=await navigator.storage.estimate();}catch{}return {...counts,usage:typeof estimate?.usage==='number'?estimate.usage:null,quota:typeof estimate?.quota==='number'?estimate.quota:null};}
 // shortcut: retain unreferenced files after metadata failure/deletion; add cross-tab-safe cleanup with backup support.
+
+export async function readLocalAssetFile(path:string){if(!path.startsWith(LOCAL_ASSET_PREFIX))throw Error('이 기기의 파일 경로가 아닙니다.');return readAsset(path.slice(LOCAL_ASSET_PREFIX.length));}
+export async function saveLocalAssetBatch(files:{blob:Blob;kind:LocalAssetKind;name:string}[]){
+ const records=files.map(file=>({...file,id:crypto.randomUUID(),created:new Date().toISOString()}));await writeAssets(records);return records.map(r=>LOCAL_ASSET_PREFIX+r.id);
+}
