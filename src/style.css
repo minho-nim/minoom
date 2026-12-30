@@ -39,3 +39,28 @@ main{touch-action:auto}.panel,.modal,.editor-tools{touch-action:pan-x pan-y}
 @media(pointer:coarse){.interaction-target{max-width:132px;font-size:10px}}
 
 .framing-buttons{display:flex;gap:8px;margin:12px 0}.framing-buttons button{flex:1;min-height:44px;padding:8px;font-size:11px}.framing-buttons button:first-child{background:var(--accent)}
+
+/* Restrained corners and a shared HUD stack keep the house visible on short screens. */
+:root{--hud-edge:20px;--dock-bottom:max(20px,env(safe-area-inset-bottom));--dock-height:62px;--control-bottom:calc(var(--dock-bottom) + var(--dock-height) + 16px)}
+button{border-radius:10px}.viewport{border-radius:16px}.brand{border-radius:12px}.presence{border-radius:10px}.left-nav{border-radius:14px}.left-nav button{border-radius:10px;min-height:44px}.actions,.actions>button{border-radius:10px}.panel,.modal,.editor-tools,.editor-footer{border-radius:16px}.toast,.lock-notice,.lab-entry{border-radius:10px}
+.interaction-target{border-radius:8px;white-space:normal;overflow-wrap:anywhere;line-height:1.4;max-width:240px}
+@media(max-width:650px){.viewport{border-radius:16px}.left-nav{height:var(--dock-height);bottom:var(--dock-bottom);padding:4px}.left-nav button{min-height:50px;border-radius:10px}.panel{border-radius:16px}.modal{border-radius:16px}}
+@media(pointer:coarse){
+ .left-nav{height:var(--dock-height);bottom:var(--dock-bottom)}
+ .life-footer{right:var(--hud-edge);bottom:var(--control-bottom);max-width:calc(100% - 136px)}
+ .joystick{left:var(--hud-edge);bottom:var(--control-bottom);--joystick-travel:20px;width:84px;height:84px}
+ .joystick-thumb{width:40px;height:40px}
+ .actions>button{min-height:48px;max-width:160px}.interaction-target{max-width:160px;margin-top:6px}
+ .panel{bottom:calc(var(--dock-bottom) + var(--dock-height) + 12px);max-height:calc(var(--app-height,100dvh) - 170px)}
+ .panel-heading>button{min-width:44px;min-height:44px}
+ .compact-height{--hud-edge:16px;--dock-bottom:max(12px,env(safe-area-inset-bottom));--dock-height:56px;--control-bottom:calc(var(--dock-bottom) + var(--dock-height) + 12px)}
+ .compact-height header{top:max(12px,env(safe-area-inset-top));left:16px;right:16px;height:44px}
+ .compact-height .brand{padding:6px 12px}.compact-height .brand>span{font-size:23px}
+ .compact-height .left-nav{padding:4px;width:min(504px,calc(100% - 32px));max-width:calc(100% - 32px)}
+ .compact-height .left-nav button{min-height:44px;padding:4px 8px}
+ .compact-height .joystick{width:64px;height:64px;--joystick-travel:14px;box-shadow:inset 0 0 0 14px #fffaf119}
+ .compact-height .joystick-thumb{width:32px;height:32px}
+ .compact-height .life-footer{display:flex;flex-direction:row-reverse;align-items:center;gap:8px;max-width:calc(100% - 112px)}
+ .compact-height .interaction-target{margin:0;max-width:160px;padding:4px 8px}
+ .compact-height .panel{top:68px;bottom:calc(var(--dock-bottom) + var(--dock-height) + 8px);max-height:none;padding:12px 16px}
+}

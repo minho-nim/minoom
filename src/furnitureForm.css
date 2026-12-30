@@ -17,3 +17,5 @@
 .furniture-form-error{font-size:13px;line-height:1.6;color:#873b2f;margin:0 0 12px;max-height:96px;overflow:auto}
 @media(max-width:650px){.furniture-dialog{max-width:calc(100% - 24px);border-radius:24px}.furniture-form .panel-heading{padding:8px 16px;min-height:56px}.furniture-form-body{padding:20px 16px}.furniture-form-footer{padding:12px 16px}.furniture-form .furniture-camera{display:flex}.furniture-photo-preview{height:160px}.furniture-form .dimensions{gap:8px}}
 @media(max-height:550px){.furniture-dialog{max-height:calc(min(var(--app-height,100dvh),100dvh) - 16px)}.furniture-dialog .furniture-form{max-height:calc(min(var(--app-height,100dvh),100dvh) - 18px)}.furniture-form .panel-heading{min-height:48px}.furniture-form-body{padding:16px}.furniture-photo-preview{height:120px}.furniture-form-footer{padding:8px 16px}}
+
+.furniture-dialog{border-radius:16px}

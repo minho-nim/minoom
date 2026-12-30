@@ -24,6 +24,6 @@ export function MovementJoystick({onChange,disabled=false,className=''}:{onChang
   onPointerUp={e=>{if(pointer.current===e.pointerId)reset();}}
   onPointerCancel={e=>{if(pointer.current===e.pointerId)reset();}}
   onLostPointerCapture={e=>{if(pointer.current===e.pointerId)reset();}}>
-   <span className="joystick-thumb" style={{transform:`translate(${axis[0]*22}px,${axis[1]*22}px)`}}><Move size={18}/></span>
+   <span className="joystick-thumb" style={{transform:`translate(calc(${axis[0]} * var(--joystick-travel,22px)),calc(${axis[1]} * var(--joystick-travel,22px)))`}}><Move size={18}/></span>
  </div>;
 }

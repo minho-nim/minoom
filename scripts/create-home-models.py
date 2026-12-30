@@ -1,7 +1,7 @@
 """Own minoom sofa / bed: lightweight upholstered meshes, using approved ambientCG fabric.
 Blender 4.x. Exports real GLB furniture and matching catalog thumbnails.
 """
-import bpy,math
+import bpy,math,json,hashlib
 from pathlib import Path
 from mathutils import Vector
 root=Path(__file__).resolve().parents[1]/'public/assets';(root/'models').mkdir(exist_ok=True)
@@ -16,20 +16,20 @@ def line(name,points,material,radius=.004):
  curve=bpy.data.curves.new(name,'CURVE');curve.dimensions='3D';curve.bevel_depth=radius;curve.bevel_resolution=1;s=curve.splines.new('POLY');s.points.add(len(points)-1)
  for p,v in zip(s.points,points):p.co=(*v,1)
  obj=bpy.data.objects.new(name,curve);bpy.context.collection.objects.link(obj);obj.data.materials.append(material)
-def pillow(name,loc,width,depth,height,material,tilt=0):return box(name,loc,(width,depth,height),material,min(height*.47,.115),(tilt,0,.025))
+def pillow(name,loc,width,depth,height,material,tilt=0):return box(name,loc,(width,depth,height),material,min(height*.24,depth*.22,.035),(tilt,0,.025))
 def sofa():
  wood=mat('Smoked oak',(.3,.2,.12));linen=mat('Warm linen',(.9,.86,.78),True);seam=mat('Linen piping',(.68,.64,.55));accent=mat('Sage cotton',(.49,.55,.42));w,d=2.5,.95
  for x in [-1,1]:
   for y in [-1,1]:box('Oak foot',(x*1.06,y*.31,.09),(.085,.085,.18),wood,.012)
- box('Upholstered base',(0,0,.27),(2.45,.91,.27),linen,.11)
- box('Back rail',(0,.355,.56),(2.47,.23,.48),linen,.105)
- for x in [-1,1]:box('Soft arm',(x*1.12,-.015,.47),(.25,.9,.48),linen,.105)
- for x in [-.51,.51]:
-  pillow('Seat cushion',(x,-.075,.46),.99,.69,.2,linen)
-  pillow('Back cushion',(x,.29,.66),1.0,.2,.43,linen,math.radians(-9))
-  line('Seat seam',[(x-.43,-.39,.475),(x+.43,-.39,.475),(x+.46,.16,.475)],seam,.0028)
- pillow('Loose cushion',(-.86,.03,.66),.38,.17,.38,accent,math.radians(-16))
- pillow('Loose linen cushion',(.84,.04,.67),.37,.18,.36,linen,math.radians(-12))
+ box('Upholstered base',(0,0,.24),(2.45,.91,.21),linen,.035)
+ box('Back rail',(0,.395,.50),(2.47,.16,.55),linen,.025)
+ for x in [-1,1]:box('Soft arm',(x*1.14,-.015,.43),(.22,.9,.46),linen,.035)
+ for x in [-.515,.515]:
+  pillow('Seat cushion',(x,-.075,.405),1.01,.70,.15,linen)
+  pillow('Back cushion',(x,.24,.66),1.01,.14,.37,linen,math.radians(-5))
+  line('Seat seam',[(x-.43,-.426,.405),(x+.43,-.426,.405)],seam,.0015)
+ pillow('Loose cushion',(-.79,.04,.644),.34,.13,.32,accent,math.radians(-12))
+ pillow('Loose linen cushion',(.79,.04,.644),.34,.13,.32,linen,math.radians(-12))
 def bed():
  oak=mat('Natural oak',(.51,.35,.21));linen=mat('Ivory linen',(.93,.9,.82),True);blanket=mat('Oatmeal duvet',(.72,.7,.61));seam=mat('Duvet stitching',(.6,.58,.5));w,d=1.8,2.1
  box('Bed base',(0,0,.18),(1.77,2.06,.25),oak,.04)
@@ -57,6 +57,13 @@ for name,build,preview in [('minoom-sofa',sofa,'basic-0'),('minoom-bed',bed,'bas
  # Blender is Z-up. Front is -Y; export maps this to glTF front +Z.
  # Apply bevels/curves, then batch by material to keep mobile draw calls small.
  bpy.ops.object.select_all(action='SELECT');bpy.ops.object.convert(target='MESH')
+ # shortcut: static evaluated AABBs test cushion clearance; deforming upholstery needs mesh contact checks.
+ # Record evaluated part bounds before material batching, for contact regression checks.
+ bpy.context.view_layer.update();parts=[]
+ for obj in bpy.context.scene.objects:
+  points=[obj.matrix_world@Vector(c) for c in obj.bound_box]
+  parts.append({'name':obj.name,'min':[min(v[i] for v in points) for i in range(3)],'max':[max(v[i] for v in points) for i in range(3)]})
+ layout=root/'model-layout';layout.mkdir(exist_ok=True)
  batches={}
  for obj in list(bpy.context.scene.objects):
   if obj.type=='MESH':batches.setdefault(obj.active_material.name,[]).append(obj)
@@ -65,6 +72,8 @@ for name,build,preview in [('minoom-sofa',sofa,'basic-0'),('minoom-bed',bed,'bas
   for obj in objects:obj.select_set(True)
   bpy.context.view_layer.objects.active=objects[0];bpy.ops.object.join()
  bpy.ops.export_scene.gltf(filepath=str(root/'models'/f'{name}.glb'),export_format='GLB',export_image_format='JPEG',export_jpeg_quality=82,export_apply=True,export_cameras=False,export_lights=False)
+ model_hash=hashlib.sha256((root/'models'/f'{name}.glb').read_bytes()).hexdigest()
+ (layout/f'{name}.json').write_text(json.dumps({'axes':'Blender X width Y depth Z up','sha256':model_hash,'parts':parts},indent=2)+'\n')
  objects=[o for o in bpy.context.scene.objects if o.type=='MESH'];points=[o.matrix_world@Vector(c) for o in objects for c in o.bound_box];lo=Vector([min(v[i] for v in points) for i in range(3)]);hi=Vector([max(v[i] for v in points) for i in range(3)]);center=(lo+hi)/2;extent=max(hi-lo)
  bpy.ops.object.camera_add(location=center+Vector((1.5,-2.4,1.7))*extent);camera=bpy.context.object;camera.rotation_euler=(center-camera.location).to_track_quat('-Z','Y').to_euler();camera.data.type='ORTHO';camera.data.ortho_scale=extent*1.55;bpy.context.scene.camera=camera
  for pos,energy in [((2,-3,5),450),((-3,-1,3),240)]:

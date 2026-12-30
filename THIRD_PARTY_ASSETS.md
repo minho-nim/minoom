@@ -27,3 +27,5 @@ The `minoom-sofa.glb` and `minoom-bed.glb` models are created within this projec
 v0.1.12 runtime finish: the same bundled Wood Floor 050 maps provide low-contrast grain with an oak tint; furniture veneer samples a region inside one plank. No source image or GLB file is changed. Only instances of the project's own basic sofa/bed materials receive the soft-fabric finish. Uploaded GLB materials and original photos remain unchanged. See `MATERIAL_LIGHT_REVIEW.md` for scope and limits.
 
 v0.1.13 surface detail: approved Fabric 030 normal and roughness maps are reused as optional GLB-oriented views for the project's basic sofa/bed. The roughness weave also supplies small albedo contrast. Source images/GLBs are unchanged; uploaded GLB materials are untouched. Views share image sources but may require separate GPU uploads for UV orientation and separate renderer contexts. No new external assets were downloaded.
+
+자체 소파·침대 형상 보정: 팔걸이·쿠션의 모서리를 줄이고 소파의 접촉 간격을 재조정했다. 생성 스크립트와 부품 경계 기록(`public/assets/model-layout/`)을 함께 관리한다. 기존 승인 재질과 라이선스를 그대로 사용한다.

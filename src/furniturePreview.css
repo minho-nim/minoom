@@ -9,3 +9,5 @@
 .catalog-preview{width:calc(50% - 4px);min-height:44px;justify-content:center;font-size:13px;border-radius:10px;margin-right:8px;vertical-align:middle;padding:10px 8px}.catalog-preview+.catalog-place{display:inline-flex;width:calc(50% - 4px);padding:10px 12px;vertical-align:middle}
 @media(max-width:650px){.preview-heading{padding:8px 16px}.preview-body{padding:16px}.preview-comparison{grid-template-columns:1fr;gap:20px}.preview-photo>div{height:140px}.preview-stage{height:240px}.preview-photo>p{margin:8px 0 0}.preview-size{gap:8px}.preview-footer{padding:12px 16px}.preview-footer button{min-width:0;flex:1}.preview-turn{gap:4px}.preview-turn button{padding:8px;font-size:11px}.preview-turn>button:last-child{margin-left:0}.preview-calibration{margin-top:20px}}
 @media(max-height:550px){.preview-heading{padding:4px 16px}.preview-heading h2{font-size:18px}.preview-heading p{max-height:38px;overflow:auto}.preview-body{padding:16px}.preview-photo>div,.preview-stage{height:200px}.preview-footer{padding:8px 16px}}
+
+.furniture-preview-dialog{border-radius:16px}
