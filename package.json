@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,7 +14,8 @@
     "test:placement-3d": "node scripts/check-3d-placement.mjs",
     "test:plan-usability": "node scripts/check-plan-usability.mjs",
     "test:quick-tools": "node scripts/check-quick-tools.mjs",
-    "test:wall-distances": "node scripts/check-wall-distances.mjs"
+    "test:wall-distances": "node scripts/check-wall-distances.mjs",
+    "test:collection": "node scripts/check-collection.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",
