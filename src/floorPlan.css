@@ -87,3 +87,7 @@ main:has(.wall-distance-form) .view-switch,
 main:has(.wall-distance-form) .placement-history,
 main:has(.wall-distance-form) .placement-quick-tools{visibility:hidden!important;pointer-events:none}
 main:has(.wall-distance-form) .plan-canvas{pointer-events:none}
+/* Keep the full-height mobile tray below the view/history row, including its close target. */
+@media(max-width:650px) and (min-height:551px){
+ .editing-placement .editor-tools{max-height:calc(var(--app-height,100dvh) - 252px)}
+}

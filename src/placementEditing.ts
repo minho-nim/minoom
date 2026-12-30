@@ -1,14 +1,16 @@
+import {finishKey} from './furnitureFinishes';
 import {validPlacement,type Placement,type HomeData} from './domain';
+export function clonePlacement(p:Placement):Placement{return {...p,...(p.finish?{finish:{...p.finish}}:{})};}
 export function movePlacement(p:Placement,x:number,z:number):Placement{
  if(!Number.isFinite(x)||!Number.isFinite(z))return {...p};
  const snap=(n:number)=>Math.round(Math.max(-5.8,Math.min(5.8,n))*20)/20;
  return {...p,x:snap(x),z:snap(z)};
 }
 export function rotatePlacement(p:Placement,delta:number):Placement{return {...p,rotation:Math.atan2(Math.sin(p.rotation+delta),Math.cos(p.rotation+delta))}}
-export function commitPlacement(data:HomeData,p:Placement):HomeData{return {...data,placements:data.placements.some(v=>v.id===p.id)?data.placements.map(v=>v.id===p.id?{...p}:v):[...data.placements,{...p}]}}
+export function commitPlacement(data:HomeData,p:Placement):HomeData{return {...data,placements:data.placements.some(v=>v.id===p.id)?data.placements.map(v=>v.id===p.id?clonePlacement(p):v):[...data.placements,clonePlacement(p)]}}
 export function hasPlacementChanges(p:Placement,data:HomeData){
  const saved=data.placements.find(v=>v.id===p.id);
- return !saved||saved.itemId!==p.itemId||(['x','z','scale'] as const).some(k=>Math.abs(saved[k]-p[k])>1e-6)||Math.abs(Math.atan2(Math.sin(saved.rotation-p.rotation),Math.cos(saved.rotation-p.rotation)))>1e-6;
+ return !saved||saved.itemId!==p.itemId||finishKey(saved.finish)!==finishKey(p.finish)||(['x','z','scale'] as const).some(k=>Math.abs(saved[k]-p[k])>1e-6)||Math.abs(Math.atan2(Math.sin(saved.rotation-p.rotation),Math.cos(saved.rotation-p.rotation)))>1e-6;
 }
 /** Shared by 3D floor rays and the plan: only one pointer owns a furniture drag. */
 export class PlacementGesture{
@@ -38,5 +40,5 @@ export function duplicatePlacement(data:HomeData,p:Placement,id:string):Placemen
   candidates.push({...movePlacement(p,p.x+Math.cos(angle)*r,p.z+Math.sin(angle)*r),id});
  }
  candidates.sort((a,b)=>Math.hypot(a.x-p.x,a.z-p.z)-Math.hypot(b.x-p.x,b.z-p.z));
- return candidates.find(copy=>validPlacement(copy,item,data))||null;
+ const found=candidates.find(copy=>validPlacement(copy,item,data));return found?clonePlacement(found):null;
 }

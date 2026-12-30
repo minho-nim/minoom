@@ -15,3 +15,6 @@ export function clothShader(shader:Parameters<MeshStandardMaterial['onBeforeComp
   roughnessFactor = 0.80 + 0.16 * fabricWeave;
   diffuseColor.rgb *= 1.0 + clamp((fabricWeave - 0.70) * 0.40, -0.075, 0.075);
  #endif`);}
+
+export const presetClothProgramKey=()=> 'minoom-preset-cloth-v1';
+export function presetClothShader(shader:Parameters<MeshStandardMaterial['onBeforeCompile']>[0]){clothShader(shader);shader.fragmentShader=shader.fragmentShader.replace('0.80 + 0.16 * fabricWeave','roughness * (0.90 + 0.10 * fabricWeave)');}

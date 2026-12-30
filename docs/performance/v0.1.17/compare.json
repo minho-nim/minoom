@@ -1,0 +1,143 @@
+{
+  "protocol": "home-route-v1",
+  "created": "2026-12-30T09:16:27.451Z",
+  "before": {
+    "version": "0.1.16",
+    "label": "v016-before",
+    "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+    "fingerprint": "2ef202a2c929f62fca0053cec1cbaf59edef083fa5749bd14d90aa3198c8f8d0"
+  },
+  "after": {
+    "version": "0.1.16",
+    "label": "v017-candidate",
+    "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+    "dirty": true,
+    "fingerprint": "83a2251016563fd1240ef9db0f7275bc05bea0e8b7514765720c0d6225f2dd12"
+  },
+  "rows": [
+    {
+      "profile": "desktop",
+      "quality": "auto",
+      "mode": "life",
+      "frames": 24,
+      "fpsBefore": 0.2516884097487311,
+      "fpsAfter": 0.18864305903585857,
+      "fpsChangePercent": -25.048968594069464,
+      "p95BeforeMs": 7350.199999988079,
+      "p95AfterMs": 7616.399999991059,
+      "drawCalls": [
+        156,
+        156
+      ],
+      "triangles": [
+        110444,
+        110444
+      ],
+      "geometry": [
+        265,
+        265
+      ],
+      "textures": [
+        17,
+        17
+      ],
+      "sameRenderCost": true,
+      "renderCostIncreased": false,
+      "timingReview": true
+    },
+    {
+      "profile": "desktop",
+      "quality": "auto",
+      "mode": "overview",
+      "frames": 24,
+      "fpsBefore": 0.6716010689650347,
+      "fpsAfter": 0.6738998584811425,
+      "fpsChangePercent": 0.3422849698036412,
+      "p95BeforeMs": 3189,
+      "p95AfterMs": 1807.7999999970198,
+      "drawCalls": [
+        157,
+        157
+      ],
+      "triangles": [
+        116794,
+        116794
+      ],
+      "geometry": [
+        160,
+        160
+      ],
+      "textures": [
+        23,
+        23
+      ],
+      "sameRenderCost": true,
+      "renderCostIncreased": false,
+      "timingReview": false
+    },
+    {
+      "profile": "phone-size",
+      "quality": "auto",
+      "mode": "life",
+      "frames": 24,
+      "fpsBefore": 1.2583958598772278,
+      "fpsAfter": 0.8957530110366229,
+      "fpsChangePercent": -28.817867286688724,
+      "p95BeforeMs": 1329.2000000029802,
+      "p95AfterMs": 2346.4000000059605,
+      "drawCalls": [
+        72,
+        72
+      ],
+      "triangles": [
+        48958,
+        48958
+      ],
+      "geometry": [
+        125,
+        125
+      ],
+      "textures": [
+        13,
+        13
+      ],
+      "sameRenderCost": true,
+      "renderCostIncreased": false,
+      "timingReview": true
+    },
+    {
+      "profile": "phone-size",
+      "quality": "auto",
+      "mode": "overview",
+      "frames": 24,
+      "fpsBefore": 0.7483886257404118,
+      "fpsAfter": 0.815527646387295,
+      "fpsChangePercent": 8.971143913425973,
+      "p95BeforeMs": 1529.2000000029802,
+      "p95AfterMs": 1704.7999999970198,
+      "drawCalls": [
+        156,
+        156
+      ],
+      "triangles": [
+        116666,
+        116666
+      ],
+      "geometry": [
+        158,
+        158
+      ],
+      "textures": [
+        22,
+        22
+      ],
+      "sameRenderCost": true,
+      "renderCostIncreased": false,
+      "timingReview": false
+    }
+  ],
+  "renderCostStable": true,
+  "renderCostIncreased": false,
+  "timingNeedsReview": true,
+  "limitation": "같은 클라우드 소프트웨어 GPU의 작은 표본 비교다. 실제 아이폰 FPS나 메모리 바이트 측정이 아니다."
+}

@@ -1,0 +1,235 @@
+{
+  "before": {
+    "groups": {
+      "p0": [
+        {
+          "uuid": "2cb5286a-4a2e-4db6-84fb-49a8a1ac0b1b",
+          "name": "Smoked oak",
+          "color": "bfa580",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "d1281a7e-bbe9-4416-82ac-0333a8801603",
+          "name": "Warm linen",
+          "color": "f0ebdf",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "85fce090-69af-4a59-a07b-880d980fccda",
+          "name": "Linen piping",
+          "color": "f0ebdf",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "3caf3ddd-25e2-4aef-bf7e-1e3159233151",
+          "name": "Sage cotton",
+          "color": "a3ad94",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        }
+      ],
+      "p7": [
+        {
+          "uuid": "5cbde1bb-85da-4c5d-b0f6-83307430b70f",
+          "name": "",
+          "color": "c4aa84",
+          "key": "minoom-oak-grain-v2",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "4e3b6f27-75b2-454e-852f-fec2b7f79cab",
+          "name": "",
+          "color": "c4aa84",
+          "key": "minoom-oak-grain-v2",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "a591c085-4215-4d2d-9510-67f4fcb59564",
+          "name": "",
+          "color": "c4aa84",
+          "key": "minoom-oak-grain-v2",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "277f64bb-933b-4657-83b2-32081c2a1076",
+          "name": "",
+          "color": "c4aa84",
+          "key": "minoom-oak-grain-v2",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "a536da6f-9dbe-400b-ad04-5b3028688a73",
+          "name": "",
+          "color": "c4aa84",
+          "key": "minoom-oak-grain-v2",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "3d50485c-02a9-4f25-bd8a-d0de8ddec339",
+          "name": "",
+          "color": "323a39",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "ba3e01b9-d2aa-4fa4-9825-fbc4c1ed4c89",
+          "name": "",
+          "color": "343d3a",
+          "key": "onBeforeCompile() {\n  }"
+        }
+      ],
+      "finish-copy": [
+        {
+          "uuid": "303b09bf-a568-4800-b002-01a85bb0c8d4",
+          "name": "Smoked oak",
+          "color": "bfa580",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "45148849-8bfa-4842-ba97-dece45382766",
+          "name": "Warm linen",
+          "color": "f0ebdf",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "52e22775-8644-48b1-b28a-5b6773ac3471",
+          "name": "Linen piping",
+          "color": "f0ebdf",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "bc4144ac-9b46-4389-9205-7cfe373356c3",
+          "name": "Sage cotton",
+          "color": "a3ad94",
+          "key": "minoom-woven-cloth-v2",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        }
+      ]
+    },
+    "calls": 161,
+    "triangles": 121018,
+    "geometry": 159,
+    "textures": 23,
+    "programs": 8
+  },
+  "after": {
+    "groups": {
+      "p0": [
+        {
+          "uuid": "2cb5286a-4a2e-4db6-84fb-49a8a1ac0b1b",
+          "name": "Smoked oak",
+          "color": "77553e",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "d1281a7e-bbe9-4416-82ac-0333a8801603",
+          "name": "Warm linen",
+          "color": "91a07e",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "85fce090-69af-4a59-a07b-880d980fccda",
+          "name": "Linen piping",
+          "color": "91a07e",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "3caf3ddd-25e2-4aef-bf7e-1e3159233151",
+          "name": "Sage cotton",
+          "color": "91a07e",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        }
+      ],
+      "p7": [
+        {
+          "uuid": "5cbde1bb-85da-4c5d-b0f6-83307430b70f",
+          "name": "",
+          "color": "77553e",
+          "key": "minoom-preset-oak-v1",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "4e3b6f27-75b2-454e-852f-fec2b7f79cab",
+          "name": "",
+          "color": "77553e",
+          "key": "minoom-preset-oak-v1",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "a591c085-4215-4d2d-9510-67f4fcb59564",
+          "name": "",
+          "color": "77553e",
+          "key": "minoom-preset-oak-v1",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "277f64bb-933b-4657-83b2-32081c2a1076",
+          "name": "",
+          "color": "77553e",
+          "key": "minoom-preset-oak-v1",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "a536da6f-9dbe-400b-ad04-5b3028688a73",
+          "name": "",
+          "color": "77553e",
+          "key": "minoom-preset-oak-v1",
+          "normal": "c4788765-b03b-4d93-9123-ba92660d68e7"
+        },
+        {
+          "uuid": "3d50485c-02a9-4f25-bd8a-d0de8ddec339",
+          "name": "",
+          "color": "323a39",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "ba3e01b9-d2aa-4fa4-9825-fbc4c1ed4c89",
+          "name": "",
+          "color": "343d3a",
+          "key": "onBeforeCompile() {\n  }"
+        }
+      ],
+      "finish-copy": [
+        {
+          "uuid": "303b09bf-a568-4800-b002-01a85bb0c8d4",
+          "name": "Smoked oak",
+          "color": "c4aa84",
+          "key": "onBeforeCompile() {\n  }"
+        },
+        {
+          "uuid": "45148849-8bfa-4842-ba97-dece45382766",
+          "name": "Warm linen",
+          "color": "c9b89b",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "52e22775-8644-48b1-b28a-5b6773ac3471",
+          "name": "Linen piping",
+          "color": "c9b89b",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        },
+        {
+          "uuid": "bc4144ac-9b46-4389-9205-7cfe373356c3",
+          "name": "Sage cotton",
+          "color": "c9b89b",
+          "key": "minoom-preset-cloth-v1",
+          "normal": "2384ead3-8a45-4cd1-b285-d8afdd8b2898"
+        }
+      ]
+    },
+    "calls": 161,
+    "triangles": 121018,
+    "geometry": 159,
+    "textures": 23,
+    "programs": 11
+  },
+  "errors": []
+}

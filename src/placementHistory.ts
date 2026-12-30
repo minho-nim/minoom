@@ -1,5 +1,6 @@
+import {clonePlacement} from './placementEditing';
 import type {Placement} from './domain';
-const copy=(p:Placement[])=>p.map(v=>({...v}));
+const copy=(p:Placement[])=>p.map(clonePlacement);
 const same=(a:Placement[],b:Placement[])=>JSON.stringify(a)===JSON.stringify(b);
 type Change={before:Placement[];after:Placement[]};
 // shortcut: 최근 30건을 현재 세션에만 보관한다. 기기 간 기록이 필요해질 때 별도 영구 이력으로 확장한다.

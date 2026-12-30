@@ -1,0 +1,419 @@
+{
+  "width": 400,
+  "checks": [
+    "실제 3D 색/거칠기·재질 재사용·형상/텍스처/콜 유지",
+    "취소·저장 실패 유지/재시도·실행 취소/다시 실행",
+    "복제 배치별 독립 마감·연결 GLB 원본 정책",
+    "작은 화면·새로고침 보존",
+    "ZIP 새 보관함 마감 복원·이전 앱의 새 형식 차단"
+  ],
+  "before": {
+    "materials": [
+      {
+        "id": "2aaf6049-290b-471c-b04c-f3ed3a281528",
+        "name": "Smoked oak",
+        "color": "bfa580",
+        "roughness": 0.66,
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      },
+      {
+        "id": "7d8a13e1-ae7a-48d9-8cf2-073a7e37c7b8",
+        "name": "Warm linen",
+        "color": "f0ebdf",
+        "roughness": 0.94,
+        "normal": true,
+        "key": "minoom-woven-cloth-v2"
+      },
+      {
+        "id": "68191fc7-6c21-46ce-a6cb-84b102cb39b9",
+        "name": "Linen piping",
+        "color": "f0ebdf",
+        "roughness": 0.94,
+        "normal": true,
+        "key": "minoom-woven-cloth-v2"
+      },
+      {
+        "id": "7610756b-65af-4a30-8283-5e0860274f26",
+        "name": "Sage cotton",
+        "color": "a3ad94",
+        "roughness": 0.92,
+        "normal": true,
+        "key": "minoom-woven-cloth-v2"
+      },
+      {
+        "id": "489d77d0-40ba-420a-beef-de96f549ff6b",
+        "name": "",
+        "color": "7a9658",
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      }
+    ],
+    "camera": {
+      "position": [
+        -1.9999999999999996,
+        2.2,
+        4
+      ],
+      "quaternion": [
+        -0.20772720730823027,
+        0.36411981889967815,
+        0.08366734747521094,
+        0.9040276211459753
+      ],
+      "aspect": 0.4318181818181818,
+      "view": null,
+      "target": [
+        -4.5,
+        0.45,
+        1.4
+      ]
+    },
+    "frame": 17,
+    "calls": 25,
+    "triangles": 22900,
+    "geometry": 157,
+    "textures": 22,
+    "programs": 9,
+    "programKeys": [
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,minoom-oak-grain-v2",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,uv,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,0,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,2,srgb,onBeforeCompile() {\n  }"
+    ]
+  },
+  "changed": {
+    "materials": [
+      {
+        "id": "2aaf6049-290b-471c-b04c-f3ed3a281528",
+        "name": "Smoked oak",
+        "color": "77553e",
+        "roughness": 0.68,
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      },
+      {
+        "id": "7d8a13e1-ae7a-48d9-8cf2-073a7e37c7b8",
+        "name": "Warm linen",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "68191fc7-6c21-46ce-a6cb-84b102cb39b9",
+        "name": "Linen piping",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "7610756b-65af-4a30-8283-5e0860274f26",
+        "name": "Sage cotton",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "489d77d0-40ba-420a-beef-de96f549ff6b",
+        "name": "",
+        "color": "7a9658",
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      }
+    ],
+    "camera": {
+      "position": [
+        -1.9999999999999996,
+        2.2,
+        4
+      ],
+      "quaternion": [
+        -0.20772720730823027,
+        0.36411981889967815,
+        0.08366734747521094,
+        0.9040276211459753
+      ],
+      "aspect": 0.4318181818181818,
+      "view": null,
+      "target": [
+        -4.5,
+        0.45,
+        1.4
+      ]
+    },
+    "frame": 25,
+    "calls": 25,
+    "triangles": 22900,
+    "geometry": 157,
+    "textures": 22,
+    "programs": 11,
+    "programKeys": [
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,minoom-oak-grain-v2",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,uv,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,0,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,2,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1"
+    ]
+  },
+  "again": {
+    "materials": [
+      {
+        "id": "2aaf6049-290b-471c-b04c-f3ed3a281528",
+        "name": "Smoked oak",
+        "color": "77553e",
+        "roughness": 0.68,
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      },
+      {
+        "id": "7d8a13e1-ae7a-48d9-8cf2-073a7e37c7b8",
+        "name": "Warm linen",
+        "color": "c9b89b",
+        "roughness": 0.9,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "68191fc7-6c21-46ce-a6cb-84b102cb39b9",
+        "name": "Linen piping",
+        "color": "c9b89b",
+        "roughness": 0.9,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "7610756b-65af-4a30-8283-5e0860274f26",
+        "name": "Sage cotton",
+        "color": "c9b89b",
+        "roughness": 0.9,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "489d77d0-40ba-420a-beef-de96f549ff6b",
+        "name": "",
+        "color": "7a9658",
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      }
+    ],
+    "camera": {
+      "position": [
+        -1.9999999999999996,
+        2.2,
+        4
+      ],
+      "quaternion": [
+        -0.20772720730823027,
+        0.36411981889967815,
+        0.08366734747521094,
+        0.9040276211459753
+      ],
+      "aspect": 0.4318181818181818,
+      "view": null,
+      "target": [
+        -4.5,
+        0.45,
+        1.4
+      ]
+    },
+    "frame": 29,
+    "calls": 25,
+    "triangles": 22900,
+    "geometry": 157,
+    "textures": 22,
+    "programs": 11,
+    "programKeys": [
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,minoom-oak-grain-v2",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,uv,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,0,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,2,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1"
+    ]
+  },
+  "warm": {
+    "materials": [
+      {
+        "id": "2aaf6049-290b-471c-b04c-f3ed3a281528",
+        "name": "Smoked oak",
+        "color": "77553e",
+        "roughness": 0.68,
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      },
+      {
+        "id": "7d8a13e1-ae7a-48d9-8cf2-073a7e37c7b8",
+        "name": "Warm linen",
+        "color": "f0ebdf",
+        "roughness": 0.94,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "68191fc7-6c21-46ce-a6cb-84b102cb39b9",
+        "name": "Linen piping",
+        "color": "f0ebdf",
+        "roughness": 0.94,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "7610756b-65af-4a30-8283-5e0860274f26",
+        "name": "Sage cotton",
+        "color": "f0ebdf",
+        "roughness": 0.94,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "489d77d0-40ba-420a-beef-de96f549ff6b",
+        "name": "",
+        "color": "7a9658",
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      }
+    ],
+    "camera": {
+      "position": [
+        -1.9999999999999996,
+        2.2,
+        4
+      ],
+      "quaternion": [
+        -0.20772720730823027,
+        0.36411981889967815,
+        0.08366734747521094,
+        0.9040276211459753
+      ],
+      "aspect": 0.4318181818181818,
+      "view": null,
+      "target": [
+        -4.5,
+        0.45,
+        1.4
+      ]
+    },
+    "frame": 30,
+    "calls": 25,
+    "triangles": 22900,
+    "geometry": 157,
+    "textures": 22,
+    "programs": 11,
+    "programKeys": [
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,minoom-oak-grain-v2",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,uv,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,0,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,2,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1"
+    ]
+  },
+  "repeat": {
+    "materials": [
+      {
+        "id": "2aaf6049-290b-471c-b04c-f3ed3a281528",
+        "name": "Smoked oak",
+        "color": "77553e",
+        "roughness": 0.68,
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      },
+      {
+        "id": "7d8a13e1-ae7a-48d9-8cf2-073a7e37c7b8",
+        "name": "Warm linen",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "68191fc7-6c21-46ce-a6cb-84b102cb39b9",
+        "name": "Linen piping",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "7610756b-65af-4a30-8283-5e0860274f26",
+        "name": "Sage cotton",
+        "color": "91a07e",
+        "roughness": 0.96,
+        "normal": true,
+        "key": "minoom-preset-cloth-v1"
+      },
+      {
+        "id": "489d77d0-40ba-420a-beef-de96f549ff6b",
+        "name": "",
+        "color": "7a9658",
+        "normal": false,
+        "key": "onBeforeCompile() {\n  }"
+      }
+    ],
+    "camera": {
+      "position": [
+        -1.9999999999999996,
+        2.2,
+        4
+      ],
+      "quaternion": [
+        -0.20772720730823027,
+        0.36411981889967815,
+        0.08366734747521094,
+        0.9040276211459753
+      ],
+      "aspect": 0.4318181818181818,
+      "view": null,
+      "target": [
+        -4.5,
+        0.45,
+        1.4
+      ]
+    },
+    "frame": 31,
+    "calls": 25,
+    "triangles": 22900,
+    "geometry": 157,
+    "textures": 22,
+    "programs": 11,
+    "programKeys": [
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,minoom-oak-grain-v2",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,131074,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,uv,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,133122,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-woven-cloth-v2",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,131074,srgb,onBeforeCompile() {\n  }",
+      "basic,highp,srgb,false,,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,0,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,1,2,srgb,onBeforeCompile() {\n  }",
+      "physical,STANDARD,,highp,srgb,false,,uv,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1",
+      "physical,STANDARD,,highp,srgb,false,,false,false,false,false,false,uv,false,false,false,uv,false,false,false,false,false,false,false,false,false,false,false,false,false,,false,false,0,,1,4,0,0,1,0,1,0,0,0,0,2,4,0,0,0,129,133122,srgb,minoom-preset-cloth-v1"
+    ]
+  },
+  "errors": []
+}

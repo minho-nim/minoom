@@ -1,3 +1,4 @@
+import {parseFinish} from './furnitureFinishes';
 import {categories,type HomeData,type Item,type Placement} from './domain';
 import {rewriteHomeAssets,type LocalAssetKind} from './localAssetRefs';
 export const BACKUP_LIMIT=64*1024*1024,JSON_LIMIT=2*1024*1024;
@@ -22,7 +23,7 @@ export function validateBackupHome(value:unknown):HomeData{
   return item;
  });
  if(new Set(items.map(i=>i.id)).size!==items.length)return fail();const ids=new Set(items.map(i=>i.id));
- const placements:Placement[]=h.placements.map(value=>{const p=obj(value),itemId=text(p.itemId);if(!ids.has(itemId))return fail();return {id:text(p.id),itemId,x:number(p.x,-6,6),z:number(p.z,-5,5),rotation:number(p.rotation,-1e6,1e6),scale:number(p.scale,.05,20)};});
+ const placements:Placement[]=h.placements.map(value=>{const p=obj(value),itemId=text(p.itemId);if(!ids.has(itemId))return fail();const finish=parseFinish(p.finish);return {...(finish?{finish}:{}),id:text(p.id),itemId,x:number(p.x,-6,6),z:number(p.z,-5,5),rotation:number(p.rotation,-1e6,1e6),scale:number(p.scale,.05,20)};});
  if(new Set(placements.map(p=>p.id)).size!==placements.length)return fail();
  let collection:HomeData['collection'];if(h.collection!==undefined){const c=obj(h.collection),list=(value:unknown,max:number)=>{if(!Array.isArray(value)||value.length>500)return fail();return [...new Set(value.map(id=>text(id,200)).filter(id=>ids.has(id)))].slice(0,max);};collection={favorites:list(c.favorites,500),recent:list(c.recent,12)};}
  const doors=obj(h.doors),safeDoors:Record<string,boolean>={};for(const key of ['bedroom','studio','bath']){if(typeof doors[key]!=='boolean')return fail();safeDoors[key]=doors[key];}

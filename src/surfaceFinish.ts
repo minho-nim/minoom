@@ -1,6 +1,7 @@
 import {Mesh,MeshStandardMaterial,ShaderChunk,type Object3D,type Material} from 'three';
+import {finishOptions,type FurnitureFinish} from './furnitureFinishes';
 import type {Item} from './domain';
-import {clothShader,clothProgramKey,type ClothMaps} from './surfaceDetail';
+import {clothShader,clothProgramKey,presetClothShader,presetClothProgramKey,type ClothMaps} from './surfaceDetail';
 
 export const homeLighting={ambient:.28,sky:1.05,sun:2.15,sunColor:'#fff4e3',living:3.8,bedroom:1.6,studio:2.2,kitchen:.8};
 export const homePalette={floor:'#d1bb96',wood:'#c4aa84',cream:'#e5dfd2',metal:'#8c918b'};
@@ -17,7 +18,7 @@ export function oakShader(shader:Parameters<MeshStandardMaterial['onBeforeCompil
 }
 
 /** Only our authored basic sofa/bed receive this finish; uploaded GLBs keep their materials. */
-export function furnitureInstance(source:Object3D,item:Pick<Item,'kind'|'mode'>,cloth?:ClothMaps){
+export function furnitureInstance(source:Object3D,item:Pick<Item,'kind'|'mode'>,cloth?:ClothMaps,selection?:FurnitureFinish){
  const scene=source.clone(true),owned=new Set<MeshStandardMaterial>(),copies=new Map<MeshStandardMaterial,MeshStandardMaterial>();
  const authored=item.mode==='basic'&&(item.kind==='소파'||item.kind==='침대');
  scene.traverse(o=>{if(!(o instanceof Mesh))return;o.castShadow=o.receiveShadow=true;if(!authored)return;
@@ -30,5 +31,14 @@ export function furnitureInstance(source:Object3D,item:Pick<Item,'kind'|'mode'>,
    m.userData={...m.userData,minoomFinish:'authored-soft'};return m;};
   o.material=Array.isArray(o.material)?o.material.map(finish):finish(o.material);
  });
- return {scene,dispose:()=>owned.forEach(m=>m.dispose())};
+ const defaults=[...owned].map(material=>({material,color:material.color.clone(),roughness:material.roughness,shader:material.onBeforeCompile,key:material.customProgramCacheKey}));
+ const applyFinish=(selection?:FurnitureFinish)=>{const chosen=finishOptions(item,selection);for(const base of defaults){const m=base.material,wood=/oak/i.test(m.name)?chosen.wood:undefined,fabric=/linen|duvet|cotton|sage/i.test(m.name)?chosen.fabric:undefined,preset=wood||fabric;
+  if(preset){m.color.set(preset.color);m.roughness=preset.roughness;}else{m.color.copy(base.color);m.roughness=base.roughness;}
+  const shader=fabric&&cloth?presetClothShader:base.shader,key=fabric&&cloth?presetClothProgramKey:base.key;
+  if(m.onBeforeCompile!==shader||m.customProgramCacheKey!==key){m.onBeforeCompile=shader;m.customProgramCacheKey=key;m.needsUpdate=true;}
+ }};
+ applyFinish(selection);return {scene,applyFinish,dispose:()=>owned.forEach(m=>m.dispose())};
 }
+
+export const presetOakProgramKey=()=> 'minoom-preset-oak-v1';
+export function presetOakShader(shader:Parameters<MeshStandardMaterial['onBeforeCompile']>[0]){oakShader(shader);shader.fragmentShader=shader.fragmentShader.replace('0.50 + 0.36 * texture2D(roughnessMap, vRoughnessMapUv).g','roughness * (0.75 + 0.25 * texture2D(roughnessMap, vRoughnessMapUv).g)');}

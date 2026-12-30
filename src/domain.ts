@@ -1,8 +1,9 @@
+import type {FurnitureFinish} from './furnitureFinishes';
 import {upgradeHomeAssets,type ModelAsset} from './assets';
 import {openDoorObstacles,doorWidth} from './doorLayout';
 export type Kind='소파'|'침대'|'테이블'|'의자'|'책상'|'조명'|'수납장'|'장식품'|'기타';
 export type Item={id:string;name:string;kind:Kind;size:[number,number,number];modelYaw?:number;photo?:string;sourcePhotos?:string[];model?:string;modelAsset?:ModelAsset;mode:'basic'|'photo'|'glb';creator:string;created:string;updated:string};
-export type Placement={id:string;itemId:string;x:number;z:number;rotation:number;scale:number};
+export type Placement={finish?:FurnitureFinish;id:string;itemId:string;x:number;z:number;rotation:number;scale:number};
 export type CollectionState={favorites:string[];recent:string[]};
 export type HomeData={collection?:CollectionState;assetVersion?:number;items:Item[];placements:Placement[];lights:boolean;doors:Record<string,boolean>};
 export type Rect={x:number;z:number;w:number;d:number;id?:string};
