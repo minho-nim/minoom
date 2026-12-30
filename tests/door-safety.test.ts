@@ -1,0 +1,10 @@
+import {afterEach,beforeEach,expect,it} from 'vitest';
+import {initial} from '../src/domain';
+import {player,useHome} from '../src/store';
+import {connection} from '../src/backend';
+import {interact} from '../src/Scene';
+const original=useHome.getState(),originalPlayer={...player},originalPeer=connection.peer;
+beforeEach(()=>{useHome.setState({data:structuredClone(initial),persist:false,error:'',panel:null});Object.assign(player,{action:'idle',seat:'',x:-1.5,z:0});connection.peer=null;});
+afterEach(()=>{useHome.setState(original);Object.assign(player,originalPlayer);connection.peer=originalPeer;});
+it('문 안에 서 있는 나를 가두며 닫지 않는다',()=>{interact();expect(useHome.getState().data.doors.bedroom).toBe(true);expect(useHome.getState().error).toContain('문이 움직일 자리');});
+it('한 걸음 물러나면 문을 정상적으로 닫고 다시 연다',()=>{player.z=.65;interact();expect(useHome.getState().data.doors.bedroom).toBe(false);expect(useHome.getState().error).toBe('');interact();expect(useHome.getState().data.doors.bedroom).toBe(true);});

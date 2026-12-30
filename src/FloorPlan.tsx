@@ -1,3 +1,4 @@
+import {doorWidth,doorLeaves,DOOR_THICKNESS} from './doorLayout';
 import {useEffect,useLayoutEffect,useRef,useState,type PointerEvent as ReactPointerEvent} from 'react';
 import {bounds,doors,fixedFixtures,validPlacement,walls,type HomeData,type Item,type Placement} from './domain';
 import {windowOpenings} from './architecture';
@@ -121,10 +122,11 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
 
     <rect x="-6" y="-5" width="12" height="10" rx=".04" fill="#f2eadb"/>
     <rect x="3.5" y="1.2" width="2.5" height="3.8" fill="#e2e6df"/>
-    {fixedFixtures.map((r,n)=><g key={n}><rect x={r.x-r.w/2} y={r.z-r.d/2} width={r.w} height={r.d} fill="#d7d2c6" stroke="#8e877c" strokeWidth=".025"/>{view.zoom>1.6&&<text x={r.x} y={r.z} fontSize={9/scale} textAnchor="middle" className="plan-room">{['싱크대','세면대','변기'][n]}</text>}</g>)}
+    {fixedFixtures.map((r,n)=><g key={n}><rect x={r.x-r.w/2} y={r.z-r.d/2} width={r.w} height={r.d} fill="#d7d2c6" stroke="#8e877c" strokeWidth=".025"/>{view.zoom>1.6&&<text x={r.x} y={r.z} fontSize={9/scale} textAnchor="middle" className="plan-room">{['싱크대','세면대','변기','신발장','유리 칸막이'][n]}</text>}</g>)}
     {walls.map((w,n)=><rect key={n} x={w.x-w.w/2} y={w.z-w.d/2} width={w.w} height={w.d} fill="#7e776b"/>)}
     {windowOpenings.map(w=><g key={w.id}><rect x="-6.09" y={w.z-w.width/2} width=".18" height={w.width} fill="#ebf3ee" stroke="#9baea8" strokeWidth=".025"/><path d={`M -6.01 ${w.z-w.width/2} v ${w.width}`} stroke="#9baea8" strokeWidth=".025"/></g>)}
-    {doors.map(d=><rect key={d.id} x={d.x-(d.axis==='x'?1:.07)} y={d.z-(d.axis==='x'?.07:.7)} width={d.axis==='x'?2:.14} height={d.axis==='x'?.14:1.4} fill={data.doors[d.id]?'#f8f3e8':'#c2a782'} stroke="#ae987b" strokeWidth=".025" strokeDasharray={data.doors[d.id]?'.08 .06':undefined}><title>{data.doors[d.id]?'열린 문':'닫힌 문'}</title></rect>)}
+    {doors.map(d=><rect key={d.id} x={d.x-(d.axis==='x'?doorWidth(d)/2:.07)} y={d.z-(d.axis==='x'?.07:doorWidth(d)/2)} width={d.axis==='x'?doorWidth(d):.14} height={d.axis==='x'?.14:doorWidth(d)} fill={data.doors[d.id]?'#f8f3e8':'#c2a782'} stroke="#ae987b" strokeWidth=".025" strokeDasharray={data.doors[d.id]?'.08 .06':undefined}><title>{data.doors[d.id]?'열린 문':'닫힌 문'}</title></rect>)}
+    {doors.filter(d=>data.doors[d.id]).flatMap(d=>doorLeaves(d,true).map((leaf,n)=><g key={`${d.id}-${n}`} transform={`translate(${leaf.x} ${leaf.z}) rotate(${-leaf.rotation*180/Math.PI})`}><rect x={-leaf.length/2} y={-DOOR_THICKNESS/2} width={leaf.length} height={DOOR_THICKNESS} fill="#c2b49a" stroke="#95866b" strokeWidth=".02"><title>열린 문짝</title></rect></g>))}
     {[...entries.filter(v=>v.p.id!==current?.id),...entries.filter(v=>v.p.id===current?.id)].map(({p,item})=>{
      const selected=p.id===current?.id,w=item.size[0]*p.scale,d=item.size[2]*p.scale,color=selected?(valid?'#8fa876':'#d96f61'):(colors[item.kind]||'#d6cec0');
      return <g key={p.id} data-placement-id={p.id} data-selected={selected} data-valid={selected?valid:undefined} className="plan-furniture" role="button" tabIndex={blocked?-1:0} aria-label={item.name} aria-pressed={selected} aria-disabled={blocked} transform={`translate(${p.x} ${p.z}) rotate(${-p.rotation*180/Math.PI})`}

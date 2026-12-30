@@ -4,20 +4,22 @@ import {Box} from './Primitives';
 import {windowOpenings,westWallPanels} from './architecture';
 function Curtain({z,side}:{z:number;side:number}){
  const geometry=useMemo(()=>{const points:number[]=[],uv:number[]=[],index:number[]=[];const nx=26,ny=8;
-  for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/ny;points.push(Math.sin(u*Math.PI*12)*.035+(1-v)*.025, .18+v*2.17+Math.sin(u*Math.PI*12)*.008,side*(u*.34));uv.push(u,v)}
+  for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/ny;points.push(Math.sin(u*Math.PI*12)*.035+(1-v)*.025, .18+v*2.235+Math.sin(u*Math.PI*12)*.008,side*(u*.34));uv.push(u,v)}
   for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i;index.push(a,a+1,a+nx+2,a,a+nx+2,a+nx+1)}
   const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(points,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(index);g.computeVertexNormals();return g;
  },[side]);
  return <mesh position={[-5.72,0,z]} geometry={geometry} receiveShadow><meshStandardMaterial color="#eee6d5" roughness={.98} side={THREE.DoubleSide}/></mesh>;
 }
 export function WindowFacade(){return <group>
- {westWallPanels().map((p,i)=><Box key={i} p={[-6,p.y,p.z]} s={[.16,p.height,p.length]} c="#f1eee6" r={.006}/>)}
+ {westWallPanels().map((p,i)=>{const floor=Math.abs(p.y-p.height/2)<.001;return <Box key={i} p={[-6,p.y-(floor?.01:0),p.z]} s={[.16,p.height+(floor?.02:0),p.length]} c="#eeece4" r={.001}/>;})}
  {windowOpenings.map(w=><group key={w.id}>
   <mesh position={[-6.025,(w.sill+w.head)/2,w.z]} rotation={[0,Math.PI/2,0]}><planeGeometry args={[w.width,w.head-w.sill]}/><meshStandardMaterial color="#bed1d5" transparent opacity={.13} roughness={.15} metalness={.12} side={THREE.DoubleSide} depthWrite={false}/></mesh>
   {[w.sill,w.head].map(y=><Box key={y} p={[-5.94,y,w.z]} s={[.19,.075,w.width+.11]} c="#f4f1e9" r={.004}/>)}
   {[-1,0,1].map(n=><Box key={n} p={[-5.94,(w.sill+w.head)/2,w.z+n*w.width/2]} s={[.15,w.head-w.sill,.055]} c="#efede6" r={.003}/>)}
   <Box p={[-5.84,w.sill-.055,w.z]} s={[.37,.055,w.width+.2]} c="#ddd0b9" r={.008}/>
   <mesh position={[-5.7,2.46,w.z]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[.015,.015,w.width+.45,12]}/><meshStandardMaterial color="#8b806d" roughness={.5}/></mesh>
+  {[-1,1].map(side=><group key={side}><Box p={[-5.9,2.46,w.z+side*(w.width/2+.16)]} s={[.04,.1,.07]} c="#8b806d" r={.005}/><Box p={[-5.8,2.46,w.z+side*(w.width/2+.16)]} s={[.2,.025,.025]} c="#8b806d" r={.004}/></group>)}
+  {[-1,1].flatMap(side=>[0,.12,.24].map(offset=><mesh key={`${side}-${offset}`} position={[-5.7,2.46,w.z+side*(w.width/2+.1-offset)]}><torusGeometry args={[.038,.005,6,12]}/><meshStandardMaterial color="#b3a68e" roughness={.6}/></mesh>))}
   <Curtain z={w.z-w.width/2-.1} side={1}/><Curtain z={w.z+w.width/2+.1} side={-1}/>
  </group>)}
  {/* Lightweight geometry beyond the glass, not a full-screen background image. */}
@@ -29,6 +31,7 @@ export function Kitchen({lit}:{lit:boolean}){
  const tap=useMemo(()=>new THREE.CatmullRomCurve3([new THREE.Vector3(0,0,0),new THREE.Vector3(0,.19,0),new THREE.Vector3(0,.27,.07),new THREE.Vector3(0,.22,.16)]),[]);
  return <group>
  <Box p={[1.3,.44,.5]} s={[1.8,.86,.68]} c="#b8a188" r={.009}/><Box p={[1.3,.055,.47]} s={[1.7,.11,.55]} c="#766953" r={.004}/>
+ <Box p={[1.2,1.26,.095]} s={[1.6,.59,.05]} c="#e3ded1" r={.002}/>
  {[.7,1.3,1.9].map(x=><group key={x}>
   <Box p={[x,.47,.852]} s={[.574,.78,.022]} c="#d8d3c5" r={.006}/><Box p={[x,.78,.877]} s={[.17,.014,.025]} c="#8b8271" r={.004}/>
   <Box p={[x,1.86,.24]} s={[.59,.62,.34]} c="#c8b092" r={.009}/><Box p={[x,1.86,.419]} s={[.565,.59,.018]} c="#dcd7ca" r={.005}/><Box p={[x,1.6,.437]} s={[.15,.012,.018]} c="#8f8678" r={.003}/>
