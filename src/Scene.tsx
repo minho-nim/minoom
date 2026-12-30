@@ -17,7 +17,7 @@ import {explainLockFailure} from './pointerLock';
 import {LookDrag} from './controls';
 import {useHome,input,player} from './store';
 import {walls,doors,canWalk,validPlacement,type Item,type Placement} from './domain';
-import {connection,assetUrl} from './backend';
+import {connection} from './backend';
 export function interactionPrompt(){return getInteractionPrompt(player,useHome.getState().data,connection.peer?.seat);}
 export function interactionLabel(){return interactionPrompt().label;}
 export function interact(){

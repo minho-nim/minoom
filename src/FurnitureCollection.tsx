@@ -1,12 +1,12 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {Armchair,ArrowRight,Camera,Check,ImageOff,Plus,Search,SlidersHorizontal,Trash2,X} from 'lucide-react';
-import {assetUrl} from './backend';
+import {assetHandle} from './backend';
 import {categories,type HomeData,type Item,type Kind} from './domain';
 import {canPlaceFurniture,catalogResults,dimensionsCm,furniturePreview,modelDescription,type CatalogScope} from './catalog';
 import './collection.css';
 export function FurnitureImage({path,name}:{path?:string;name:string}){
  const [state,setState]=useState<{url:string;failed:boolean}>({url:'',failed:false});
- useEffect(()=>{let alive=true;setState({url:'',failed:false});if(path)assetUrl(path).then(url=>{if(alive)setState({url,failed:false});}).catch(()=>{if(alive)setState({url:'',failed:true});});return()=>{alive=false;};},[path]);
+ useEffect(()=>{let alive=true,release=()=>{};setState({url:'',failed:false});if(path)assetHandle(path).then(handle=>{if(alive){release=handle.release;setState({url:handle.url,failed:false});}else handle.release();}).catch(()=>{if(alive)setState({url:'',failed:true});});return()=>{alive=false;release();};},[path]);
  return state.failed?<span className="catalog-image-fallback"><ImageOff size={24}/><small>사진을 열지 못했어요</small></span>:state.url?<img src={state.url} alt={name} loading="lazy" onError={()=>setState({url:'',failed:true})}/>:<span className="catalog-image-fallback"><Armchair size={36}/><small>{path?'사진 불러오는 중':'등록된 사진 없음'}</small></span>;
 }
 function PhotoViewer({item,onClose}:{item:Item;onClose:()=>void}){
