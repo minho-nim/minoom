@@ -66,3 +66,24 @@
 .detail-rotation{display:flex;align-items:center;gap:12px;margin-bottom:12px}.detail-rotation>span{font-size:12px;color:var(--secondary)}
 /* Keep in-world Html labels below the app's furniture tools and menus. */
 .viewport{isolation:isolate}
+
+.distance-line{fill:none;stroke:var(--secondary);stroke-width:1;stroke-dasharray:3 3;pointer-events:none}
+.distance-label{cursor:pointer;outline:none;touch-action:manipulation}.distance-label rect{fill:var(--paper);stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}.distance-label text{fill:var(--ink);pointer-events:none;font-variant-numeric:tabular-nums}.distance-label:focus-visible rect{stroke:var(--editor-green);stroke-width:3}
+.wall-distance-controls{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}
+.editor-tools .wall-distance-controls>p{font-size:12px;margin:4px 0 8px}.wall-distance-controls>p>span{font-size:11px;color:var(--secondary);margin-left:8px}
+.wall-distance-buttons{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.wall-distance-buttons button{min-height:44px;padding:8px;border-radius:10px;justify-content:space-between;font-size:12px;background:transparent;gap:4px}.wall-distance-buttons b{font-weight:550;font-variant-numeric:tabular-nums}.wall-distance-buttons small{font-size:10px;color:var(--secondary)}
+.wall-distance-form{padding-top:8px}.editor-tools .wall-distance-form label{margin:8px 0;font-size:12px}.wall-distance-form label>div{display:flex;align-items:center;gap:8px}.wall-distance-form input{min-height:44px;margin-top:8px;font-size:16px;min-width:0}.editor-tools .wall-distance-form label span{position:static;flex:none;color:var(--secondary);font-size:12px}
+.distance-form-actions{display:flex;gap:8px}.distance-form-actions button{min-height:44px;padding:8px 12px;font-size:12px;border-radius:10px;flex:1}.distance-form-actions button:first-child{background:var(--accent)}
+.editor-tools .wall-distance-form>p{font-size:12px;color:#a14632;margin:8px 0}.wall-distance-form>small{display:block;color:var(--secondary);font-size:11px;line-height:1.6;margin-top:8px}
+/* Focus the short numeric edit; keep unrelated controls from covering the form. */
+.editor-tools:has(.wall-distance-form) .placement-actions,
+.editor-tools:has(.wall-distance-form) .detail-rotation,
+.editor-tools:has(.wall-distance-form) .framing-buttons,
+.editor-tools:has(.wall-distance-form) .placement-nudge,
+.editor-tools:has(.wall-distance-form) .precision-controls,
+.editor-tools:has(.wall-distance-form) .placement-secondary{display:none}
+main:has(.wall-distance-form) .view-switch,
+main:has(.wall-distance-form) .placement-history,
+main:has(.wall-distance-form) .placement-quick-tools{visibility:hidden!important;pointer-events:none}
+main:has(.wall-distance-form) .plan-canvas{pointer-events:none}

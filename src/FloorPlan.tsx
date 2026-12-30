@@ -4,6 +4,7 @@ import {windowOpenings} from './architecture';
 import {publishSelectionAnchor,selectionDragging} from './selectionOverlay';
 import {PlacementGesture} from './placementEditing';
 import {zoomPlan,snapPlacement,type SnapGuide} from './planEditing';
+import {PlanMeasurements} from './PlanMeasurements';
 import {Magnet,Minus,Plus,Maximize2} from 'lucide-react';
 import './floorPlan.css';
 
@@ -135,6 +136,7 @@ export function FloorPlan({data,current,onSelect,onChange,blocked=false}:{data:H
      </g>;
     })}
     {scale>=18&&[[-4.1,-1.1,'침실'],[2.6,-1.1,'취미방'],[-2.5,3.2,'거실'],[1.7,1.9,'주방'],[4.8,3.4,'욕실']].map(([x,z,name])=><text key={name} x={x} y={z} className="plan-room" fontSize={11/scale} textAnchor="middle" paintOrder="stroke" stroke="#f7f3e9" strokeWidth={2/scale}>{name}</text>)}
+    {current&&selectedItem&&<PlanMeasurements current={current} item={selectedItem} data={data} scale={scale} blocked={blocked}/>}
     {guides.map(g=><line key={g.axis} className="plan-guide" x1={g.axis==='x'?g.value:-6} x2={g.axis==='x'?g.value:6} y1={g.axis==='z'?g.value:-5} y2={g.axis==='z'?g.value:5} stroke="#566c46" strokeWidth="1" strokeDasharray="5 4" vectorEffect="non-scaling-stroke" pointerEvents="none"/>)}
     {current&&selectedItem&&!valid&&(()=>{const r=bounds(current,selectedItem);return <rect x={r.x-r.w/2} y={r.z-r.d/2} width={r.w} height={r.d} fill="none" stroke="#b4473a" strokeWidth="1.5" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" pointerEvents="none"/>;})()}
    </svg>
