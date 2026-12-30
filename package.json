@@ -29,7 +29,9 @@
     "test:collection-shortcuts": "node scripts/check-collection-shortcuts.mjs",
     "profile:compare": "node scripts/compare-home-profile.mjs",
     "test:furniture-finishes": "node scripts/check-furniture-finishes.mjs",
-    "test:finish-rendering": "node scripts/check-finish-rendering.mjs"
+    "test:finish-rendering": "node scripts/check-finish-rendering.mjs",
+    "profile:life-cross": "node scripts/profile-life-cross.mjs",
+    "profile:life-summary": "node scripts/life-frame-analysis.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

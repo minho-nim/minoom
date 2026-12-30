@@ -25,7 +25,16 @@
       "compare": "v0.1.17/compare.json",
       "renderCostStable": true,
       "timingNeedsReview": true,
-      "note": "고정 v0.1.16과 마감 후보를 패치 번호 변경 전에 비교했다. PC/모바일 크기 생활 평균 FPS 악화 신호를 보존한다. 기본 집 측정이며 선택 마감의 FPS나 아이폰 실측이 아니다."
+      "note": "고정 v0.1.16과 마감 후보를 패치 번호 변경 전에 비교했다. PC/모바일 크기 생활 평균 FPS 악화 신호를 보존한다. 기본 집 측정이며 선택 마감의 FPS나 아이폰 실측이 아니다.",
+      "followups": [
+        {
+          "protocol": "home-life-cross-v1",
+          "runs": "v0.1.17-review/runs.json",
+          "summary": "v0.1.17-review/summary.json",
+          "mobileWarningOpen": true,
+          "note": "PC -4.5%/+7.6%, 터치 크기 +7.1%/-29.5%. 렌더 조건 일치. 한 모바일 비교에서 악화 재현, 원인 미확정. 게임 v0.1.17 유지."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,17 @@
+import {mkdtempSync,writeFileSync,readFileSync,rmSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {it,expect} from 'vitest';
+// @ts-expect-error Node 진단 스크립트를 실제로 실행해 기록 계약을 검사한다.
+import {analyzeLifeFrames} from '../scripts/life-frame-analysis.mjs';
+function records(){return ['desktop','phone-size'].flatMap(name=>(name==='desktop'?['before','after','after','before']:['after','before','before','after']).map((variant,order)=>{const ms=variant==='before'?100:110;const summary={fps:1000/ms,meanMs:ms,frames:24};return {protocol:'home-life-cross-v1',profile:{name},variant,order,source:{dirty:false,commit:variant,fingerprint:variant},environment:{browser:'test'},settings:{dpr:1},layout:{placements:[]},materials:{hash:'same'},shaders:{hash:'same'},paused:{frames:0},materialVersionStart:1,materialVersionEnd:1,errors:[],clock:summary,wall:summary,render:summary,samples:Array.from({length:24},(_,i)=>({camera:[i],clockMs:ms,wallMs:ms,renderMs:ms,calls:10,triangles:20,geometries:3,textures:2,programs:1,shadowUpdate:false}))}}))}
+it('완료된 교차 반복은 버전별 범위와 쌍별 변화로 보존한다',()=>{const result=analyzeLifeFrames(records());expect(result.rows).toHaveLength(2);expect(result.rows[0].pairs).toHaveLength(2);expect(result.rows[1].pairs[0].wallFpsChangePercent).toBeCloseTo(-9.09);expect(result.rows[0].pairs[0].wallFpsChangePercent).toBeCloseTo(-9.09);expect(result.rows[0].wallDropOver15PercentInBothPairs).toBe(false)});
+it('원시 결과가 빠지거나 측정 중 오류가 나면 요약하지 않는다',()=>{expect(()=>analyzeLifeFrames(records().slice(1))).toThrow();const r=records();r[0].errors=['GPU 오류'];expect(()=>analyzeLifeFrames(r)).toThrow()});
+it('다른 경로·설정·셰이더·재질·렌더 비용은 같은 조건으로 비교하지 않는다',()=>{for(const key of ['settings','shaders','materials','layout','environment']){const r=records();(r[1] as any)[key]={changed:true};expect(()=>analyzeLifeFrames(r)).toThrow()}const r=records();r[1].samples[1].calls++;expect(()=>analyzeLifeFrames(r)).toThrow();const c=records();c[1].samples[0].camera=[999];expect(()=>analyzeLifeFrames(c)).toThrow()});
+it('다른 소스와 미저장 작업 사본이 섞인 반복을 거부한다',()=>{const r=records();r[2].source.fingerprint='changed';expect(()=>analyzeLifeFrames(r)).toThrow();const d=records();d[0].source.dirty=true;expect(()=>analyzeLifeFrames(d)).toThrow()});
+it('조작된 평균과 FPS·프레임 수를 원시 표본으로 검증한다',()=>{for(const key of ['fps','meanMs','frames']){const r=records();r[0].wall={...r[0].wall,[key]:123};expect(()=>analyzeLifeFrames(r)).toThrow()}});
+it('첫 비교가 나빠도 두 번째 결과를 지우지 않는다',()=>{const r=records();for(const i of [1,4]){r[i].samples.forEach(s=>{s.wallMs=200});r[i].wall={fps:5,meanMs:200,frames:24}}const result=analyzeLifeFrames(r);expect(result.rows[0].pairs[0].wallFpsChangePercent).toBe(-50);expect(result.rows[0].pairs[1].wallFpsChangePercent).toBeCloseTo(-9.09);expect(result.rows[0].wallDropOver15PercentInBothPairs).toBe(false)});
+
+it('Three.js의 투명 양면 렌더링 버전 카운터는 사용자 재질 변경으로 오인하지 않는다',()=>{const r=records();r[0].materialVersionEnd+=68;const x=analyzeLifeFrames(r);expect(x.rows[0].materialVersionGrowth[0].delta).toBe(68)});
+
+it('새 측정을 시작하며 이전 원시 기록을 덮어쓰지 않는다',()=>{const dir=mkdtempSync(resolve('.life-frame-test-'));try{writeFileSync(resolve(dir,'runs.json'),'기존 기록');expect(()=>execFileSync(process.execPath,['scripts/profile-life-cross.mjs'],{env:{...process.env,MINOOM_TEST_OUTPUT:dir},stdio:'pipe'})).toThrow('이전 측정 기록');expect(readFileSync(resolve(dir,'runs.json'),'utf8')).toBe('기존 기록')}finally{rmSync(dir,{recursive:true,force:true})}});

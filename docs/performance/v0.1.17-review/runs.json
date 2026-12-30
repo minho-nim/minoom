@@ -1,0 +1,7502 @@
+[
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T09:50:08.210Z",
+    "finishedAt": "2026-12-30T09:53:00.788Z",
+    "order": 0,
+    "variant": "before",
+    "source": {
+      "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+      "dirty": false,
+      "fingerprint": "2ef202a2c929f62fca0053cec1cbaf59edef083fa5749bd14d90aa3198c8f8d0",
+      "version": "0.1.16"
+    },
+    "profile": {
+      "name": "desktop",
+      "width": 1400,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      0.27,
+      0.2,
+      0.4
+    ],
+    "loadAfter": [
+      2.31,
+      1.22,
+      0.77
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 3025.800000011921,
+        "callbackAt": 53655.79999999702,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 10.200000002980232,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3003.6000000089407,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 248,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 3354.8999999910593,
+        "callbackAt": 57010.70000000298,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 5.699999988079071,
+        "preRenderMs": 0.5,
+        "wallMs": 3350.699999988079,
+        "calls": 117,
+        "triangles": 80226,
+        "geometries": 250,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 3301.2999999970198,
+        "callbackAt": 60312,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 56.1000000089407,
+        "preRenderMs": 0.8999999910593033,
+        "wallMs": 3352.1000000089407,
+        "calls": 108,
+        "triangles": 70778,
+        "geometries": 254,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 3062.6000000089407,
+        "callbackAt": 63374.5,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 13.799999997019768,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3019.3999999910593,
+        "calls": 105,
+        "triangles": 68058,
+        "geometries": 256,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 3418.3999999910593,
+        "callbackAt": 66792.89999999106,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 7.399999991059303,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3412,
+        "calls": 109,
+        "triangles": 70922,
+        "geometries": 259,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 3035.6000000089407,
+        "callbackAt": 69828.5,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 31.200000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3059.4000000059605,
+        "calls": 108,
+        "triangles": 69742,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 3498.7999999970198,
+        "callbackAt": 73327.39999999106,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 3.2999999970197678,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3471,
+        "calls": 106,
+        "triangles": 68310,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 3553,
+        "callbackAt": 76880.29999999702,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 6.5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3556.0999999940395,
+        "calls": 107,
+        "triangles": 69490,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 4034.70000000298,
+        "callbackAt": 80915,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 5.299999997019768,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 4033.6000000089407,
+        "calls": 108,
+        "triangles": 70206,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 3783.2000000029802,
+        "callbackAt": 84698.39999999106,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 14.200000002980232,
+        "preRenderMs": 0,
+        "wallMs": 3792.0999999940395,
+        "calls": 103,
+        "triangles": 67614,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 3914.5999999940395,
+        "callbackAt": 88612.79999999702,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 3.7999999970197678,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3904.2000000029802,
+        "calls": 97,
+        "triangles": 66558,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 3579.0999999940395,
+        "callbackAt": 92191.89999999106,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 9.199999988079071,
+        "preRenderMs": 0.30000001192092896,
+        "wallMs": 3584.5999999940395,
+        "calls": 122,
+        "triangles": 83186,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 4057.2000000029807,
+        "callbackAt": 96249.20000000298,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 26.700000002980232,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 4074.7000000029802,
+        "calls": 138,
+        "triangles": 94786,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 3939.5,
+        "callbackAt": 100188.59999999404,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 11.099999994039536,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3923.7000000029802,
+        "calls": 148,
+        "triangles": 105462,
+        "geometries": 262,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 15868.60000000894,
+        "callbackAt": 116057.20000000298,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 244.59999999403954,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 16102.09999999404,
+        "calls": 150,
+        "triangles": 107716,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 5466.5,
+        "callbackAt": 121523.70000000298,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 4.299999997019768,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 5226.4000000059605,
+        "calls": 139,
+        "triangles": 99692,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 152.59999999403954,
+        "callbackAt": 121676.39999999106,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 28.099999994039536,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 176.29999999701977,
+        "calls": 137,
+        "triangles": 99942,
+        "geometries": 264,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 121,
+        "callbackAt": 121797.29999999702,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 37.099999994039536,
+        "preRenderMs": 0,
+        "wallMs": 129.79999999701977,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 4897.4000000059605,
+        "callbackAt": 126694.70000000298,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 11.599999994039536,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4872,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 3726.699999988079,
+        "callbackAt": 130421.39999999106,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 48,
+        "preRenderMs": 1.1000000089406967,
+        "wallMs": 3764.1000000089407,
+        "calls": 139,
+        "triangles": 100406,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 3702.6000000089407,
+        "callbackAt": 134124,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 4.199999988079071,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3657.8999999910593,
+        "calls": 148,
+        "triangles": 107428,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 3721.8999999910593,
+        "callbackAt": 137846,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 8,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3725.7000000029802,
+        "calls": 155,
+        "triangles": 110444,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 3880.2000000029802,
+        "callbackAt": 141726.09999999404,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 3.5,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3875.6000000089407,
+        "calls": 156,
+        "triangles": 107150,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 3596.1000000089407,
+        "callbackAt": 145322.20000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 36.5,
+        "preRenderMs": 1,
+        "wallMs": 3630,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.2534524982495618,
+      "meanMs": 3945.512500000497,
+      "p95Ms": 5466.5,
+      "frames": 24,
+      "durationMs": 94692.30000001192
+    },
+    "wall": {
+      "fps": 0.25343965126701595,
+      "meanMs": 3945.7125000003725,
+      "p95Ms": 5226.4000000059605,
+      "frames": 24,
+      "durationMs": 94697.10000000894
+    },
+    "render": {
+      "fps": 38.071065993987304,
+      "meanMs": 26.26666666381061,
+      "p95Ms": 56.1000000089407,
+      "frames": 24,
+      "durationMs": 630.3999999314547
+    },
+    "preRender": {
+      "fps": 3870.9552438188794,
+      "meanMs": 0.2583341674117247,
+      "p95Ms": 1,
+      "frames": 24,
+      "durationMs": 6.200020017881394
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948",
+      "programs": [
+        "2a020caa80c0a6c01ac2d16f5b6a8abef896ad4837061f68b46f10d8d33cf7a5",
+        "2d3e4809323f153c36b3449b9601a9c628b34bf3d4c7c42267e9d99667fadd6e",
+        "56bc01e0fabc7c24fecd259b4d1ace7f270cf27660a9c6af6b59f188c51bad2a",
+        "7d3c124865ce2623e3b78a46ca0edfddd4de585c132687df3ceff53ca5be7e57",
+        "8641a034f69b8e32997643cbeccbc130507be9f4dfc1e24cc0c8c263201fb374",
+        "af606089ec5d11e3511667c9ba2cd3be68ecb7d9a404c744a1303db9400585be",
+        "b58873af6a03e9e2fd77adc20554fc91f4573c15328153270b588aca38f69da7",
+        "d33ef3f3a5a4e651f935523eb43d9bd56c898f61cb52771fc3f916a6d1677431",
+        "f2f773cda4d5cd309a029a4de049abceebf40bf36d2d1e6491de7ffab209204a",
+        "f9aa7abdabfcf7f3a62cbba6166fedc813deb5cb77f1ee056b1dfdfea419fb46"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 247,
+    "materialVersionEnd": 315,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T09:53:04.766Z",
+    "finishedAt": "2026-12-30T09:56:48.881Z",
+    "order": 1,
+    "variant": "after",
+    "source": {
+      "commit": "b23216c0efaaaf021a5066368318198c91bb6de7",
+      "dirty": false,
+      "fingerprint": "cc4d1b9d8a6ab11a3abe6d611b407211fd273aeeacc103b92ebde5d50f481569",
+      "version": "0.1.17"
+    },
+    "profile": {
+      "name": "desktop",
+      "width": 1400,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      2.12,
+      1.2,
+      0.76
+    ],
+    "loadAfter": [
+      2.88,
+      1.97,
+      1.17
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 121.70000000298023,
+        "callbackAt": 100406.70000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 26.900000005960464,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 142.59999999403954,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 248,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 3649.4000000059605,
+        "callbackAt": 104056.09999999404,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 48.3999999910593,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3670.7999999970198,
+        "calls": 117,
+        "triangles": 80226,
+        "geometries": 250,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 4686.29999999702,
+        "callbackAt": 108742.39999999106,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 24.700000002980232,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 4662.600000008941,
+        "calls": 108,
+        "triangles": 70778,
+        "geometries": 254,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 5500.5,
+        "callbackAt": 114242.89999999106,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 22.299999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 5498.0999999940395,
+        "calls": 105,
+        "triangles": 68058,
+        "geometries": 256,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 5660.70000000298,
+        "callbackAt": 119903.5,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 43.6000000089407,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 5681.9000000059605,
+        "calls": 109,
+        "triangles": 70922,
+        "geometries": 259,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 5177.899999991059,
+        "callbackAt": 125081.5,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 5.4000000059604645,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 5140,
+        "calls": 108,
+        "triangles": 69742,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 4574.100000008941,
+        "callbackAt": 129655.5,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 10.100000008940697,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4578.5,
+        "calls": 106,
+        "triangles": 68310,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 4947,
+        "callbackAt": 134602.5,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 31.400000005960464,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 4968.5,
+        "calls": 107,
+        "triangles": 69490,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 3934.2999999970198,
+        "callbackAt": 138536.79999999702,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3907.699999988079,
+        "calls": 108,
+        "triangles": 70206,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 3737.5,
+        "callbackAt": 142274.5,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 9.199999988079071,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3742,
+        "calls": 103,
+        "triangles": 67614,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 4679.20000000298,
+        "callbackAt": 146953.5,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 3.2000000029802322,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4672.9000000059605,
+        "calls": 97,
+        "triangles": 66558,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 4182.899999991059,
+        "callbackAt": 151137,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 10.699999988079071,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 4191.0999999940395,
+        "calls": 122,
+        "triangles": 83186,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 5552.300000011921,
+        "callbackAt": 156688.79999999702,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 42.6000000089407,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 5583.600000008941,
+        "calls": 138,
+        "triangles": 94786,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 5961,
+        "callbackAt": 162650.09999999404,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 173.29999999701977,
+        "preRenderMs": 26.600000008940697,
+        "wallMs": 6118.5,
+        "calls": 148,
+        "triangles": 105462,
+        "geometries": 262,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 4516.699999988079,
+        "callbackAt": 167166.5,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 593.5999999940395,
+        "preRenderMs": 0,
+        "wallMs": 4910.0999999940395,
+        "calls": 150,
+        "triangles": 107716,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 3764.1000000089407,
+        "callbackAt": 170930.5,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 9,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3179.5,
+        "calls": 139,
+        "triangles": 99692,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 3536.3999999910593,
+        "callbackAt": 174466.89999999106,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 5,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3532.4000000059605,
+        "calls": 137,
+        "triangles": 99942,
+        "geometries": 264,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 3738.300000011921,
+        "callbackAt": 178205.20000000298,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 40.599999994039536,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3773.8999999910593,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 3402,
+        "callbackAt": 181607.20000000298,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 30.200000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3391.6000000089407,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 3359.8999999910593,
+        "callbackAt": 184967.09999999404,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 7.5999999940395355,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3337.2999999970198,
+        "calls": 139,
+        "triangles": 100406,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 3465.5,
+        "callbackAt": 188432.59999999404,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 11.700000002980232,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3469.7000000029802,
+        "calls": 148,
+        "triangles": 107428,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 3660.1000000089407,
+        "callbackAt": 192092.70000000298,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 3.2999999970197678,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3651.5999999940395,
+        "calls": 155,
+        "triangles": 110444,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 3857.8999999910593,
+        "callbackAt": 195950.59999999404,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 12.399999991059303,
+        "preRenderMs": 1.1000000089406967,
+        "wallMs": 3868,
+        "calls": 156,
+        "triangles": 107150,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 3515.6000000089407,
+        "callbackAt": 199466.29999999702,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 12.800000011920929,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3515.1000000089407,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.2419810992596096,
+      "meanMs": 4132.554166667163,
+      "p95Ms": 5660.70000000298,
+      "frames": 24,
+      "durationMs": 99181.30000001192
+    },
+    "wall": {
+      "fps": 0.24196475380086302,
+      "meanMs": 4132.833333333333,
+      "p95Ms": 5681.9000000059605,
+      "frames": 24,
+      "durationMs": 99188
+    },
+    "render": {
+      "fps": 20.28740490278952,
+      "meanMs": 49.291666666666664,
+      "p95Ms": 173.29999999701977,
+      "frames": 24,
+      "durationMs": 1183
+    },
+    "preRender": {
+      "fps": 784.3134693313784,
+      "meanMs": 1.275000416418314,
+      "p95Ms": 1.1000000089406967,
+      "frames": 24,
+      "durationMs": 30.600009994039535
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948",
+      "programs": [
+        "2a020caa80c0a6c01ac2d16f5b6a8abef896ad4837061f68b46f10d8d33cf7a5",
+        "2d3e4809323f153c36b3449b9601a9c628b34bf3d4c7c42267e9d99667fadd6e",
+        "56bc01e0fabc7c24fecd259b4d1ace7f270cf27660a9c6af6b59f188c51bad2a",
+        "7d3c124865ce2623e3b78a46ca0edfddd4de585c132687df3ceff53ca5be7e57",
+        "8641a034f69b8e32997643cbeccbc130507be9f4dfc1e24cc0c8c263201fb374",
+        "af606089ec5d11e3511667c9ba2cd3be68ecb7d9a404c744a1303db9400585be",
+        "b58873af6a03e9e2fd77adc20554fc91f4573c15328153270b588aca38f69da7",
+        "d33ef3f3a5a4e651f935523eb43d9bd56c898f61cb52771fc3f916a6d1677431",
+        "f2f773cda4d5cd309a029a4de049abceebf40bf36d2d1e6491de7ffab209204a",
+        "f9aa7abdabfcf7f3a62cbba6166fedc813deb5cb77f1ee056b1dfdfea419fb46"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 319,
+    "materialVersionEnd": 387,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T09:56:51.895Z",
+    "finishedAt": "2026-12-30T09:59:47.766Z",
+    "order": 2,
+    "variant": "after",
+    "source": {
+      "commit": "b23216c0efaaaf021a5066368318198c91bb6de7",
+      "dirty": false,
+      "fingerprint": "cc4d1b9d8a6ab11a3abe6d611b407211fd273aeeacc103b92ebde5d50f481569",
+      "version": "0.1.17"
+    },
+    "profile": {
+      "name": "desktop",
+      "width": 1400,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      3.13,
+      2.04,
+      1.2
+    ],
+    "loadAfter": [
+      1.81,
+      2.01,
+      1.34
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 6017.70000000298,
+        "callbackAt": 54193.5,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 10,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 6022.399999991059,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 248,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 487.79999999701977,
+        "callbackAt": 54681.29999999702,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 14.400000005960464,
+        "preRenderMs": 0.5999999940395355,
+        "wallMs": 492.6000000089407,
+        "calls": 117,
+        "triangles": 80226,
+        "geometries": 250,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 3323.7000000029802,
+        "callbackAt": 58005,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 5.5999999940395355,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3314.3999999910593,
+        "calls": 108,
+        "triangles": 70778,
+        "geometries": 254,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 3452.1000000089407,
+        "callbackAt": 61457.09999999404,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 10.5,
+        "preRenderMs": 0,
+        "wallMs": 3456.9000000059605,
+        "calls": 105,
+        "triangles": 68058,
+        "geometries": 256,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 3415.2999999970198,
+        "callbackAt": 64872.39999999106,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 9.400000005960464,
+        "preRenderMs": 0,
+        "wallMs": 3414.2000000029802,
+        "calls": 109,
+        "triangles": 70922,
+        "geometries": 259,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 3385.8999999910593,
+        "callbackAt": 68258.19999998808,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 7,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3383.5,
+        "calls": 108,
+        "triangles": 69742,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 4153.4000000059605,
+        "callbackAt": 72411.69999998808,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 5,
+        "preRenderMs": 0,
+        "wallMs": 4151.399999991059,
+        "calls": 106,
+        "triangles": 68310,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 3744.5,
+        "callbackAt": 76156.09999999404,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 9.599999994039536,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3749.2000000029802,
+        "calls": 107,
+        "triangles": 69490,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 3290.5,
+        "callbackAt": 79446.59999999404,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 8,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3288.7999999970198,
+        "calls": 108,
+        "triangles": 70206,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 3930.4000000059605,
+        "callbackAt": 83377,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 23.900000005960464,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3946.300000011921,
+        "calls": 103,
+        "triangles": 67614,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 4701.79999999702,
+        "callbackAt": 88078.79999999702,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 4.100000008940697,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4682,
+        "calls": 97,
+        "triangles": 66558,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 4178.5,
+        "callbackAt": 92257.29999999702,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 8.899999991059303,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 4183.399999991059,
+        "calls": 122,
+        "triangles": 83186,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 4746.899999991059,
+        "callbackAt": 97004.19999998808,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 5.5,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 4743.4000000059605,
+        "calls": 138,
+        "triangles": 94786,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 4168.600000008941,
+        "callbackAt": 101172.89999999106,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 16,
+        "preRenderMs": 0.4000000059604645,
+        "wallMs": 4179.5,
+        "calls": 148,
+        "triangles": 105462,
+        "geometries": 262,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 3734.7000000029802,
+        "callbackAt": 104907.5,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 455,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 4173.399999991059,
+        "calls": 150,
+        "triangles": 107716,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 3852.8999999910593,
+        "callbackAt": 108760.39999999106,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 9.199999988079071,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3407,
+        "calls": 139,
+        "triangles": 99692,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 3994.4000000059605,
+        "callbackAt": 112754.79999999702,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 17.600000008940697,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4002.800000011921,
+        "calls": 137,
+        "triangles": 99942,
+        "geometries": 264,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 8616.29999999702,
+        "callbackAt": 121371.09999999404,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 18.400000005960464,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 8617.09999999404,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 114.90000000596046,
+        "callbackAt": 121486.39999999106,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 7.299999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 104.20000000298023,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 4283.699999988079,
+        "callbackAt": 125769.69999998808,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 4.799999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 4280.79999999702,
+        "calls": 139,
+        "triangles": 100406,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 3602.300000011921,
+        "callbackAt": 129372,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 4,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3601.5,
+        "calls": 148,
+        "triangles": 107428,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 3997.5999999940395,
+        "callbackAt": 133369.69999998808,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 5.299999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 3999,
+        "calls": 155,
+        "triangles": 110444,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 4015.5000000000005,
+        "callbackAt": 137385.09999999404,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 9.400000005960464,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4019.5,
+        "calls": 156,
+        "triangles": 107150,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 4655.9000000059605,
+        "callbackAt": 142041.09999999404,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 11,
+        "preRenderMs": 0,
+        "wallMs": 4657.5,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.25568554087609535,
+      "meanMs": 3911.0541666671634,
+      "p95Ms": 6017.70000000298,
+      "frames": 24,
+      "durationMs": 93865.30000001192
+    },
+    "wall": {
+      "fps": 0.2556705599611462,
+      "meanMs": 3911.283333333209,
+      "p95Ms": 6022.399999991059,
+      "frames": 24,
+      "durationMs": 93870.79999999702
+    },
+    "render": {
+      "fps": 35.29930872156141,
+      "meanMs": 28.329166666915018,
+      "p95Ms": 23.900000005960464,
+      "frames": 24,
+      "durationMs": 679.9000000059605
+    },
+    "preRender": {
+      "fps": 7499.906279110839,
+      "meanMs": 0.13333499950329464,
+      "p95Ms": 0.4000000059604645,
+      "frames": 24,
+      "durationMs": 3.2000399880790713
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948",
+      "programs": [
+        "2a020caa80c0a6c01ac2d16f5b6a8abef896ad4837061f68b46f10d8d33cf7a5",
+        "2d3e4809323f153c36b3449b9601a9c628b34bf3d4c7c42267e9d99667fadd6e",
+        "56bc01e0fabc7c24fecd259b4d1ace7f270cf27660a9c6af6b59f188c51bad2a",
+        "7d3c124865ce2623e3b78a46ca0edfddd4de585c132687df3ceff53ca5be7e57",
+        "8641a034f69b8e32997643cbeccbc130507be9f4dfc1e24cc0c8c263201fb374",
+        "af606089ec5d11e3511667c9ba2cd3be68ecb7d9a404c744a1303db9400585be",
+        "b58873af6a03e9e2fd77adc20554fc91f4573c15328153270b588aca38f69da7",
+        "d33ef3f3a5a4e651f935523eb43d9bd56c898f61cb52771fc3f916a6d1677431",
+        "f2f773cda4d5cd309a029a4de049abceebf40bf36d2d1e6491de7ffab209204a",
+        "f9aa7abdabfcf7f3a62cbba6166fedc813deb5cb77f1ee056b1dfdfea419fb46"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 319,
+    "materialVersionEnd": 387,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T09:59:51.181Z",
+    "finishedAt": "2026-12-30T10:03:10.074Z",
+    "order": 3,
+    "variant": "before",
+    "source": {
+      "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+      "dirty": false,
+      "fingerprint": "2ef202a2c929f62fca0053cec1cbaf59edef083fa5749bd14d90aa3198c8f8d0",
+      "version": "0.1.16"
+    },
+    "profile": {
+      "name": "desktop",
+      "width": 1400,
+      "height": 900,
+      "dpr": 1,
+      "mobile": false
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      1.81,
+      2.01,
+      1.34
+    ],
+    "loadAfter": [
+      3.24,
+      2.62,
+      1.72
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 3796,
+        "callbackAt": 65277.70000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 7.700000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3797.2000000029802,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 248,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 3972.0999999940395,
+        "callbackAt": 69249.5,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 6.899999991059303,
+        "preRenderMs": 1.7000000029802322,
+        "wallMs": 3972.5999999940395,
+        "calls": 117,
+        "triangles": 80226,
+        "geometries": 250,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 10.700000002980232,
+        "callbackAt": 69260.40000000596,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 5.9000000059604645,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 8.400000005960464,
+        "calls": 108,
+        "triangles": 70778,
+        "geometries": 254,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 4082.3999999910593,
+        "callbackAt": 73342.70000000298,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 13.099999994039536,
+        "preRenderMs": 0,
+        "wallMs": 4089.2999999970198,
+        "calls": 105,
+        "triangles": 68058,
+        "geometries": 256,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 3650.5,
+        "callbackAt": 76993.29999999702,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 8.299999997019768,
+        "preRenderMs": 0.5,
+        "wallMs": 3646.2999999970198,
+        "calls": 109,
+        "triangles": 70922,
+        "geometries": 259,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 3690.9000000059605,
+        "callbackAt": 80684,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 150,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3832,
+        "calls": 108,
+        "triangles": 69742,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 4000.4000000059605,
+        "callbackAt": 84684.70000000298,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 9.799999997019768,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3860.6000000089407,
+        "calls": 106,
+        "triangles": 68310,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 3611.7999999970198,
+        "callbackAt": 88296.20000000298,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 10.400000005960464,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3612,
+        "calls": 107,
+        "triangles": 69490,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 3771.0999999940395,
+        "callbackAt": 92067.40000000596,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 11.5,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 3772.5,
+        "calls": 108,
+        "triangles": 70206,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 3668.4000000059605,
+        "callbackAt": 95735.70000000298,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 6.199999988079071,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 3662.8999999910593,
+        "calls": 103,
+        "triangles": 67614,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 3745.5,
+        "callbackAt": 99481.20000000298,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 4.100000008940697,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 3743.300000011921,
+        "calls": 97,
+        "triangles": 66558,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 3483.2999999970198,
+        "callbackAt": 102964.5,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 17,
+        "preRenderMs": 0.4000000059604645,
+        "wallMs": 3496.5,
+        "calls": 122,
+        "triangles": 83186,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 4808.70000000298,
+        "callbackAt": 107773.20000000298,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 22.299999997019768,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 4813.79999999702,
+        "calls": 138,
+        "triangles": 94786,
+        "geometries": 260,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 6262.399999991059,
+        "callbackAt": 114035.70000000298,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 57.599999994039536,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 6297.899999991059,
+        "calls": 148,
+        "triangles": 105462,
+        "geometries": 262,
+        "textures": 14,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 7212.70000000298,
+        "callbackAt": 121248.29999999702,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 839.2999999970198,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 7994.100000008941,
+        "calls": 150,
+        "triangles": 107716,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 2596.9000000059605,
+        "callbackAt": 123845.29999999702,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 10.399999991059303,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1768.0999999940395,
+        "calls": 139,
+        "triangles": 99692,
+        "geometries": 263,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 5037.20000000298,
+        "callbackAt": 128882.40000000596,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 14.700000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 5041.4000000059605,
+        "calls": 137,
+        "triangles": 99942,
+        "geometries": 264,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 4765.79999999702,
+        "callbackAt": 133648.20000000298,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 15,
+        "preRenderMs": 0,
+        "wallMs": 4766,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 5916.70000000298,
+        "callbackAt": 139565.59999999404,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 5.4000000059604645,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 5908,
+        "calls": 144,
+        "triangles": 104240,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 4701.29999999702,
+        "callbackAt": 144266.20000000298,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 8.600000008940697,
+        "preRenderMs": 1.0999999940395355,
+        "wallMs": 4704.70000000298,
+        "calls": 139,
+        "triangles": 100406,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 4324.20000000298,
+        "callbackAt": 148590.40000000596,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 12.299999997019768,
+        "preRenderMs": 0,
+        "wallMs": 4326.79999999702,
+        "calls": 148,
+        "triangles": 107428,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 5254.79999999702,
+        "callbackAt": 153845.5,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 30.80000001192093,
+        "preRenderMs": 0.5999999940395355,
+        "wallMs": 5274.20000000298,
+        "calls": 155,
+        "triangles": 110444,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 4437.29999999702,
+        "callbackAt": 158282.5,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 9,
+        "preRenderMs": 0.5999999940395355,
+        "wallMs": 4415.199999988079,
+        "calls": 156,
+        "triangles": 107150,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 4152.79999999702,
+        "callbackAt": 162435.40000000596,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 19.299999997019768,
+        "preRenderMs": 0,
+        "wallMs": 4162.600000008941,
+        "calls": 137,
+        "triangles": 93770,
+        "geometries": 265,
+        "textures": 17,
+        "programs": 10,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.23773227185876053,
+      "meanMs": 4206.4124999996275,
+      "p95Ms": 6262.399999991059,
+      "frames": 24,
+      "durationMs": 100953.89999999106
+    },
+    "wall": {
+      "fps": 0.23770283975657827,
+      "meanMs": 4206.933333333582,
+      "p95Ms": 6297.899999991059,
+      "frames": 24,
+      "durationMs": 100966.40000000596
+    },
+    "render": {
+      "fps": 18.524235875355366,
+      "meanMs": 53.98333333308498,
+      "p95Ms": 150,
+      "frames": 24,
+      "durationMs": 1295.5999999940395
+    },
+    "preRender": {
+      "fps": 3333.3148273351912,
+      "meanMs": 0.3000016655490796,
+      "p95Ms": 1.0999999940395355,
+      "frames": 24,
+      "durationMs": 7.20003997317791
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        1368,
+        868
+      ],
+      "shadows": true,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948",
+      "programs": [
+        "2a020caa80c0a6c01ac2d16f5b6a8abef896ad4837061f68b46f10d8d33cf7a5",
+        "2d3e4809323f153c36b3449b9601a9c628b34bf3d4c7c42267e9d99667fadd6e",
+        "56bc01e0fabc7c24fecd259b4d1ace7f270cf27660a9c6af6b59f188c51bad2a",
+        "7d3c124865ce2623e3b78a46ca0edfddd4de585c132687df3ceff53ca5be7e57",
+        "8641a034f69b8e32997643cbeccbc130507be9f4dfc1e24cc0c8c263201fb374",
+        "af606089ec5d11e3511667c9ba2cd3be68ecb7d9a404c744a1303db9400585be",
+        "b58873af6a03e9e2fd77adc20554fc91f4573c15328153270b588aca38f69da7",
+        "d33ef3f3a5a4e651f935523eb43d9bd56c898f61cb52771fc3f916a6d1677431",
+        "f2f773cda4d5cd309a029a4de049abceebf40bf36d2d1e6491de7ffab209204a",
+        "f9aa7abdabfcf7f3a62cbba6166fedc813deb5cb77f1ee056b1dfdfea419fb46"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 245,
+    "materialVersionEnd": 313,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T10:03:16.344Z",
+    "finishedAt": "2026-12-30T10:04:20.933Z",
+    "order": 0,
+    "variant": "after",
+    "source": {
+      "commit": "b23216c0efaaaf021a5066368318198c91bb6de7",
+      "dirty": false,
+      "fingerprint": "cc4d1b9d8a6ab11a3abe6d611b407211fd273aeeacc103b92ebde5d50f481569",
+      "version": "0.1.17"
+    },
+    "profile": {
+      "name": "phone-size",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mobile": true
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      3.06,
+      2.6,
+      1.72
+    ],
+    "loadAfter": [
+      2.88,
+      2.55,
+      1.76
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 692.9000000059605,
+        "callbackAt": 28783.70000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 2.2999999970197678,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 692.7999999970198,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 39,
+        "textures": 12,
+        "programs": 7,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 1009.2999999970198,
+        "callbackAt": 29794,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 3255.7000000029802,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 4263.5999999940395,
+        "calls": 49,
+        "triangles": 39638,
+        "geometries": 50,
+        "textures": 12,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 3262.0999999940395,
+        "callbackAt": 33055.20000000298,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 46.79999999701977,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 52.400000005960464,
+        "calls": 63,
+        "triangles": 48958,
+        "geometries": 64,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 220.90000000596046,
+        "callbackAt": 33276,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 31.900000005960464,
+        "preRenderMs": 0.5999999940395355,
+        "wallMs": 206.29999999701977,
+        "calls": 59,
+        "triangles": 43870,
+        "geometries": 72,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 1194.2999999970198,
+        "callbackAt": 34470.59999999404,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 29.599999994039536,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1191.7999999970198,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 79,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 1031,
+        "callbackAt": 35501.40000000596,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 92.59999999403954,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1093.7999999970198,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 1137.7000000029802,
+        "callbackAt": 36639,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 26,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 1071.2000000029802,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 1068.2999999970198,
+        "callbackAt": 37707.29999999702,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 4.200000002980232,
+        "preRenderMs": 1,
+        "wallMs": 1047.2000000029802,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 6.600000008940697,
+        "callbackAt": 37713.90000000596,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 9,
+        "preRenderMs": 0.5,
+        "wallMs": 10.900000005960464,
+        "calls": 57,
+        "triangles": 42438,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 1006,
+        "callbackAt": 38719.90000000596,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 7.600000008940697,
+        "preRenderMs": 0.3999999910593033,
+        "wallMs": 1004.5,
+        "calls": 59,
+        "triangles": 45410,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 1194,
+        "callbackAt": 39913.90000000596,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 45.400000005960464,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1231.5,
+        "calls": 51,
+        "triangles": 41070,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 2456,
+        "callbackAt": 42369.90000000596,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 21.899999991059303,
+        "preRenderMs": 24.5,
+        "wallMs": 2456.8999999910593,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 540.8999999910593,
+        "callbackAt": 42910.79999999702,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 6.5,
+        "preRenderMs": 1.2000000029802322,
+        "wallMs": 502.20000000298023,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 1007.1000000089407,
+        "callbackAt": 43917.90000000596,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 51.79999999701977,
+        "preRenderMs": 0,
+        "wallMs": 1051.2000000029802,
+        "calls": 39,
+        "triangles": 31482,
+        "geometries": 84,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 1479.5,
+        "callbackAt": 45397.40000000596,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 9.899999991059303,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 1437.8999999910593,
+        "calls": 43,
+        "triangles": 30074,
+        "geometries": 92,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 600.8999999910593,
+        "callbackAt": 45998.29999999702,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 19,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 609.8000000119209,
+        "calls": 55,
+        "triangles": 38014,
+        "geometries": 107,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 204.1000000089407,
+        "callbackAt": 46202.40000000596,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 68.8999999910593,
+        "preRenderMs": 0,
+        "wallMs": 253.8999999910593,
+        "calls": 67,
+        "triangles": 45986,
+        "geometries": 119,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 1219,
+        "callbackAt": 47421.59999999404,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 58,
+        "preRenderMs": 0.5,
+        "wallMs": 1208.7999999970198,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 789.5,
+        "callbackAt": 48211,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 11.399999991059303,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 742.5,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 775.3999999910593,
+        "callbackAt": 48986.29999999702,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 7.5,
+        "preRenderMs": 1.2999999970197678,
+        "wallMs": 772.5,
+        "calls": 66,
+        "triangles": 45270,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 1076.7999999970198,
+        "callbackAt": 50063.09999999404,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 18.700000002980232,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1086.800000011921,
+        "calls": 51,
+        "triangles": 35150,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 1017.5000000000001,
+        "callbackAt": 51080.59999999404,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 5.799999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1004.5999999940395,
+        "calls": 42,
+        "triangles": 29358,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 1517.5,
+        "callbackAt": 52598.20000000298,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 8.200000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1520,
+        "calls": 44,
+        "triangles": 38454,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 798.1000000089407,
+        "callbackAt": 53396.70000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 4.4000000059604645,
+        "preRenderMs": 1.0999999940395355,
+        "wallMs": 795.7000000029802,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.9484141724688939,
+      "meanMs": 1054.391666666915,
+      "p95Ms": 2456,
+      "frames": 24,
+      "durationMs": 25305.40000000596
+    },
+    "wall": {
+      "fps": 0.9482867619169153,
+      "meanMs": 1054.5333333332092,
+      "p95Ms": 2456.8999999910593,
+      "frames": 24,
+      "durationMs": 25308.79999999702
+    },
+    "render": {
+      "fps": 6.244958497080554,
+      "meanMs": 160.12916666579744,
+      "p95Ms": 92.59999999403954,
+      "frames": 24,
+      "durationMs": 3843.0999999791384
+    },
+    "preRender": {
+      "fps": 725.0750907196366,
+      "meanMs": 1.3791674997516472,
+      "p95Ms": 1.2999999970197678,
+      "frames": 24,
+      "durationMs": 33.100019994039535
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2",
+      "programs": [
+        "2e30c072b7c8350a2c0d010fae0fea281101f1ed87ec305f1bd10a259a1ed5c2",
+        "502f6e088eab63c5ff9d079d7a7a78b8834166b61d57a23a7f29a15ad8d55f3c",
+        "53078cd1fdf8f81ed57b61bd0dcce92f71e57d4ec3cb37ffb9887f4cfd7a8b32",
+        "898a0932ebfd45564143494529bb8b68b70eb75430cc629bf512c9fc0e62c135",
+        "d877bf5207d8b1937c69503a2c2d0441b586921e5aa14c811aa7530b0218e60f",
+        "d8df157eaec89df193f8e48ac5eab6d841dcd65cea483fd2afdc8edc8048d03b",
+        "e2fd1ef5ccd789ff6bcc1af5e1f11101403582f5d8ef3772e1743ed0e410b994",
+        "e3639540cd8fa7b8dd74be63eb9664ae60763cb943eb87ca29e5c47475383366",
+        "fa437baa4a8ff64133df88837bedd87e5aa67dfc8002f5166f70de992346e1cf"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 303,
+    "materialVersionEnd": 323,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T10:04:23.698Z",
+    "finishedAt": "2026-12-30T10:05:24.867Z",
+    "order": 1,
+    "variant": "before",
+    "source": {
+      "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+      "dirty": false,
+      "fingerprint": "2ef202a2c929f62fca0053cec1cbaf59edef083fa5749bd14d90aa3198c8f8d0",
+      "version": "0.1.16"
+    },
+    "profile": {
+      "name": "phone-size",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mobile": true
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      2.73,
+      2.52,
+      1.75
+    ],
+    "loadAfter": [
+      2.47,
+      2.5,
+      1.79
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 773.7999999970198,
+        "callbackAt": 23991.09999999404,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 10.900000005960464,
+        "preRenderMs": 0,
+        "wallMs": 774.1000000089407,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 39,
+        "textures": 12,
+        "programs": 7,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 938.5,
+        "callbackAt": 24929.59999999404,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 3870.5999999940395,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 4798.29999999702,
+        "calls": 49,
+        "triangles": 39638,
+        "geometries": 50,
+        "textures": 12,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 3873.7999999970198,
+        "callbackAt": 28803.29999999702,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 25.400000005960464,
+        "preRenderMs": 1.0999999940395355,
+        "wallMs": 29.5,
+        "calls": 63,
+        "triangles": 48958,
+        "geometries": 64,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 385.59999999403954,
+        "callbackAt": 29189,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 14.699999988079071,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 374.09999999403954,
+        "calls": 59,
+        "triangles": 43870,
+        "geometries": 72,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 20.30000001192093,
+        "callbackAt": 29209.20000000298,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 9,
+        "preRenderMs": 0,
+        "wallMs": 14.300000011920929,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 79,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 1513.199999988079,
+        "callbackAt": 30722.39999999106,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 7.299999997019768,
+        "preRenderMs": 0.30000001192092896,
+        "wallMs": 1511.7999999970198,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 1172.2000000029802,
+        "callbackAt": 31894.59999999404,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 3.3999999910593033,
+        "preRenderMs": 0.4000000059604645,
+        "wallMs": 1168.3999999910593,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 1147.6000000089407,
+        "callbackAt": 33042.20000000298,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 2.3999999910593033,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 1146.5,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 1366.5,
+        "callbackAt": 34408.70000000298,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 31.5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1395.4000000059605,
+        "calls": 57,
+        "triangles": 42438,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 1197.7999999970198,
+        "callbackAt": 35606.59999999404,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 1.3999999910593033,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1167.7999999970198,
+        "calls": 59,
+        "triangles": 45410,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 1102.5999999940395,
+        "callbackAt": 36709.20000000298,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 2.2999999970197678,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1103.5,
+        "calls": 51,
+        "triangles": 41070,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 936.1000000089407,
+        "callbackAt": 37645.20000000298,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 44.900000005960464,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 978.7000000029802,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 1089.199999988079,
+        "callbackAt": 38734.39999999106,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 64.20000000298023,
+        "preRenderMs": 0.9000000059604645,
+        "wallMs": 1109.2000000029802,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 1493.300000011921,
+        "callbackAt": 40227.70000000298,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 8.600000008940697,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 1437,
+        "calls": 39,
+        "triangles": 31482,
+        "geometries": 84,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 918.6999999880791,
+        "callbackAt": 41146.59999999404,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 42.69999998807907,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 952.8999999910593,
+        "calls": 43,
+        "triangles": 30074,
+        "geometries": 92,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 682.4000000059605,
+        "callbackAt": 41828.79999999702,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 15.899999991059303,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 655.5,
+        "calls": 55,
+        "triangles": 38014,
+        "geometries": 107,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 901.2000000029802,
+        "callbackAt": 42730,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 16.299999997019768,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 901.5,
+        "calls": 67,
+        "triangles": 45986,
+        "geometries": 119,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 23.099999994039536,
+        "callbackAt": 42753.09999999404,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 13,
+        "preRenderMs": 0,
+        "wallMs": 19.700000002980232,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 882.7999999970198,
+        "callbackAt": 43635.89999999106,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 4.5999999940395355,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 874.5,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 703.9000000059605,
+        "callbackAt": 44339.79999999702,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 8.700000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 708,
+        "calls": 66,
+        "triangles": 45270,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 866.9000000059605,
+        "callbackAt": 45206.70000000298,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 8.700000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 866.9000000059605,
+        "calls": 51,
+        "triangles": 35150,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 1028.8999999910593,
+        "callbackAt": 46235.59999999404,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 6.9000000059604645,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 1027.2000000029802,
+        "calls": 42,
+        "triangles": 29358,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 1476.6000000089407,
+        "callbackAt": 47712.20000000298,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 6.799999997019768,
+        "preRenderMs": 0.8999999910593033,
+        "wallMs": 1477.199999988079,
+        "calls": 44,
+        "triangles": 38454,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 2611.5999999940395,
+        "callbackAt": 50323.89999999106,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 9.799999997019768,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 2614,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.885393225266366,
+      "meanMs": 1129.4416666664183,
+      "p95Ms": 2611.5999999940395,
+      "frames": 24,
+      "durationMs": 27106.59999999404
+    },
+    "wall": {
+      "fps": 0.8854128237290636,
+      "meanMs": 1129.4166666666667,
+      "p95Ms": 2614,
+      "frames": 24,
+      "durationMs": 27106
+    },
+    "render": {
+      "fps": 5.673758865308188,
+      "meanMs": 176.24999999813735,
+      "p95Ms": 64.20000000298023,
+      "frames": 24,
+      "durationMs": 4229.9999999552965
+    },
+    "preRender": {
+      "fps": 3999.9800000999994,
+      "meanMs": 0.25000125,
+      "p95Ms": 0.9000000059604645,
+      "frames": 24,
+      "durationMs": 6.00003
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2",
+      "programs": [
+        "2e30c072b7c8350a2c0d010fae0fea281101f1ed87ec305f1bd10a259a1ed5c2",
+        "502f6e088eab63c5ff9d079d7a7a78b8834166b61d57a23a7f29a15ad8d55f3c",
+        "53078cd1fdf8f81ed57b61bd0dcce92f71e57d4ec3cb37ffb9887f4cfd7a8b32",
+        "898a0932ebfd45564143494529bb8b68b70eb75430cc629bf512c9fc0e62c135",
+        "d877bf5207d8b1937c69503a2c2d0441b586921e5aa14c811aa7530b0218e60f",
+        "d8df157eaec89df193f8e48ac5eab6d841dcd65cea483fd2afdc8edc8048d03b",
+        "e2fd1ef5ccd789ff6bcc1af5e1f11101403582f5d8ef3772e1743ed0e410b994",
+        "e3639540cd8fa7b8dd74be63eb9664ae60763cb943eb87ca29e5c47475383366",
+        "fa437baa4a8ff64133df88837bedd87e5aa67dfc8002f5166f70de992346e1cf"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 227,
+    "materialVersionEnd": 247,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T10:05:27.373Z",
+    "finishedAt": "2026-12-30T10:06:43.733Z",
+    "order": 2,
+    "variant": "before",
+    "source": {
+      "commit": "cdcd9e51b45381df5d03aeedd4163ef69beb27fe",
+      "dirty": false,
+      "fingerprint": "2ef202a2c929f62fca0053cec1cbaf59edef083fa5749bd14d90aa3198c8f8d0",
+      "version": "0.1.16"
+    },
+    "profile": {
+      "name": "phone-size",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mobile": true
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      2.27,
+      2.46,
+      1.78
+    ],
+    "loadAfter": [
+      3.01,
+      2.58,
+      1.88
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 359.79999999701977,
+        "callbackAt": 28029.29999999702,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 5,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 349.5,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 39,
+        "textures": 12,
+        "programs": 7,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 541.9000000059605,
+        "callbackAt": 28571.10000000894,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 3359.800000011921,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 3896.7000000029802,
+        "calls": 49,
+        "triangles": 39638,
+        "geometries": 50,
+        "textures": 12,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 3362.0999999940395,
+        "callbackAt": 31933.29999999702,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 25.200000002980232,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 27.5,
+        "calls": 63,
+        "triangles": 48958,
+        "geometries": 64,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 229.70000000298023,
+        "callbackAt": 32163.10000000894,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 9.200000002980232,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 214,
+        "calls": 59,
+        "triangles": 43870,
+        "geometries": 72,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 18.599999994039536,
+        "callbackAt": 32181.5,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 18.30000001192093,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 27.5,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 79,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 1476.2000000029802,
+        "callbackAt": 33657.70000000298,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 5.5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1463.199999988079,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 1023.7000000029803,
+        "callbackAt": 34681.5,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 4.199999988079071,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1022.5,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 1160.2999999970198,
+        "callbackAt": 35841.79999999702,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 7.600000008940697,
+        "preRenderMs": 0,
+        "wallMs": 1163.6000000089407,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 1213.9000000059605,
+        "callbackAt": 37055.60000000894,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 4.5,
+        "preRenderMs": 0.8999999910593033,
+        "wallMs": 1211.5999999940395,
+        "calls": 57,
+        "triangles": 42438,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 1080.5,
+        "callbackAt": 38136.20000000298,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 4.5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1079.7999999970198,
+        "calls": 59,
+        "triangles": 45410,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 1202.699999988079,
+        "callbackAt": 39338.79999999702,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 13.700000002980232,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1211.800000011921,
+        "calls": 51,
+        "triangles": 41070,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 1639,
+        "callbackAt": 40977.90000000596,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 5.199999988079071,
+        "preRenderMs": 0.7000000029802322,
+        "wallMs": 1631.199999988079,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 1289.6000000089407,
+        "callbackAt": 42267.40000000596,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 11.5,
+        "preRenderMs": 0.7000000029802322,
+        "wallMs": 1295.800000011921,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 2474,
+        "callbackAt": 44741.79999999702,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 19.299999997019768,
+        "preRenderMs": 0.30000001192092896,
+        "wallMs": 2481.7999999970198,
+        "calls": 39,
+        "triangles": 31482,
+        "geometries": 84,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 1110.8999999910593,
+        "callbackAt": 45852.29999999702,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 32.8999999910593,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1123.8999999910593,
+        "calls": 43,
+        "triangles": 30074,
+        "geometries": 92,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 1089,
+        "callbackAt": 46941.29999999702,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 18.700000002980232,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1074.800000011921,
+        "calls": 55,
+        "triangles": 38014,
+        "geometries": 107,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 117.40000000596046,
+        "callbackAt": 47058.79999999702,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 37.29999999701977,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 136.09999999403954,
+        "calls": 67,
+        "triangles": 45986,
+        "geometries": 119,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 975.5,
+        "callbackAt": 48034.29999999702,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 20,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 958.2000000029802,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 1216.2999999970198,
+        "callbackAt": 49250.60000000894,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 17.899999991059303,
+        "preRenderMs": 0.5,
+        "wallMs": 1214.5999999940395,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 1140.7000000029802,
+        "callbackAt": 50391.20000000298,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 65,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1187.2999999970198,
+        "calls": 66,
+        "triangles": 45270,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 1373.4000000059605,
+        "callbackAt": 51764.60000000894,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 19.700000002980232,
+        "preRenderMs": 0.19999998807907104,
+        "wallMs": 1328.2000000029802,
+        "calls": 51,
+        "triangles": 35150,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 1327.7999999970198,
+        "callbackAt": 53092.5,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 19.099999994039536,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 1327.2999999970198,
+        "calls": 42,
+        "triangles": 29358,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 1151.7999999970198,
+        "callbackAt": 54244.20000000298,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 7.4000000059604645,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1139.9000000059605,
+        "calls": 44,
+        "triangles": 38454,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 957,
+        "callbackAt": 55201.20000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 72.5,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 1022.2000000029802,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.8717192482875292,
+      "meanMs": 1147.1583333332092,
+      "p95Ms": 2474,
+      "frames": 24,
+      "durationMs": 27531.79999999702
+    },
+    "wall": {
+      "fps": 0.8699119214179564,
+      "meanMs": 1149.5416666666667,
+      "p95Ms": 2481.7999999970198,
+      "frames": 24,
+      "durationMs": 27589
+    },
+    "render": {
+      "fps": 6.309148264984227,
+      "meanMs": 158.5,
+      "p95Ms": 72.5,
+      "frames": 24,
+      "durationMs": 3804
+    },
+    "preRender": {
+      "fps": 4210.518904698139,
+      "meanMs": 0.23750041803260644,
+      "p95Ms": 0.7000000029802322,
+      "frames": 24,
+      "durationMs": 5.700010032782554
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2",
+      "programs": [
+        "2e30c072b7c8350a2c0d010fae0fea281101f1ed87ec305f1bd10a259a1ed5c2",
+        "502f6e088eab63c5ff9d079d7a7a78b8834166b61d57a23a7f29a15ad8d55f3c",
+        "53078cd1fdf8f81ed57b61bd0dcce92f71e57d4ec3cb37ffb9887f4cfd7a8b32",
+        "898a0932ebfd45564143494529bb8b68b70eb75430cc629bf512c9fc0e62c135",
+        "d877bf5207d8b1937c69503a2c2d0441b586921e5aa14c811aa7530b0218e60f",
+        "d8df157eaec89df193f8e48ac5eab6d841dcd65cea483fd2afdc8edc8048d03b",
+        "e2fd1ef5ccd789ff6bcc1af5e1f11101403582f5d8ef3772e1743ed0e410b994",
+        "e3639540cd8fa7b8dd74be63eb9664ae60763cb943eb87ca29e5c47475383366",
+        "fa437baa4a8ff64133df88837bedd87e5aa67dfc8002f5166f70de992346e1cf"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 227,
+    "materialVersionEnd": 247,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  },
+  {
+    "protocol": "home-life-cross-v1",
+    "startedAt": "2026-12-30T10:06:48.898Z",
+    "finishedAt": "2026-12-30T10:08:15.989Z",
+    "order": 3,
+    "variant": "after",
+    "source": {
+      "commit": "b23216c0efaaaf021a5066368318198c91bb6de7",
+      "dirty": false,
+      "fingerprint": "cc4d1b9d8a6ab11a3abe6d611b407211fd273aeeacc103b92ebde5d50f481569",
+      "version": "0.1.17"
+    },
+    "profile": {
+      "name": "phone-size",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mobile": true
+    },
+    "environment": {
+      "browser": "156.0.8078.79",
+      "platform": "linux",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cpuCount": 3
+    },
+    "loadBefore": [
+      3.73,
+      2.74,
+      1.93
+    ],
+    "loadAfter": [
+      2.32,
+      2.45,
+      1.89
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "clockMs": 1309.300000011921,
+        "callbackAt": 37568.29999999702,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 2.6000000089406967,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1302.6000000089407,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 39,
+        "textures": 12,
+        "programs": 7,
+        "shadowUpdate": false
+      },
+      {
+        "index": 1,
+        "clockMs": 1284.3999999910593,
+        "callbackAt": 38852.70000000298,
+        "camera": [
+          -1.946041,
+          1.55,
+          3.494438,
+          0,
+          0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 6351.79999999702,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 7633.5999999940395,
+        "calls": 49,
+        "triangles": 39638,
+        "geometries": 50,
+        "textures": 12,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 2,
+        "clockMs": 6359.20000000298,
+        "callbackAt": 45212,
+        "camera": [
+          -1.896083,
+          1.55,
+          3.478163,
+          0,
+          0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 42.6000000089407,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 50.1000000089407,
+        "calls": 63,
+        "triangles": 48958,
+        "geometries": 64,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 3,
+        "clockMs": 84.90000000596046,
+        "callbackAt": 45297.20000000298,
+        "camera": [
+          -1.853833,
+          1.55,
+          3.452383,
+          0,
+          0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 40,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 82.59999999403954,
+        "calls": 59,
+        "triangles": 43870,
+        "geometries": 72,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 4,
+        "clockMs": 1127.7999999970198,
+        "callbackAt": 46424.5,
+        "camera": [
+          -1.822423,
+          1.55,
+          3.41901,
+          0,
+          0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 16.099999994039536,
+        "preRenderMs": 0.5,
+        "wallMs": 1103.7999999970198,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 79,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 5,
+        "clockMs": 2011.70000000298,
+        "callbackAt": 48436.29999999702,
+        "camera": [
+          -1.804183,
+          1.55,
+          3.380518,
+          0,
+          0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 17.599999994039536,
+        "preRenderMs": 0.4000000059604645,
+        "wallMs": 2013.2000000029802,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 6,
+        "clockMs": 1773.5999999940395,
+        "callbackAt": 50209.89999999106,
+        "camera": [
+          -1.800466,
+          1.55,
+          3.339764,
+          0,
+          0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 11.299999997019768,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 1767,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 7,
+        "clockMs": 2403.0999999940395,
+        "callbackAt": 52612.89999999106,
+        "camera": [
+          -1.811548,
+          1.55,
+          3.299768,
+          0,
+          0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 23.900000005960464,
+        "preRenderMs": 0.4000000059604645,
+        "wallMs": 2415.9000000059605,
+        "calls": 64,
+        "triangles": 44378,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 8,
+        "clockMs": 2026.7000000029802,
+        "callbackAt": 54639.59999999404,
+        "camera": [
+          -1.836606,
+          1.55,
+          3.263498,
+          0,
+          0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 77.3999999910593,
+        "preRenderMs": 0.6000000089406967,
+        "wallMs": 2080.3999999910593,
+        "calls": 57,
+        "triangles": 42438,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 9,
+        "clockMs": 1923.4000000059605,
+        "callbackAt": 56563,
+        "camera": [
+          -1.873782,
+          1.55,
+          3.233643,
+          0,
+          0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 40.5,
+        "preRenderMs": 2.3999999910593033,
+        "wallMs": 1888.2999999970198,
+        "calls": 59,
+        "triangles": 45410,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 10,
+        "clockMs": 1867.5,
+        "callbackAt": 58430.5,
+        "camera": [
+          -1.92032,
+          1.55,
+          3.212418,
+          0,
+          0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 9,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1833.7000000029802,
+        "calls": 51,
+        "triangles": 41070,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 11,
+        "clockMs": 2783.0999999940395,
+        "callbackAt": 61213.59999999404,
+        "camera": [
+          -1.972767,
+          1.55,
+          3.201397,
+          0,
+          0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 4.200000002980232,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 2778.5,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 12,
+        "clockMs": 516.9000000059605,
+        "callbackAt": 61730.5,
+        "camera": [
+          -2.027233,
+          1.55,
+          3.201397,
+          0,
+          -0.034035,
+          0,
+          0.999421
+        ],
+        "renderMs": 8.700000002980232,
+        "preRenderMs": 0.5,
+        "wallMs": 521.6000000089407,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 80,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 13,
+        "clockMs": 1092.5,
+        "callbackAt": 62823.20000000298,
+        "camera": [
+          -2.07968,
+          1.55,
+          3.212418,
+          0,
+          -0.099436,
+          0,
+          0.995044
+        ],
+        "renderMs": 8.100000008940697,
+        "preRenderMs": 0.3999999910593033,
+        "wallMs": 1092,
+        "calls": 39,
+        "triangles": 31482,
+        "geometries": 84,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 14,
+        "clockMs": 523.7999999970198,
+        "callbackAt": 63346.89999999106,
+        "camera": [
+          -2.126218,
+          1.55,
+          3.233643,
+          0,
+          -0.157118,
+          0,
+          0.98758
+        ],
+        "renderMs": 14.400000005960464,
+        "preRenderMs": 0,
+        "wallMs": 529.5999999940395,
+        "calls": 43,
+        "triangles": 30074,
+        "geometries": 92,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 15,
+        "clockMs": 1426,
+        "callbackAt": 64773,
+        "camera": [
+          -2.163394,
+          1.55,
+          3.263498,
+          0,
+          -0.202825,
+          0,
+          0.979215
+        ],
+        "renderMs": 28.400000005960464,
+        "preRenderMs": 0.29999999701976776,
+        "wallMs": 1440.4000000059605,
+        "calls": 55,
+        "triangles": 38014,
+        "geometries": 107,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 16,
+        "clockMs": 96.09999999403954,
+        "callbackAt": 64868.89999999106,
+        "camera": [
+          -2.188452,
+          1.55,
+          3.299768,
+          0,
+          -0.233393,
+          0,
+          0.972383
+        ],
+        "renderMs": 42.70000000298023,
+        "preRenderMs": 0.10000000894069672,
+        "wallMs": 110,
+        "calls": 67,
+        "triangles": 45986,
+        "geometries": 119,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 17,
+        "clockMs": 987.4000000059605,
+        "callbackAt": 65856.29999999702,
+        "camera": [
+          -2.199534,
+          1.55,
+          3.339764,
+          0,
+          -0.246839,
+          0,
+          0.969056
+        ],
+        "renderMs": 48.30000001192093,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 993,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 18,
+        "clockMs": 994.2999999970198,
+        "callbackAt": 66850.59999999404,
+        "camera": [
+          -2.195817,
+          1.55,
+          3.380518,
+          0,
+          -0.242334,
+          0,
+          0.970193
+        ],
+        "renderMs": 10.599999994039536,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 956.6999999880791,
+        "calls": 72,
+        "triangles": 48914,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 19,
+        "clockMs": 1807.2999999970198,
+        "callbackAt": 68657.89999999106,
+        "camera": [
+          -2.177577,
+          1.55,
+          3.41901,
+          0,
+          -0.220153,
+          0,
+          0.975465
+        ],
+        "renderMs": 46.5,
+        "preRenderMs": 0.20000000298023224,
+        "wallMs": 1843.2000000029802,
+        "calls": 66,
+        "triangles": 45270,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 20,
+        "clockMs": 2468.1000000089407,
+        "callbackAt": 71126,
+        "camera": [
+          -2.146167,
+          1.55,
+          3.452383,
+          0,
+          -0.181694,
+          0,
+          0.983355
+        ],
+        "renderMs": 3.4000000059604645,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 2424.9000000059605,
+        "calls": 51,
+        "triangles": 35150,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 21,
+        "clockMs": 1676.7999999970198,
+        "callbackAt": 72802.79999999702,
+        "camera": [
+          -2.103917,
+          1.55,
+          3.478163,
+          0,
+          -0.129531,
+          0,
+          0.991575
+        ],
+        "renderMs": 9.599999994039536,
+        "preRenderMs": 4.700000002980232,
+        "wallMs": 1687.5999999940395,
+        "calls": 42,
+        "triangles": 29358,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 22,
+        "clockMs": 1328.5,
+        "callbackAt": 74131.29999999702,
+        "camera": [
+          -2.053959,
+          1.55,
+          3.494438,
+          0,
+          -0.067398,
+          0,
+          0.997726
+        ],
+        "renderMs": 15.700000002980232,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1330,
+        "calls": 44,
+        "triangles": 38454,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      },
+      {
+        "index": 23,
+        "clockMs": 1201.9000000059605,
+        "callbackAt": 75333.20000000298,
+        "camera": [
+          -2,
+          1.55,
+          3.5,
+          0,
+          0,
+          0,
+          1
+        ],
+        "renderMs": 15.5,
+        "preRenderMs": 0.09999999403953552,
+        "wallMs": 1201.7000000029802,
+        "calls": 39,
+        "triangles": 34874,
+        "geometries": 125,
+        "textures": 13,
+        "programs": 9,
+        "shadowUpdate": false
+      }
+    ],
+    "clock": {
+      "fps": 0.6142144580963108,
+      "meanMs": 1628.0958333338301,
+      "p95Ms": 2783.0999999940395,
+      "frames": 24,
+      "durationMs": 39074.30000001192
+    },
+    "wall": {
+      "fps": 0.6141185862989207,
+      "meanMs": 1628.3500000002484,
+      "p95Ms": 2778.5,
+      "frames": 24,
+      "durationMs": 39080.40000000596
+    },
+    "render": {
+      "fps": 3.4838653485861903,
+      "meanMs": 287.0375000014901,
+      "p95Ms": 77.3999999910593,
+      "frames": 24,
+      "durationMs": 6888.900000035763
+    },
+    "preRender": {
+      "fps": 1999.9983383017675,
+      "meanMs": 0.5000004154249033,
+      "p95Ms": 2.3999999910593033,
+      "frames": 24,
+      "durationMs": 12.000009970197677
+    },
+    "settings": {
+      "dpr": 1,
+      "buffer": [
+        370,
+        824
+      ],
+      "shadows": false,
+      "shadowType": 2,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "materials": {
+      "hash": "55f8a2e8c83bc8b5cbebe7fb5290389482d8b9229123e6fc997e1e8ba08c9c0e",
+      "count": 283
+    },
+    "shaders": {
+      "hash": "0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2",
+      "programs": [
+        "2e30c072b7c8350a2c0d010fae0fea281101f1ed87ec305f1bd10a259a1ed5c2",
+        "502f6e088eab63c5ff9d079d7a7a78b8834166b61d57a23a7f29a15ad8d55f3c",
+        "53078cd1fdf8f81ed57b61bd0dcce92f71e57d4ec3cb37ffb9887f4cfd7a8b32",
+        "898a0932ebfd45564143494529bb8b68b70eb75430cc629bf512c9fc0e62c135",
+        "d877bf5207d8b1937c69503a2c2d0441b586921e5aa14c811aa7530b0218e60f",
+        "d8df157eaec89df193f8e48ac5eab6d841dcd65cea483fd2afdc8edc8048d03b",
+        "e2fd1ef5ccd789ff6bcc1af5e1f11101403582f5d8ef3772e1743ed0e410b994",
+        "e3639540cd8fa7b8dd74be63eb9664ae60763cb943eb87ca29e5c47475383366",
+        "fa437baa4a8ff64133df88837bedd87e5aa67dfc8002f5166f70de992346e1cf"
+      ]
+    },
+    "layout": {
+      "placements": [
+        {
+          "id": "p0",
+          "itemId": "i0",
+          "x": -4.5,
+          "z": 1.4,
+          "rotation": 1.5707963267948966,
+          "scale": 1
+        },
+        {
+          "id": "p1",
+          "itemId": "i1",
+          "x": -2.9,
+          "z": 1.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p2",
+          "itemId": "i2",
+          "x": -0.35,
+          "z": 2.2,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p3",
+          "itemId": "i3",
+          "x": -5.2,
+          "z": 3.9,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p4",
+          "itemId": "i4",
+          "x": -4,
+          "z": -3.4,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p5",
+          "itemId": "i5",
+          "x": -1.2,
+          "z": -4.5,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p6",
+          "itemId": "i6",
+          "x": -5.3,
+          "z": -3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p7",
+          "itemId": "i7",
+          "x": 3.7,
+          "z": -4.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p8",
+          "itemId": "i8",
+          "x": 3.7,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p9",
+          "itemId": "i9",
+          "x": 0.5,
+          "z": -3.3,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p10",
+          "itemId": "i10",
+          "x": 1.8,
+          "z": 3.6,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p11",
+          "itemId": "i11",
+          "x": 1.8,
+          "z": 2.75,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "p12",
+          "itemId": "i12",
+          "x": 1.8,
+          "z": 4.4,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        },
+        {
+          "id": "p13",
+          "itemId": "i13",
+          "x": -5.2,
+          "z": -0.7,
+          "rotation": 0,
+          "scale": 1
+        },
+        {
+          "id": "builtin-lounge-placement",
+          "itemId": "builtin-modern-arm-chair-01",
+          "x": -3.7,
+          "z": 4.05,
+          "rotation": 3.141592653589793,
+          "scale": 1
+        }
+      ],
+      "doors": {
+        "bedroom": true,
+        "studio": true,
+        "bath": true
+      },
+      "lights": true,
+      "items": [
+        {
+          "id": "i0",
+          "kind": "소파",
+          "size": [
+            2.5,
+            0.85,
+            0.95
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i1",
+          "kind": "테이블",
+          "size": [
+            1.15,
+            0.42,
+            0.65
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_coffee_table_01.glb"
+        },
+        {
+          "id": "i2",
+          "kind": "수납장",
+          "size": [
+            0.45,
+            0.5,
+            2
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i3",
+          "kind": "조명",
+          "size": [
+            0.45,
+            1.7,
+            0.45
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i4",
+          "kind": "침대",
+          "size": [
+            1.8,
+            0.7,
+            2.1
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i5",
+          "kind": "수납장",
+          "size": [
+            1.6,
+            2.15,
+            0.6
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i6",
+          "kind": "수납장",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i7",
+          "kind": "책상",
+          "size": [
+            1.6,
+            0.75,
+            0.7
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i8",
+          "kind": "의자",
+          "size": [
+            0.55,
+            0.9,
+            0.55
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i9",
+          "kind": "수납장",
+          "size": [
+            0.65,
+            1.8,
+            1.4
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i10",
+          "kind": "테이블",
+          "size": [
+            1.2,
+            0.75,
+            0.8
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i11",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i12",
+          "kind": "의자",
+          "size": [
+            0.5,
+            0.85,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "i13",
+          "kind": "장식품",
+          "size": [
+            0.5,
+            0.8,
+            0.5
+          ],
+          "mode": "basic"
+        },
+        {
+          "id": "builtin-modern-arm-chair-01",
+          "kind": "의자",
+          "size": [
+            0.83,
+            0.9,
+            0.86
+          ],
+          "mode": "glb",
+          "model": "/assets/models/modern_arm_chair_01.glb"
+        }
+      ]
+    },
+    "materialVersionStart": 303,
+    "materialVersionEnd": 323,
+    "paused": {
+      "frames": 0,
+      "frameloop": "never"
+    },
+    "errors": []
+  }
+]

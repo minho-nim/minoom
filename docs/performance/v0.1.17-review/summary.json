@@ -1,0 +1,170 @@
+{
+  "protocol": "home-life-cross-v1",
+  "rows": [
+    {
+      "profile": "desktop",
+      "before": {
+        "clockFps": {
+          "min": 0.23773227185876053,
+          "max": 0.2534524982495618,
+          "mean": 0.24559238505416114
+        },
+        "wallFps": {
+          "min": 0.23770283975657827,
+          "max": 0.25343965126701595,
+          "mean": 0.2455712455117971
+        },
+        "renderMeanMs": {
+          "min": 26.26666666381061,
+          "max": 53.98333333308498,
+          "mean": 40.12499999844779
+        }
+      },
+      "after": {
+        "clockFps": {
+          "min": 0.2419810992596096,
+          "max": 0.25568554087609535,
+          "mean": 0.24883332006785247
+        },
+        "wallFps": {
+          "min": 0.24196475380086302,
+          "max": 0.2556705599611462,
+          "mean": 0.2488176568810046
+        },
+        "renderMeanMs": {
+          "min": 28.329166666915018,
+          "max": 49.291666666666664,
+          "mean": 38.81041666679084
+        }
+      },
+      "pairs": [
+        {
+          "orders": [
+            0,
+            1
+          ],
+          "clockFpsChangePercent": -4.526054810734948,
+          "wallFpsChangePercent": -4.527664636842221,
+          "renderMeanChangePercent": 87.65862946202907
+        },
+        {
+          "orders": [
+            2,
+            3
+          ],
+          "clockFpsChangePercent": 7.551885521037316,
+          "wallFpsChangePercent": 7.558900105260813,
+          "renderMeanChangePercent": -47.522383450981145
+        }
+      ],
+      "clockDropOver15PercentInBothPairs": false,
+      "wallDropOver15PercentInBothPairs": false,
+      "matchingRenderState": true,
+      "materialVersionGrowth": [
+        {
+          "order": 0,
+          "variant": "before",
+          "delta": 68
+        },
+        {
+          "order": 1,
+          "variant": "after",
+          "delta": 68
+        },
+        {
+          "order": 2,
+          "variant": "after",
+          "delta": 68
+        },
+        {
+          "order": 3,
+          "variant": "before",
+          "delta": 68
+        }
+      ]
+    },
+    {
+      "profile": "phone-size",
+      "before": {
+        "clockFps": {
+          "min": 0.8717192482875292,
+          "max": 0.885393225266366,
+          "mean": 0.8785562367769476
+        },
+        "wallFps": {
+          "min": 0.8699119214179564,
+          "max": 0.8854128237290636,
+          "mean": 0.87766237257351
+        },
+        "renderMeanMs": {
+          "min": 158.5,
+          "max": 176.24999999813735,
+          "mean": 167.37499999906868
+        }
+      },
+      "after": {
+        "clockFps": {
+          "min": 0.6142144580963108,
+          "max": 0.9484141724688939,
+          "mean": 0.7813143152826023
+        },
+        "wallFps": {
+          "min": 0.6141185862989207,
+          "max": 0.9482867619169153,
+          "mean": 0.781202674107918
+        },
+        "renderMeanMs": {
+          "min": 160.12916666579744,
+          "max": 287.0375000014901,
+          "mean": 223.5833333336438
+        }
+      },
+      "pairs": [
+        {
+          "orders": [
+            0,
+            1
+          ],
+          "clockFpsChangePercent": 7.117848364331958,
+          "wallFpsChangePercent": 7.101087368832948,
+          "renderMeanChangePercent": -9.14657210355193
+        },
+        {
+          "orders": [
+            2,
+            3
+          ],
+          "clockFpsChangePercent": -29.539876594107582,
+          "wallFpsChangePercent": -29.40450967749615,
+          "renderMeanChangePercent": 81.09621451198115
+        }
+      ],
+      "clockDropOver15PercentInBothPairs": false,
+      "wallDropOver15PercentInBothPairs": false,
+      "matchingRenderState": true,
+      "materialVersionGrowth": [
+        {
+          "order": 0,
+          "variant": "after",
+          "delta": 20
+        },
+        {
+          "order": 1,
+          "variant": "before",
+          "delta": 20
+        },
+        {
+          "order": 2,
+          "variant": "before",
+          "delta": 20
+        },
+        {
+          "order": 3,
+          "variant": "after",
+          "delta": 20
+        }
+      ]
+    }
+  ],
+  "limitation": "버전당 2회·24프레임의 클라우드 소프트웨어 GPU 관측이다. 두 반복만으로 동등성·인과관계·아이폰 FPS를 확정하지 않는다. 과거 악화 기록은 보존한다."
+}

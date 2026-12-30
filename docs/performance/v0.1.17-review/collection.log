@@ -1,0 +1,75 @@
+생활 교차 시작 desktop 1 before 0.1.16
+생활 교차 완료 desktop 1 before {
+  clock: 0.2534524982495618,
+  wall: 0.25343965126701595,
+  renderMs: 26.26666666381061,
+  shaders: '57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948'
+}
+생활 교차 시작 desktop 2 after 0.1.17
+생활 교차 완료 desktop 2 after {
+  clock: 0.2419810992596096,
+  wall: 0.24196475380086302,
+  renderMs: 49.291666666666664,
+  shaders: '57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948'
+}
+생활 교차 시작 desktop 3 after 0.1.17
+생활 교차 완료 desktop 3 after {
+  clock: 0.25568554087609535,
+  wall: 0.2556705599611462,
+  renderMs: 28.329166666915018,
+  shaders: '57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948'
+}
+생활 교차 시작 desktop 4 before 0.1.16
+생활 교차 완료 desktop 4 before {
+  clock: 0.23773227185876053,
+  wall: 0.23770283975657827,
+  renderMs: 53.98333333308498,
+  shaders: '57fa6a2744705837cc116757fdc2763aed019efa3c710cd6274afd43b8be7948'
+}
+생활 교차 시작 phone-size 1 after 0.1.17
+생활 교차 완료 phone-size 1 after {
+  clock: 0.9484141724688939,
+  wall: 0.9482867619169153,
+  renderMs: 160.12916666579744,
+  shaders: '0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2'
+}
+생활 교차 시작 phone-size 2 before 0.1.16
+생활 교차 완료 phone-size 2 before {
+  clock: 0.885393225266366,
+  wall: 0.8854128237290636,
+  renderMs: 176.24999999813735,
+  shaders: '0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2'
+}
+생활 교차 시작 phone-size 3 before 0.1.16
+생활 교차 완료 phone-size 3 before {
+  clock: 0.8717192482875292,
+  wall: 0.8699119214179564,
+  renderMs: 158.5,
+  shaders: '0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2'
+}
+생활 교차 시작 phone-size 4 after 0.1.17
+생활 교차 완료 phone-size 4 after {
+  clock: 0.6142144580963108,
+  wall: 0.6141185862989207,
+  renderMs: 287.0375000014901,
+  shaders: '0de1ce89d89ce6cf9c0ddec4f0f17b896f5f6ccb87586dd3de469b6c94a3fcd2'
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: 측정 중 재질 버전이 바뀌었습니다.
+
+247 !== 315
+
+    at analyzeLifeFrames (file:///workspace/two-room-home/scripts/life-frame-analysis.mjs:10:290)
+    at file:///workspace/two-room-home/scripts/profile-life-cross.mjs:43:15 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 247,
+  expected: 315,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
