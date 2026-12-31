@@ -1,3 +1,5 @@
+import {CAPTURE_VIEW,APPLY_VIEW,type ViewRequest} from './viewCameraEvents';
+import {parsePose} from './savedViews';
 import {homeLighting} from './surfaceFinish';
 import {DoorAssemblies,EntryFinish,TVStand,BathroomFinish} from './HomeFinishes';
 import {useRenderProfile,ShadowUpdates} from './RenderQuality';
@@ -97,6 +99,16 @@ function EditorSetup({draft}:{draft?:Placement|null}){
   window.addEventListener('minoom:editor-focus',focus);window.addEventListener('minoom:editor-home',home);window.addEventListener('resize',resize);
   return()=>{window.removeEventListener('minoom:editor-focus',focus);window.removeEventListener('minoom:editor-home',home);window.removeEventListener('resize',resize);};
  },[camera,gl]);
+ useEffect(()=>{
+  const request=(event:Event)=>{const detail=(event as CustomEvent<ViewRequest>).detail,state=useHome.getState(),c=controls.current;if(!detail||typeof detail.reply!=='function')return;
+   if(state.mode!=='overview'||state.panel||!(camera instanceof THREE.PerspectiveCamera)||!c){detail.reply(null);return;}
+   const damping=c.enableDamping;c.enableDamping=false;
+   try{c.update();if(event.type===APPLY_VIEW){const view=parsePose(detail.pose);focused.current=false;camera.clearViewOffset();camera.zoom=1;camera.far=70;c.maxDistance=Math.max(22,Math.hypot(...view.position.map((n,i)=>n-view.target[i]))+.01);camera.position.fromArray(view.position);c.target.fromArray(view.target);camera.updateProjectionMatrix();c.update();}
+    if(camera.view?.enabled){detail.reply(null);return;}detail.reply(parsePose({position:camera.position.toArray(),target:c.target.toArray()}));
+   }catch{detail.reply(null)}finally{c.enableDamping=damping;}
+  };
+  window.addEventListener(CAPTURE_VIEW,request);window.addEventListener(APPLY_VIEW,request);return()=>{window.removeEventListener(CAPTURE_VIEW,request);window.removeEventListener(APPLY_VIEW,request)};
+ },[camera]);
  return <InteriorEditorCamera controlsRef={controls}/>;
 }
 export function CameraModeManager({speed,sensitivity,draft}:{speed:number;sensitivity:number;draft?:Placement|null}){const mode=useHome(s=>s.mode);return mode==='life'?<FirstPersonCamera speed={speed} sensitivity={sensitivity}/>:<EditorSetup draft={draft}/>}

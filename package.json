@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "private": true,
   "type": "module",
   "scripts": {
@@ -31,7 +31,9 @@
     "test:furniture-finishes": "node scripts/check-furniture-finishes.mjs",
     "test:finish-rendering": "node scripts/check-finish-rendering.mjs",
     "profile:life-cross": "node scripts/profile-life-cross.mjs",
-    "profile:life-summary": "node scripts/life-frame-analysis.mjs"
+    "profile:life-summary": "node scripts/life-frame-analysis.mjs",
+    "test:saved-views": "node scripts/check-saved-views.mjs",
+    "test:saved-views-backup": "node scripts/check-saved-views-backup.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

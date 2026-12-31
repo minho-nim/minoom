@@ -1,0 +1,37 @@
+{
+  "savedViews": [
+    {
+      "position": [
+        10.000000000000004,
+        13,
+        14.000000000000002
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "id": "82b5e1ef-189e-407c-a252-75dab03f60e9",
+      "name": "돌아올 구도"
+    }
+  ],
+  "restoredViews": [
+    {
+      "position": [
+        10.000000000000004,
+        13,
+        14.000000000000002
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "id": "82b5e1ef-189e-407c-a252-75dab03f60e9",
+      "name": "돌아올 구도"
+    }
+  ],
+  "placementsPreserved": true,
+  "oldVersionRejectedBeforeWrite": true,
+  "errors": []
+}

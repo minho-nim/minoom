@@ -10,7 +10,7 @@ export function useMobileViewport(){useEffect(()=>{
   const target=e.target instanceof Element?e.target:null;
   if(target?.closest('input[type="range"]')){e.stopPropagation();return}
   let allow=false;
-  if(e.touches.length===1){let el=target;while(el&&el!==document.body){if(el.matches('.backup-body,.panel,.modal,.filters,.editor-tools,.preview-body,.preview-footer [role="alert"],.furniture-form-body,.furniture-form-error,.catalog-toolbar,.catalog-scroll,.catalog-footer,.catalog-photo-dialog,.lab-toolbar,.lab-table-wrap')){const horizontal=Math.abs(dx)>Math.abs(dy);if(horizontal?canConsumeScroll(el.scrollLeft,el.scrollWidth,el.clientWidth,dx):canConsumeScroll(el.scrollTop,el.scrollHeight,el.clientHeight,dy)){allow=true;break}}el=el.parentElement}}
+  if(e.touches.length===1){let el=target;while(el&&el!==document.body){if(el.matches('.saved-views-body,.backup-body,.panel,.modal,.filters,.editor-tools,.preview-body,.preview-footer [role="alert"],.furniture-form-body,.furniture-form-error,.catalog-toolbar,.catalog-scroll,.catalog-footer,.catalog-photo-dialog,.lab-toolbar,.lab-table-wrap')){const horizontal=Math.abs(dx)>Math.abs(dy);if(horizontal?canConsumeScroll(el.scrollLeft,el.scrollWidth,el.clientWidth,dx):canConsumeScroll(el.scrollTop,el.scrollHeight,el.clientHeight,dy)){allow=true;break}}el=el.parentElement}}
   if(!allow&&e.cancelable)e.preventDefault();e.stopPropagation();
  };
  const visibility=()=>{if(document.hidden)reset()};

@@ -35,6 +35,16 @@
           "note": "PC -4.5%/+7.6%, 터치 크기 +7.1%/-29.5%. 렌더 조건 일치. 한 모바일 비교에서 악화 재현, 원인 미확정. 게임 v0.1.17 유지."
         }
       ]
+    },
+    {
+      "release": "0.1.18",
+      "protocol": "saved-view-ui-resource-check",
+      "evidence": [
+        "../saved-views/views-1400.json",
+        "../saved-views/views-400.json"
+      ],
+      "fpsMeasured": false,
+      "note": "이번 기능의 저장 전/시점 복원 후 scene mesh·geometry·material 수는 PC/터치 모두 157/157/157로 같았다. 버전 간 FPS 비교가 아니며 새 진단/교차 반복은 기능 개발 우선 지시에 따라 진행하지 않았다. 기존 모바일 FPS 경고는 유지한다."
     }
   ]
 }
