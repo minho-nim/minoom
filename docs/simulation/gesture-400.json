@@ -1,0 +1,10 @@
+{
+  "width": 400,
+  "jitterIgnored": true,
+  "dragMoves": true,
+  "cancelRestores": true,
+  "secondTouchCancels": true,
+  "orbitRestored": true,
+  "rawUnchanged": true,
+  "errors": []
+}

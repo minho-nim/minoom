@@ -1,12 +1,12 @@
 import {finishKey} from './furnitureFinishes';
 import {validPlacement,type Placement,type HomeData} from './domain';
 export function clonePlacement(p:Placement):Placement{return {...p,...(p.finish?{finish:{...p.finish}}:{})};}
-export function movePlacement(p:Placement,x:number,z:number):Placement{
- if(!Number.isFinite(x)||!Number.isFinite(z))return {...p};
- const snap=(n:number)=>Math.round(Math.max(-5.8,Math.min(5.8,n))*20)/20;
+export function movePlacement(p:Placement,x:number,z:number,grid=.05):Placement{
+ if(!Number.isFinite(x)||!Number.isFinite(z)||!Number.isFinite(grid)||grid<=0)return {...p};
+ const snap=(n:number)=>Math.round(Math.max(-5.8,Math.min(5.8,n))*(1/grid))/(1/grid);
  return {...p,x:snap(x),z:snap(z)};
 }
-export function rotatePlacement(p:Placement,delta:number):Placement{return {...p,rotation:Math.atan2(Math.sin(p.rotation+delta),Math.cos(p.rotation+delta))}}
+export function rotatePlacement(p:Placement,delta:number):Placement{if(!Number.isFinite(delta)||!Number.isFinite(p.rotation))return {...p};return {...p,rotation:Math.atan2(Math.sin(p.rotation+delta),Math.cos(p.rotation+delta))}}
 export function commitPlacement(data:HomeData,p:Placement):HomeData{return {...data,placements:data.placements.some(v=>v.id===p.id)?data.placements.map(v=>v.id===p.id?clonePlacement(p):v):[...data.placements,clonePlacement(p)]}}
 export function hasPlacementChanges(p:Placement,data:HomeData){
  const saved=data.placements.find(v=>v.id===p.id);
@@ -20,9 +20,9 @@ export class PlacementGesture{
   if(this.gesture||![x,z].every(Number.isFinite))return false;
   this.gesture={id,initial:{...p},last:{...p},dx:p.x-x,dz:p.z-z};return true;
  }
- move(id:number,x:number,z:number){
+ move(id:number,x:number,z:number,grid=.05){
   const g=this.gesture;if(!g||g.id!==id)return null;
-  g.last=movePlacement(g.initial,x+g.dx,z+g.dz);return {...g.last};
+  g.last=movePlacement(g.initial,x+g.dx,z+g.dz,grid);return {...g.last};
  }
  finish(id?:number,cancel=false){
   const g=this.gesture;if(!g||(id!==undefined&&g.id!==id))return null;

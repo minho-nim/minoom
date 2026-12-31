@@ -25,9 +25,6 @@ export function WindowFacade(){return <group>
   {[-1,1].flatMap(side=>[0,.12,.24].map(offset=><mesh key={`${side}-${offset}`} position={[-5.7,2.46,w.z+side*(w.width/2+.1-offset)]}><torusGeometry args={[.038,.005,6,12]}/><meshStandardMaterial color="#b3a68e" roughness={.6}/></mesh>))}
   <Curtain z={w.z-w.width/2-.1} side={1}/><Curtain z={w.z+w.width/2+.1} side={-1}/>
  </group>)}
- {/* Lightweight geometry beyond the glass, not a full-screen background image. */}
- {[[-13,1.3,-7,3.5,2.6,4.4],[-17,2.3,0,4,4.6,4.5],[-14,1.7,7,3.5,3.4,4.3]].map(([x,y,z,w,h,d],i)=><group key={i}><Box p={[x,y,z]} s={[w,h,d]} c={i===1?'#c3c9c6':'#d5d6cd'} castShadow={false} r={.03}/>{[.8,1.7,2.6].filter(v=>v<h-.1).map(v=><Box key={v} p={[x+w/2+.01,v,z]} s={[.025,.32,d*.8]} c="#a7b7b8" r={.001} castShadow={false}/>)}</group>)}
- {[-7,-3,2,6].map((z,i)=><group key={z}><mesh position={[-9-i%2,.65,z]}><cylinderGeometry args={[.055,.07,1.3,8]}/><meshStandardMaterial color="#8c8972"/></mesh><mesh position={[-9-i%2,1.65,z]} scale={[.9,1.25,.9]}><sphereGeometry args={[.7,14,10]}/><meshStandardMaterial color={i%2?'#899b7a':'#9caa8e'} roughness={1}/></mesh></group>)}
  </group>}
 export function Kitchen({lit,brightness=1}:{lit:boolean;brightness?:number}){
  const worktop=useMemo(()=>{const s=new THREE.Shape();s.moveTo(-.9,-.38);s.lineTo(.9,-.38);s.lineTo(.9,.38);s.lineTo(-.9,.38);s.closePath();const hole=new THREE.Path();hole.moveTo(.05,-.19);hole.lineTo(.05,.19);hole.lineTo(.55,.19);hole.lineTo(.55,-.19);hole.closePath();s.holes.push(hole);return new THREE.ExtrudeGeometry(s,{depth:.045,bevelEnabled:true,bevelSegments:1,steps:1,bevelSize:.006,bevelThickness:.004})},[]);

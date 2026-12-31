@@ -1,0 +1,22 @@
+import {describe,it,expect,vi,afterEach} from 'vitest';
+import {orientedOverlap,furnitureRect} from '../src/placementGeometry';
+import {initial,validPlacement,canWalk,bounds,type HomeData} from '../src/domain';
+import {rotatePlacement,PlacementGesture,commitPlacement} from '../src/placementEditing';
+import {parseHomeTime,timeMinutes,formatTime,daylightAt,TIME_KEY} from '../src/homeTime';
+import {useTimeSetting} from '../src/useHomeTime';
+import {validateBackupHome} from '../src/backupSchema';
+describe('실제 방향을 반영하는 가구 배치',()=>{
+ const item={...initial.items[1],size:[2,.5,.3] as [number,number,number]},p={...initial.placements[1],x:-3,z:2,rotation:Math.PI/4,itemId:item.id};
+ it('겹치는 외접 사각형 안에서도 나란한 가구를 구분한다',()=>{const q={...p,id:'parallel',x:-2.5,z:2.5};const a=furnitureRect(p,item),b=furnitureRect(q,item);expect(orientedOverlap(a,b,.03)).toBe(false);expect(bounds(p,item).w).toBeGreaterThan(1.5);const data:HomeData={...initial,items:[item],placements:[p]};expect(validPlacement(q,item,data)).toBe(true);expect(validPlacement({...q,x:-2.95,z:2.05},item,data)).toBe(false);expect(canWalk(-2.4,2.6,data)).toBe(true);expect(canWalk(-3,2,data)).toBe(false)});
+ it('벽·고정물과의 회전 충돌과 숫자 오류를 차단한다',()=>{const data={...initial,items:[item],placements:[]};expect(validPlacement({...p,x:-5.8},item,data)).toBe(false);expect(validPlacement({...p,x:1,z:.5},item,data)).toBe(false);expect(validPlacement({...p,rotation:NaN},item,data)).toBe(false);expect(orientedOverlap({...furnitureRect(p,item),x:NaN},furnitureRect(p,item))).toBe(true)});
+ it('SAT는 대칭이며 회전 한 바퀴와 작은 틈을 구분한다',()=>{for(let d=0;d<360;d+=7){const a={x:0,z:0,w:2,d:.3,rotation:d*Math.PI/180},b={x:.5,z:.6,w:1,d:.3,rotation:.2};expect(orientedOverlap(a,b)).toBe(orientedOverlap(b,a));expect(orientedOverlap(a,b)).toBe(orientedOverlap({...a,rotation:a.rotation+Math.PI*2},b))}expect(orientedOverlap({x:0,z:0,w:1,d:1},{x:1.01,z:0,w:1,d:1})).toBe(false);expect(orientedOverlap({x:0,z:0,w:1,d:1},{x:1.01,z:0,w:1,d:1},.03)).toBe(true)});
+ it('임의 각도 저장과 백업 검증이 기존 가구를 보존한다',()=>{const data=structuredClone(initial),rotated=rotatePlacement(data.placements[8],37.2*Math.PI/180);const saved=commitPlacement(data,rotated);expect(validateBackupHome(saved).placements[8].rotation).toBeCloseTo(37.2*Math.PI/180);expect(data.placements[8].rotation).toBe(0);expect(rotatePlacement(rotated,Infinity)).toEqual(rotated)});
+ it('1cm 자유 이동과 취소가 원본 방향을 유지한다',()=>{const gesture=new PlacementGesture();gesture.start(1,p,p.x,p.z);const moved=gesture.move(1,-2.983,2.027,.01)!;expect(moved.x).toBeCloseTo(-2.98);expect(moved.z).toBeCloseTo(2.03);expect(moved.rotation).toBe(p.rotation);expect(gesture.move(2,0,0)).toBeNull();expect(gesture.finish(1,true)).toEqual(p)});
+});
+describe('집 시각',()=>{
+ afterEach(()=>vi.unstubAllGlobals());
+ it('직접 고른 시각은 날짜와 관계없이 유지한다',()=>{expect(timeMinutes({mode:'manual',minutes:1110},new Date(2026,1,1,1,3))).toBe(1110);expect(timeMinutes({mode:'real',minutes:0},new Date(2026,1,1,13,42))).toBe(822);expect(formatTime(0)).toBe('00:00');expect(formatTime(1439)).toBe('23:59')});
+ it('잘못된 시각과 모드를 거부한다',()=>{for(const v of [null,{}, {mode:'fast',minutes:1},{mode:'real',minutes:1440},{mode:'manual',minutes:-1},{mode:'manual',minutes:1.5}])expect(()=>parseHomeTime(v)).toThrow();expect(parseHomeTime({mode:'manual',minutes:1439})).toEqual({mode:'manual',minutes:1439})});
+ it('낮·노을·밤과 자정 경계가 유한하고 연속적이다',()=>{expect(daylightAt(720).sun).toBe(2.15);expect(daylightAt(1320).sun).toBeLessThan(.1);expect(daylightAt(1110).sunColor).toBe('#ffb87a');expect(daylightAt(0)).toEqual(daylightAt(1440));expect(daylightAt(NaN)).toEqual(daylightAt(720));for(let m=0;m<1440;m++){const d=daylightAt(m);expect(d.sun).toBeGreaterThanOrEqual(0);expect(d.sunPosition.every(Number.isFinite)).toBe(true);expect(d.background).toMatch(/^#[a-f0-9]{6}$/)}expect(Math.abs(daylightAt(1439).sky-daylightAt(0).sky)).toBeLessThan(.01)});
+ it('저장 실패는 이전 설정을 보존하고 재시도할 수 있다',()=>{const setItem=vi.fn();vi.stubGlobal('localStorage',{setItem});const s={mode:'manual' as const,minutes:1320};expect(useTimeSetting.getState().save(s)).toBe(true);expect(setItem).toHaveBeenCalledWith(TIME_KEY,JSON.stringify(s));setItem.mockImplementation(()=>{throw Error('full')});expect(useTimeSetting.getState().save({mode:'real',minutes:720})).toBe(false);expect(useTimeSetting.getState().setting).toEqual(s);setItem.mockImplementation(()=>{});expect(useTimeSetting.getState().save({mode:'real',minutes:720})).toBe(true)});
+});

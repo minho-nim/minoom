@@ -55,6 +55,16 @@
       ],
       "fpsMeasured": false,
       "note": "기존 pointLight 네 개만 재사용하며 on/off·밝기의 실제 노드/강도를 검사했다. 생활 모드에 벽 스위치 3개(박스 mesh 6개·72삼각형)를 추가하고 조감도에서는 숨긴다. 승인된 시각 변경이며 FPS 비교/개선 검증은 아니다. 기존 모바일 FPS 경고 유지."
+    },
+    {
+      "release": "0.1.20",
+      "protocol": "free-placement-time-functional-resource-check",
+      "evidence": [
+        "../simulation/browser-1400.json",
+        "../simulation/browser-400.json"
+      ],
+      "fpsMeasured": false,
+      "note": "기존 실내 pointLight 최대 4개를 유지한다. 자체 한강변 원경은 10개 렌더 그룹·18개 동·291개 창을 인스턴싱하며 새 이미지 텍스처·외부 그림자·물결 애니메이션은 없다. 창가 단일 시점의 gl.info 원시값은 버전 간 FPS 비교나 아이폰 측정이 아니다. 기존 모바일 FPS 경고 유지."
     }
   ]
 }

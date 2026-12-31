@@ -1,3 +1,4 @@
+import {furnitureRect,orientedOverlap} from './placementGeometry';
 import type {RoomLightingState} from './roomLighting';
 import type {SavedView} from './savedViews';
 import type {FurnitureFinish} from './furnitureFinishes';
@@ -21,6 +22,8 @@ export function bounds(p:Placement,i:Item):Rect { const c=Math.abs(Math.cos(p.ro
 export const overlaps=(a:Rect,b:Rect,pad=0)=>Math.abs(a.x-b.x)<(a.w+b.w)/2+pad&&Math.abs(a.z-b.z)<(a.d+b.d)/2+pad;
 export const fixedFixtures:Rect[]=[{x:1,z:.5,w:2.4,d:.75},{x:5.3,z:4.5,w:1.02,d:.62},{x:5.2,z:2,w:.7,d:.7},{x:.6,z:4.65,w:.6,d:.4},{x:4.1,z:3.5,w:.03,d:1.53}];
 export function obstacles(data:HomeData):Rect[]{return [...walls,...doors.flatMap(d=>data.doors[d.id]?openDoorObstacles(d):[{x:d.x,z:d.z,w:d.axis==='x'?doorWidth(d):.14,d:d.axis==='x'?.14:doorWidth(d)}]),...data.placements.flatMap(p=>{const i=data.items.find(i=>i.id===p.itemId);return i?[bounds(p,i)]:[]}),...fixedFixtures];}
-export function validPlacement(p:Placement,i:Item,data:HomeData){const b=bounds(p,i);return b.w<=5&&b.d<=5&&Math.abs(b.x)+b.w/2<5.9&&Math.abs(b.z)+b.d/2<4.9&&!obstacles(data).filter(o=>o.id!==p.id).some(o=>overlaps(b,o,.03));}
-export function canWalk(x:number,z:number,data:HomeData){return Math.abs(x)<5.72&&Math.abs(z)<4.72&&!obstacles(data).some(o=>overlaps({x,z,w:PLAYER_RADIUS*2,d:PLAYER_RADIUS*2},o));}
+/** Fixed fixtures/door sweeps remain conservative boxes; furniture uses its actual orientation. */
+export function placementObstacles(data:HomeData){return [...obstacles({...data,placements:[]}),...data.placements.flatMap(p=>{const i=data.items.find(i=>i.id===p.itemId);return i?[furnitureRect(p,i)]:[]})];}
+export function validPlacement(p:Placement,i:Item,data:HomeData){const b=bounds(p,i);return [p.x,p.z,p.rotation,p.scale,...i.size].every(Number.isFinite)&&p.scale>0&&b.w<=5&&b.d<=5&&Math.abs(b.x)+b.w/2<5.9&&Math.abs(b.z)+b.d/2<4.9&&!placementObstacles(data).filter(o=>o.id!==p.id).some(o=>orientedOverlap(furnitureRect(p,i),o,.03));}
+export function canWalk(x:number,z:number,data:HomeData){return Number.isFinite(x)&&Number.isFinite(z)&&Math.abs(x)<5.72&&Math.abs(z)<4.72&&!placementObstacles(data).some(o=>orientedOverlap({x,z,w:PLAYER_RADIUS*2,d:PLAYER_RADIUS*2},o));}
 export interface PhotoReconstructionProvider { reconstruct(photos:Blob[],dimensions:Item['size']):Promise<Blob> }

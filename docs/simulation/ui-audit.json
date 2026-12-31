@@ -1,0 +1,14 @@
+[
+  {
+    "width": 1400,
+    "errors": [],
+    "smallPortraitPlanVisible": false,
+    "controlsReachable": true
+  },
+  {
+    "width": 400,
+    "errors": [],
+    "smallPortraitPlanVisible": true,
+    "controlsReachable": true
+  }
+]
