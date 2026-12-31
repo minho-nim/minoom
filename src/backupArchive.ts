@@ -30,7 +30,7 @@ export async function createHomeBackup(home:HomeData,readAsset:ReadAsset,onProgr
   files.push({path:key,kind,mime:resource.blob.type,name:(resource.name||'가구 파일').slice(0,255),bytes:bytes.length,sha256:await backupDigest(bytes)});entries[key]=bytes;replacements.set(path,BACKUP_PREFIX+key);
  }
  const safe=validateBackupHome(rewriteHomeAssets(home,path=>replacements.get(path)||path));const homeBytes=strToU8(JSON.stringify(safe));if(homeBytes.length>JSON_LIMIT)throw Error('집 정보가 너무 커 백업할 수 없어요.');
- entries['home.json']=homeBytes;entries['minoom.json']=strToU8(JSON.stringify({format:'minoom-home',version:safe.views?.length?3:safe.placements.some(p=>p.finish)?2:1,created:new Date().toISOString(),homeHash:await backupDigest(homeBytes),files}));
+ entries['home.json']=homeBytes;entries['minoom.json']=strToU8(JSON.stringify({format:'minoom-home',version:safe.roomLighting?4:safe.views?.length?3:safe.placements.some(p=>p.finish)?2:1,created:new Date().toISOString(),homeHash:await backupDigest(homeBytes),files}));
  // shortcut: bounded, uncompressed ZIP avoids expanding compressed archives on mobile; stream larger homes later.
  const zip=zipSync(entries,{level:0});if(zip.length>BACKUP_LIMIT)throw Error('백업은 64MB까지 지원합니다.');return blob(zip,'application/zip');
 }
@@ -42,8 +42,9 @@ export async function inspectHomeBackup(file:Blob,onProgress:(message:string)=>v
  }});}catch{throw Error('손상되었거나 지원하지 않는 백업이에요. 미눔에서 만든 원본 ZIP을 골라주세요.');}
  if(!entries['minoom.json']||!entries['home.json'])throw Error('미눔 백업의 집 정보가 빠져 있어요.');
  let manifest;let raw;try{manifest=JSON.parse(strFromU8(entries['minoom.json']));raw=JSON.parse(strFromU8(entries['home.json']));}catch{throw Error('백업의 정보 파일이 손상되었어요.');}
- if(manifest?.format!=='minoom-home'||![1,2,3].includes(manifest.version)||!Array.isArray(manifest.files)||manifest.files.length>1000||typeof manifest.created!=='string'||!Number.isFinite(Date.parse(manifest.created)))throw Error('지원하지 않는 미눔 백업 버전 또는 정보예요.');
+ if(manifest?.format!=='minoom-home'||![1,2,3,4].includes(manifest.version)||!Array.isArray(manifest.files)||manifest.files.length>1000||typeof manifest.created!=='string'||!Number.isFinite(Date.parse(manifest.created)))throw Error('지원하지 않는 미눔 백업 버전 또는 정보예요.');
  if(await backupDigest(entries['home.json'])!==manifest.homeHash)throw Error('백업의 집 정보가 손상되었어요.');
+ if(manifest.version<4&&raw?.roomLighting!==undefined)throw Error('방별 조명이 있는 백업은 v0.1.19 이상의 새 형식이 필요해요.');
  if(manifest.version<3&&Array.isArray(raw?.views)&&raw.views.length)throw Error('저장한 시점이 있는 백업은 v0.1.18 이상의 새 형식이 필요해요.');
  if(manifest.version===1&&Array.isArray(raw?.placements)&&raw.placements.some((p:{finish?:unknown})=>p?.finish))throw Error('마감이 포함된 백업은 새 형식이 필요해요. v0.1.17 이상에서 만든 ZIP을 사용해주세요.');
  const home=validateBackupHome(raw),refs=backupRefs(home),files:BackupFile[]=[],listed=new Set<string>();

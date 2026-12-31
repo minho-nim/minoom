@@ -1,3 +1,4 @@
+import {readRoomLighting} from '../src/roomLighting';
 import {afterEach,beforeEach,describe,expect,it} from 'vitest';
 import {interact,interactionLabel} from '../src/Scene';
 import {connection} from '../src/backend';
@@ -54,7 +55,7 @@ describe('가구 이용과 벽 충돌',()=>{
  it('같은 공간에서 조명을 켜고 끈다',()=>{
   Object.assign(player,{x:-5.4,z:4.4});
   expect(interactionLabel()).toBe('조명 끄기');interact();
-  expect(useHome.getState().data.lights).toBe(false);
+  expect(readRoomLighting(useHome.getState().data)).toMatchObject({living:{on:false},bedroom:{on:true},studio:{on:true}});
   expect(player.action).toBe('idle');
  });
  it('닫힌 문 자체는 열 수 있고 다시 닫을 수 있다',()=>{
@@ -74,7 +75,7 @@ describe('가구 이용과 벽 충돌',()=>{
   const data=fixture(sofa,-4.5,1.4);data.items.push(lamp);data.placements.push({id:'lamp',itemId:lamp.id,x:-4.5,z:-1,rotation:0,scale:1});
   useHome.setState({data});Object.assign(player,{x:-4.5,z:-.3});
   expect(interactionLabel()).toBe('조명 끄기');interact();
-  expect(useHome.getState().data.lights).toBe(false);expect([player.x,player.z]).toEqual([-4.5,-.3]);
+  expect(readRoomLighting(useHome.getState().data)).toMatchObject({living:{on:true},bedroom:{on:false},studio:{on:true}});expect([player.x,player.z]).toEqual([-4.5,-.3]);
  });
  it('일어설 곳이 벽 반대편이면 같은 방의 다른 공간을 찾는다',()=>{
   const chair=initial.items.find(i=>i.kind==='의자')!;

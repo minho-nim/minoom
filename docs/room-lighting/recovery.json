@@ -1,0 +1,20 @@
+{
+  "worldActionPreservedBrokenData": true,
+  "explicitResetOnly": true,
+  "rooms": {
+    "living": {
+      "on": true,
+      "brightness": 1
+    },
+    "bedroom": {
+      "on": true,
+      "brightness": 1
+    },
+    "studio": {
+      "on": true,
+      "brightness": 1
+    }
+  },
+  "unrelatedDataPreserved": true,
+  "errors": []
+}

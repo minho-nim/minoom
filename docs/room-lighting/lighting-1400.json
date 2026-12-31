@@ -1,0 +1,69 @@
+{
+  "width": 1400,
+  "before": {
+    "lights": {
+      "room-living": 3.8,
+      "room-kitchen": 0.8,
+      "room-bedroom": 1.6,
+      "room-studio": 2.2
+    },
+    "switches": [
+      "bedroom",
+      "living",
+      "studio"
+    ],
+    "player": {
+      "x": -2,
+      "z": 3.5,
+      "yaw": 0,
+      "action": "idle",
+      "emotion": "",
+      "seat": ""
+    },
+    "frame": 2
+  },
+  "after": {
+    "lights": {
+      "room-studio": 2.2
+    },
+    "switches": [
+      "living",
+      "bedroom",
+      "studio"
+    ],
+    "player": {
+      "x": -5.4,
+      "z": 4.4,
+      "yaw": 0,
+      "action": "idle",
+      "emotion": "",
+      "seat": ""
+    },
+    "rooms": {
+      "living": {
+        "on": false,
+        "brightness": 1
+      },
+      "bedroom": {
+        "on": false,
+        "brightness": 0.4
+      },
+      "studio": {
+        "on": true,
+        "brightness": 1
+      }
+    },
+    "frame": 7
+  },
+  "checks": [
+    "방별 on/off·실제 pointLight intensity",
+    "밝기·전체 조명 기억",
+    "저장 실패/재시도",
+    "새로고침",
+    "벽 스위치 PC E/터치",
+    "스탠드의 해당 방 제어",
+    "기존 가구/배치/시점/문 보존",
+    "작은/가로 화면"
+  ],
+  "errors": []
+}

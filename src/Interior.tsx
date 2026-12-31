@@ -1,3 +1,4 @@
+import type {RoomLightingState} from './roomLighting';
 import {hardwareFinish} from './surfaceDetail';
 import {homeLighting,homePalette} from './surfaceFinish';
 import {useMemo} from 'react';
@@ -28,7 +29,7 @@ export function WindowFacade(){return <group>
  {[[-13,1.3,-7,3.5,2.6,4.4],[-17,2.3,0,4,4.6,4.5],[-14,1.7,7,3.5,3.4,4.3]].map(([x,y,z,w,h,d],i)=><group key={i}><Box p={[x,y,z]} s={[w,h,d]} c={i===1?'#c3c9c6':'#d5d6cd'} castShadow={false} r={.03}/>{[.8,1.7,2.6].filter(v=>v<h-.1).map(v=><Box key={v} p={[x+w/2+.01,v,z]} s={[.025,.32,d*.8]} c="#a7b7b8" r={.001} castShadow={false}/>)}</group>)}
  {[-7,-3,2,6].map((z,i)=><group key={z}><mesh position={[-9-i%2,.65,z]}><cylinderGeometry args={[.055,.07,1.3,8]}/><meshStandardMaterial color="#8c8972"/></mesh><mesh position={[-9-i%2,1.65,z]} scale={[.9,1.25,.9]}><sphereGeometry args={[.7,14,10]}/><meshStandardMaterial color={i%2?'#899b7a':'#9caa8e'} roughness={1}/></mesh></group>)}
  </group>}
-export function Kitchen({lit}:{lit:boolean}){
+export function Kitchen({lit,brightness=1}:{lit:boolean;brightness?:number}){
  const worktop=useMemo(()=>{const s=new THREE.Shape();s.moveTo(-.9,-.38);s.lineTo(.9,-.38);s.lineTo(.9,.38);s.lineTo(-.9,.38);s.closePath();const hole=new THREE.Path();hole.moveTo(.05,-.19);hole.lineTo(.05,.19);hole.lineTo(.55,.19);hole.lineTo(.55,-.19);hole.closePath();s.holes.push(hole);return new THREE.ExtrudeGeometry(s,{depth:.045,bevelEnabled:true,bevelSegments:1,steps:1,bevelSize:.006,bevelThickness:.004})},[]);
  const tap=useMemo(()=>new THREE.CatmullRomCurve3([new THREE.Vector3(0,0,0),new THREE.Vector3(0,.19,0),new THREE.Vector3(0,.27,.07),new THREE.Vector3(0,.22,.16)]),[]);
  return <group>
@@ -45,7 +46,7 @@ export function Kitchen({lit}:{lit:boolean}){
  <Box p={[.79,.977,.5]} s={[.57,.018,.43]} c="#292e2e" r={.014}/>{[[-.14,-.09],[.14,.09]].map(([x,z],i)=><mesh key={i} rotation={[-Math.PI/2,0,0]} position={[.79+x,.988,.5+z]}><ringGeometry args={[.065,.069,32]}/><meshStandardMaterial color="#79817a" roughness={.5}/></mesh>)}
  <Box p={[.1,.95,.5]} s={[.6,1.9,.7]} c="#d7dbd5" r={.035}/><Box p={[.1,1.22,.864]} s={[.56,1.27,.025]} c="#e0e2dc" r={.014}/><Box p={[.1,.29,.864]} s={[.56,.51,.025]} c="#d8ddd7" r={.014}/><Box p={[.34,1.14,.892]} s={[.018,.35,.026]} c="#8c9690" {...hardwareFinish} r={.005}/><Box p={[.34,.36,.892]} s={[.018,.16,.026]} c="#8c9690" {...hardwareFinish} r={.005}/>
  <Box p={[2.02,1.04,.22]} s={[.22,.2,.03]} c="#b58c60" r={.035}/><Box p={[1.3,1.54,.36]} s={[1.7,.015,.03]} c={lit?'#f0dfb9':'#a39b86'} r={.002}/>
- {lit&&<pointLight position={[1.3,1.47,.6]} intensity={homeLighting.kitchen} color="#ffecd3" distance={2.5}/>}
+ {lit&&<pointLight name="room-kitchen" position={[1.3,1.47,.6]} intensity={homeLighting.kitchen*brightness} color="#ffecd3" distance={2.5}/>}
  </group>;
 }
-export function RoomLights({lit,overview}:{lit:boolean;overview:boolean}){return <>{[[-3,-2.5],[3,-2.5]].map(([x,z],i)=><group key={i}>{!overview&&<mesh position={[x,2.665,z]}><cylinderGeometry args={[.2,.2,.055,24]}/><meshStandardMaterial color={lit?'#f6eddb':'#d5d3c8'} emissive={lit?'#ead5af':'#000000'} emissiveIntensity={.18} roughness={.7}/></mesh>}{lit&&<pointLight position={[x,2.43,z]} intensity={i===0?homeLighting.bedroom:homeLighting.studio} color="#fff2df" distance={6.5}/>}</group>)}</>}
+export function RoomLights({lighting,overview}:{lighting:RoomLightingState;overview:boolean}){return <>{([['bedroom',-3,-2.5],['studio',3,-2.5]] as const).map(([id,x,z])=>{const state=lighting[id];return <group key={id}>{!overview&&<mesh position={[x,2.665,z]}><cylinderGeometry args={[.2,.2,.055,24]}/><meshStandardMaterial color={state.on?'#f6eddb':'#d5d3c8'} emissive={state.on?'#ead5af':'#000000'} emissiveIntensity={.18*state.brightness} roughness={.7}/></mesh>}{state.on&&<pointLight name={'room-'+id} position={[x,2.43,z]} intensity={homeLighting[id]*state.brightness} color="#fff2df" distance={6.5}/>}</group>})}</>}

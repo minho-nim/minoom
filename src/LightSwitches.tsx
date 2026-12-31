@@ -1,0 +1,3 @@
+import {lightSwitches,type RoomLightingState} from './roomLighting';
+/** Small plates sit flush on existing walls. No lights, textures or collision volumes are added. */
+export function LightSwitches({lighting}:{lighting:RoomLightingState}){return <>{lightSwitches.map(s=><group key={s.room} position={[s.x,1.25,s.z]} userData={{roomSwitch:s.room}}><mesh><boxGeometry args={[.09,.14,.02]}/><meshStandardMaterial color="#e9e6dd" roughness={.8}/></mesh><mesh position={[0,0,s.z>0?.014:-.014]}><boxGeometry args={[.052,.075,.012]}/><meshStandardMaterial color={lighting[s.room].on?'#abb29a':'#d5d2c8'} roughness={.8}/></mesh></group>)}</>}

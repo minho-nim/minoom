@@ -1,6 +1,6 @@
 {
   "name": "minoom",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "private": true,
   "type": "module",
   "scripts": {
@@ -33,7 +33,10 @@
     "profile:life-cross": "node scripts/profile-life-cross.mjs",
     "profile:life-summary": "node scripts/life-frame-analysis.mjs",
     "test:saved-views": "node scripts/check-saved-views.mjs",
-    "test:saved-views-backup": "node scripts/check-saved-views-backup.mjs"
+    "test:saved-views-backup": "node scripts/check-saved-views-backup.mjs",
+    "test:room-lighting": "node scripts/check-room-lighting.mjs",
+    "test:room-lighting-backup": "node scripts/check-room-lighting-backup.mjs",
+    "test:room-lighting-recovery": "node scripts/check-room-lighting-recovery.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "^8.56.2",

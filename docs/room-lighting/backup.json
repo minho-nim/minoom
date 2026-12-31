@@ -1,0 +1,34 @@
+{
+  "saved": {
+    "living": {
+      "on": true,
+      "brightness": 0.2
+    },
+    "bedroom": {
+      "on": false,
+      "brightness": 1
+    },
+    "studio": {
+      "on": true,
+      "brightness": 0.6
+    }
+  },
+  "restored": {
+    "living": {
+      "on": true,
+      "brightness": 0.2
+    },
+    "bedroom": {
+      "on": false,
+      "brightness": 1
+    },
+    "studio": {
+      "on": true,
+      "brightness": 0.6
+    }
+  },
+  "viewsPreserved": true,
+  "placementsPreserved": true,
+  "oldVersionRejectedBeforeWrite": true,
+  "errors": []
+}
